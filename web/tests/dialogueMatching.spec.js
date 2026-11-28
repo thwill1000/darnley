@@ -2,25 +2,9 @@ import { describe, it, expect, beforeAll, beforeEach } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-import { parseReplacments, parseMessages, parseMsgFile, renderBody, parseReplacements } from '../src/data.js';
+import { parseMessages, parseMsgFile, parseReplacements, renderBody } from '../src/data.js';
 import { parseCommand } from '../src/words.js';
 import { verbSay } from '../src/engine.js';
-
-// Ports mmbasic/src/tests/tst_verb_say_responses.bas (step 30 of
-// web/docs/2026-09-23-web-port-plan-steps.md) - the acceptance gate for
-// dialogue correctness. Unlike verbSay.spec.js (fixture-based) this runs
-// against the REAL data in web/data/: advent.dat's replacements,
-// p_template_suspect.msg, and the real per-suspect .msg files.
-//
-// Structure mirrors the MMBasic original: a single person (the "template
-// suspect" by default, or a real suspect where a test says so) stands in
-// room LOC001, and natural-language input is run through parseCommand()
-// + verbSay(). The MMBasic stub console does not parse markup, so the
-// comparison is against renderBody() of the winning entry (raw text,
-// "[[colour:...]]" intact), exactly as the original compares con_output$.
-//
-// Not ported: test_money_unlocked() - it exists in the MMBasic file but is
-// never registered with add_test(), so it never runs there either.
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = join(__dirname, '..', 'data');
