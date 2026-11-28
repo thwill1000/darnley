@@ -1068,8 +1068,11 @@ describe('verbSay() against the real template/suspect .msg files', () => {
       'how did arthur propose to millicent',
     ]);
 
+    target('arthur');
+    assertResponse("What time did you ask Colonel Darnley for Millicent's hand in marriage?" , 'Happiest news of my life, old boy!', true);
+
     target("sarah");
-    assertResponse("Tell me about your daughter's engagement", "Sebastian only agreed to it yesterday afternoon", true);
+    assertResponse("Tell me about your daughter's engagement", 'Sebastian only agreed to it yesterday afternoon', true);
   });
 
   it('When did Arthur and Millicent get engaged? (after the letter is found)', () => {

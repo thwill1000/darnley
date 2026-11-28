@@ -354,7 +354,7 @@ you a thing about his evening."
 "Died when Millicent was quite small, I gather. Sad business, but
 ancient history, old boy."
 
--thanks alibi | -thanks +time murder | +yesterday you evening | +where +were +you | +sleep +you
+-thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +sleep +you
 "Millicent and I were together in the music room at 10:30. I don't
 know how anyone can be expected to have an alibi for 11:30.
 Certainly a single gentleman could never admit to one, if you follow

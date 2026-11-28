@@ -323,7 +323,7 @@ evening, same as always. I couldn't vouch for him one way or another."
 "Before my time, dear. A fever when Miss Millicent was little, so I'm
 told. Poor mite."
 
--thanks alibi | -thanks +time murder | +yesterday you evening | +where +were +you | +sleep +you
+-thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +sleep +you
 "We was all three together, me, Norah and Mr. B. in Mr. B.'s pantry
 at 10:30 and 11:30. Of course we was asleep at 11:30 so I suppose
 any of us could have slipped out without the others noticing."

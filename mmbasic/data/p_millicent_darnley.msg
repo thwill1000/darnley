@@ -335,7 +335,7 @@ keeps to himself down at the cottage."
 that. If you mean Sarah, she's my stepmother; Daddy married her two years
 ago. I scarcely remember my mother, to be honest."
 
--thanks alibi | -thanks +time murder | +yesterday you evening | +where +were +you | +sleep +you
+-thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +sleep +you
 "I was with Arthur in the music room at 10:30 and, naturally, I was
 alone in bed at 11:30."
 

@@ -267,7 +267,7 @@ alone, same as always."
 "Dead long since, before my time here. Fever, I heard. Nothing to do
 with me."
 
--thanks alibi | -thanks +time murder | +yesterday you evening | +where +were +you | +sleep +you
+-thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +sleep +you
 "I was in my cottage alone all evening and I don't give a tinker's
 curse if you believe me or not. If you look for my tracks to the big
 house, you won't find them."

@@ -310,7 +310,7 @@ doesn't come up to the house after dark unless he's sent for."
 "She died long before I came, sir. Mrs. G. says it was a fever, and
 Miss Millicent only little."
 
--thanks alibi | -thanks +time murder | +yesterday you evening | +where +were +you | +sleep +you
+-thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +sleep +you
 "I'm not good where times are concerned. I s'pose I was with Mr. B.
 and Mrs. G. in Mr. B.'s room."
 
