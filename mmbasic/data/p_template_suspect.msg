@@ -248,13 +248,13 @@ daimler car motor saloon garage
 +why +(here/visiting/visit) | +here what brings
 "why here response"
 
-+(bang/bangs/shot/shots) (time/what/when) (hear/heard)
++(bang/bangs/shot/shots) when (hear/heard)
 "bang/shot timeline response"
 
 +door +(slam/slammed/slamming/slams)
 "door slam response"
 
--you +(when/time) +(die/murder)
+-you +(time/when) +(die/murder)
 "time of death response"
 
 +arthur +(confirm/corroborate/vouch/alibi/with) you | +arthur +where +was
@@ -282,7 +282,7 @@ daimler car motor saloon garage
 +mother +(millicent/natural/real/birth/die) when | +wife +(first/previous) +colonel
 "millicent's mother response"
 
--thanks alibi | -thanks +time murder | +yesterday you evening | +where +were +you | +sleep +you
+-thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +sleep +you
 "alibi response"
 
 -thanks alone (confirm/confirmed) corroborate witness anyone time

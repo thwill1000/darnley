@@ -1329,8 +1329,12 @@ Sub test_engagement()
   assert_response("when did they get engaged", "millicent's engagement response")
   assert_response("how did arthur propose to millicent", "millicent's engagement response")
 
+  target_suspect("arthur")
+  assert_response("What time did you ask Colonel Darnley for Millicent's hand in marriage?" , "Happiest news of my life, old boy!", 1)
+
   target_suspect("sarah")
   assert_response("Tell me about your daughter's engagement", "Sebastian only agreed to it yesterday afternoon", 1)
+
 End Sub
 
 Sub test_engagement_letter()

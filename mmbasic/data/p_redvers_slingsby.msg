@@ -346,7 +346,7 @@ cottage is, come to that."
 "Died of a fever years ago, when the girl was a child. Darnley took it
 hard. That's all there is to it."
 
--thanks alibi | -thanks +time murder | +yesterday you evening | +where +were +you | +sleep +you
+-thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +sleep +you
 "I left Darnley alive at 10:30 and it's damn nonsense to suggest I
 shot him with all the house awake and then waited to see what would
 happen. At 11:30 I was asleep like a good Christian, and the Devil

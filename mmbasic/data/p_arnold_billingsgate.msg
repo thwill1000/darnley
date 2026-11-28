@@ -360,7 +360,7 @@ does not come up to the house after dark unless sent for."
 "The late Mrs. Darnley passed away when Miss Millicent was a child, sir
 - a fever. It was a sad time for the house."
 
--thanks alibi | -thanks +time murder | +yesterday you evening | +where +were +you | +sleep +you
+-thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +sleep +you
 "I was with Mrs. Goodbody and young Norah in my pantry at both 10:30
 and 11:30."
 
