@@ -82,9 +82,9 @@ letter
 correspondence with me - I only know he'd agreed I might marry Arthur."
 
 +wine (glass/glasses) | billiards
-"The gentlemen went off to billiards after dinner while Sarah and I
-had coffee in the lounge. I never went into the billiard room, so I
-couldn't tell you whose wine glasses those are."
+"The gentlemen went off to billiards after dinner - Daddy, Sir Redvers
+and Arthur - while Sarah and I had coffee in the lounge. I never went into
+the billiard room, so I couldn't tell you whose wine glasses those are."
 
 key
 "Daddy kept his study keys on him always - he was fussy about it. I

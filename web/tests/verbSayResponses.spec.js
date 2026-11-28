@@ -876,7 +876,13 @@ describe('verbSay() against the real template/suspect .msg files', () => {
     assertResponse('Who played billiards after dinner?', 'We had a frame or two after dinner', true);
 
     target('redvers');
-    assertResponse('Who played billiards after dinner?', 'A game and some port.', true);
+    assertResponse('Who played billiards after dinner?', 'A game of billiards and some port.', true);
+
+    target('goodbody');
+    assertResponse('Who played billiards after dinner?', 'Mr. B. took the port through to the billiard room', true);
+
+    target('bagsby');
+    assertResponse('Who played billiards after dinner?', 'The master, Sir Redvers and Mr. Coniston had their port', true);
   });
 
   it('Whose is the stub in the ashtray?', () => {

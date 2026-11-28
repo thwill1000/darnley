@@ -1149,7 +1149,13 @@ Sub test_billiard_glasses()
   assert_response("Who played billiards after dinner?", "We had a frame or two after dinner", 1)
 
   target_suspect("redvers")
-  assert_response("Who played billiards after dinner?", "A game and some port.", 1)
+  assert_response("Who played billiards after dinner?", "A game of billiards and some port.", 1)
+
+  target_suspect("goodbody")
+  assert_response("Who played billiards after dinner?", "Mr. B. took the port through to the billiard room", 1)
+
+  target_suspect("bagsby")
+  assert_response("Who played billiards after dinner?", "The master, Sir Redvers and Mr. Coniston had their port", 1)
 End Sub
 
 Sub test_ashtray()
