@@ -79,7 +79,7 @@ repeated the same piece again and again."
 
 letter
 "A letter? I don't know anything about it. Daddy didn't discuss his
-correspondence with me - I only know he'd agreed I might marry Arthur."
+correspondence with me."
 
 +wine (glass/glasses) | billiards
 "The gentlemen went off to billiards after dinner - Daddy, Sir Redvers
@@ -118,8 +118,9 @@ I shouldn't be at all surprised if someone had crossed him."
 the music room, and I never saw Daddy again."
 
 +(colonel/father) +arthur +opinion
-"Daddy gave his consent yesterday, which I'd waited so long for. He never told
-me what he thought of Arthur, only that I might marry him."
+"He must have thought well enough of him, or he'd never have given his
+consent. He never told me what he made of Arthur, though - not in so many
+words."
 
 +(colonel/father) -who opinion
 "Daddy was a tyrant but always kind to me. He was always fearful that

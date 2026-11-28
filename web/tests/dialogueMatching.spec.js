@@ -603,6 +603,42 @@ describe('verbSay() against the real template/suspect .msg files', () => {
     });
   }
 
+  it('What did the Colonel think of Arthur?', () => {
+    all('colonel opinion of arthur response', [
+      'What did the Colonel think of Arthur?',
+      'Did Mr Darnley like Arthur?',
+      "What was the Colonel's opinion of Arthur Coniston?",
+      'Did Sebastian approve of Arthur?',
+      "What was Darnley's impression of Arthur?",
+      'Did the deceased trust Arthur?',
+      'Did the Colonel approve of Arthur marrying Millicent?',
+      'Did the Colonel and Arthur get along?',
+      'Were the Colonel and Arthur friends?',
+      'Were the Colonel and Arthur friendly?',
+    ]);
+
+    const cases = [
+      ['sarah', "I couldn't tell you what Sebastian thought of him"],
+      ['millicent', 'He must have thought well enough of him'],
+      ['redvers', 'No idea. Darnley never mentioned the fellow'],
+      ['billingsgate', 'It is not my place to say what the master thought'],
+      ['goodbody', "He can't have thought badly of him, dear"],
+      ['bagsby', "He must've liked him, sir"],
+      ['mellors', 'Never saw the two of them together.'],
+      ['constable', 'Never met the Colonel, sir'],
+      ['chester', "The cat's ears flick at the question"],
+    ];
+    for (const [key, expected] of cases) {
+      target(key);
+      assertResponse('What did the Colonel think of Arthur?', expected, true);
+    }
+
+    // Arthur answers about himself, including the "you" form.
+    target('arthur');
+    assertResponse('What did the Colonel think of Arthur?', 'Decent old buffer.', true);
+    assertResponse('What did the Colonel think of you?', 'Decent old buffer.', true);
+  });
+
   it('Tell me about the ginger cat.', () => {
     all('chester cat response', ['cat', 'Tell me about the ginger cat']);
   });
