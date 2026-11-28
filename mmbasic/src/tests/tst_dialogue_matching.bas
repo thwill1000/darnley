@@ -869,7 +869,7 @@ Sub test_colonel_opinion_arthur()
   assert_response("What did your husband think of Arthur?", "I couldn't tell you what Sebastian thought of him", 1)
 
   target_suspect("millicent")
-  assert_response("What did your father think of Arthur?", "Daddy gave his consent yesterday", 1)
+  assert_response("What did your father think of Arthur?", "He must have thought well enough of him", 1)
 
   ' Arthur answers about himself, including the "you" form.
   target_suspect("arthur")
