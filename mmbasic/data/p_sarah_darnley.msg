@@ -116,8 +116,9 @@ I'm at a loss about the letter."
 can tell you."
 
 +wine (glass/glasses) | billiards
-"The gentlemen went off to billiards over their port while Millicent and I
-had coffee in the lounge. I never went into the billiard room yesterday."
+"The gentlemen went off to billiards over their port - Sebastian, Sir
+Redvers and Arthur - while Millicent and I had coffee in the lounge. I
+never went into the billiard room yesterday."
 
 key
 "Sebastian never let the study keys out of his pocket, so far as I

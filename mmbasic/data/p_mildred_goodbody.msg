@@ -93,6 +93,11 @@ letter
 "A letter, dear? That's not something that'd cross my kitchen table.
 You'd best ask Mr. B., he sees to the master's post."
 
++wine (glass/glasses) | billiards
+"Mr. B. took the port through to the billiard room for the Colonel,
+Sir Redvers and Mr. Coniston, dear. I stayed in my kitchen, so whose
+glasses got left about I couldn't tell you."
+
 key
 "The Colonel had his and Mr. B. has his, dear, and neither of them
 would hand them round for love nor money. Mr. B. keeps his on him

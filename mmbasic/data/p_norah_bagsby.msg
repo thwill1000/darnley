@@ -79,6 +79,11 @@ letter
 "A letter? I wouldn't know anything about that, sir. I don't touch
 the master's correspondence, that's not my place."
 
++wine (glass/glasses) | billiards
+"The master, Sir Redvers and Mr. Coniston had their port in the billiard
+room, sir - Mr. B. took it through. I was serving the ladies' coffee, so I
+never went in, honest."
+
 key
 "Mr. B. has keys to ever so many things, sir, but he'd never let me
 touch them. He keeps them on him, and I was asleep in the same room

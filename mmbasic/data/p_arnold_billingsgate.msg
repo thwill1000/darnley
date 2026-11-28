@@ -101,8 +101,9 @@ letter
 attend the study again, so I could not say what was taken from it."
 
 +wine (glass/glasses) | billiards
-"I served port to the gentlemen in the billiard room and withdrew a
-little after nine, sir. I have not been in there since."
+"I served port to the gentlemen in the billiard room - the Colonel, Sir
+Redvers and Mr. Coniston - and withdrew a little after 9:00. I have not been
+in there since."
 
 key
 "The Colonel kept the study keys on his person, sir, and I keep mine on

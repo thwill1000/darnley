@@ -96,7 +96,8 @@ letter
 he said it to my face - we were friends twenty years."
 
 +wine (glass/glasses) | billiards
-"A game and some port. Tidying up after is the servants' business."
+"A game of billiards and some port. Darnley, young Coniston and myself,
+until 9:30 or so. Tidying up after is the servants' business."
 
 +(ashtray/ashtrays) (cigar/cheroot)
 "I smoke my pipe and the occasional Havana. Don't ask me who else uses

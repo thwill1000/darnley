@@ -97,8 +97,8 @@ that I could marry Millicent."
 Colonel's decanters, old boy."
 
 +wine (glass/glasses) | billiards
-"We had a frame or two after dinner before joining the ladies. Whose glass is
-whose, I couldn't say, old boy."
+"We had a frame or two after dinner - Darnley, Slingsby and I - before
+joining the ladies. Whose glass is whose, I couldn't say, old boy."
 
 +(ashtray/ashtrays) (cigar/cheroot)
 "The brass one in the music room? I had a cigar there after Millicent
