@@ -87,9 +87,15 @@ Sub init_darnley()
 
   If script$ = "" Then
     Option Console Both
-    On Error Skip ' Ignore failure to set Mode on PicoCalc
-    Mode Choice(InStr(Mm.Device$, "PicoMite"), 2, 7)
-    Font 7
+    If InStr(Mm.Device$, "PicoMite") Then
+      If InStr(Mm.Device$, "VGA") Then
+        Mode 2
+      ElseIf InStr(Mm.Device$, "HDMI") Then
+        Mode 5
+      EndIf
+    ElseIf
+      Mode 7
+    EndIf
   EndIf
 
   init_advent(data_file$, nogfx%, nocolour%, script$)
