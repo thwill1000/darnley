@@ -36,7 +36,7 @@ sys.provides("console")
 Dim con_output$
 
 Sub con.print(s$)
-  Cat con_output$, Left$(s$, 128 - Len(con_output$))
+  Cat con_output$, Left$(s$, 255 - Len(con_output$))
 End Sub
 
 Sub con.flush()
@@ -165,6 +165,13 @@ add_test("Did you slam the door?", "test_door_slam")
 add_test("Who is Millicent's mother?", "test_millicent_mother")
 add_test("Were you in the music room last night?", "test_were_you_in_room")
 add_test("Did you see anything suspicious?", "test_suspicious")
+add_test("Where is Sarah? (and the other suspects)", "test_where_is_suspect")
+add_test("Where is a suspect this suspect knows nothing about?", "test_where_is_unknown")
+add_test("Where is something that isn't a suspect?", "test_where_is_non_suspect")
+add_test("Where is the butler's pantry? (place names are excluded)", "test_where_is_pantry")
+add_test("Where was Arthur? (still the vouch response)", "test_where_was_vouches")
+add_test("Where is the suspect themselves? (self answer)", "test_where_is_self")
+add_test("Billingsgate knows where everyone is", "test_where_is_butler_knows")
 add_test("I accuse you! (but don't have all the clues)", "test_premature_accusation")
 add_test("I accuse you! (the first time)", "test_first_accusation")
 add_test("I accuse you! (subsequent times)", "test_subsequent_accusation")
@@ -236,6 +243,27 @@ Sub assert_response(cmd$, expected$, partial%, narration%)
     Const wanted$ = "[[speech:" + str.quote$(expected$) + "]]" + sys.CRLF$
     assert_string_equals(wanted$, con_output$)
   EndIf
+End Sub
+
+Sub assert_response_exact_equals(cmd$, expected$)
+  con_output$ = ""
+
+  Local result% = parse_common("say " + cmd$)
+  assert_int_equals(0, result%)
+
+  result% = verb_say()
+  assert_int_equals(1, result%)
+
+  Local expected_len% = Len(expected$), actual_len% = Len(con_output$)
+  assert_int_equals(expected_len%, actual_len%)
+
+  Const chunk_size% = 60
+  Local i% = 1, n%
+  Do While i% <= expected_len%
+    n% = Min(chunk_size%, expected_len% - i% + 1)
+    assert_string_equals(Mid$(expected$, i%, n%), Mid$(con_output$, i%, n%))
+    Inc i%, chunk_size%
+  Loop
 End Sub
 
 Sub test_greeting()
@@ -1651,7 +1679,7 @@ Sub test_gamekeepers_cottage()
   target_suspect("mellors")
   assert_response("tell me about the cottage", "This is my cottage. Door's open to anyone", 1)
   assert_response("tell me about your cottage", "This is my cottage. Door's open to anyone", 1)
-  assert_response("what about the maze", "Do I look like I'd know anything about that?")
+  assert_response("what about the maze", "Do I look like I'd know anything about that?", 1)
 End Sub
 
 Sub test_dinner()
@@ -1802,6 +1830,72 @@ Sub test_suspicious()
   assert_response("did you see anything suspicious", "Nothing I could tell you, sir.", 1)
 End Sub
 
+Sub test_where_is_suspect()
+  assert_response("where is sarah", "where is sarah response")
+  assert_response("Where's Sarah?", "where is sarah response")
+  assert_response("where can I find Sarah", "where is sarah response")
+  assert_response("where is millicent", "where is millicent response")
+  assert_response("where is arthur", "where is arthur response")
+  assert_response("where is redvers", "where is redvers response")
+  assert_response("where is the butler", "where is butler response")
+  assert_response("where is the cook", "where is cook response")
+  assert_response("where is the maid", "where is maid response")
+  assert_response("where is the gamekeeper", "where is mellors response")
+  assert_response("where is the cat", "where is cat response")
+  assert_response("where is the constable", "where is constable response")
+
+  ' Topical entries that tie at 2 keep priority.
+  assert_response("Where is Slingsby staying?", "redvers sleeping response")
+  assert_response("Where is Coniston staying?", "arthur sleeping response")
+End Sub
+
+Sub test_where_is_unknown()
+  target_suspect("redvers")
+  assert_response("where is sarah", "No idea. Do I look like a hall porter?")
+  assert_response("where is the cook", "No idea. Do I look like a hall porter?")
+End Sub
+
+Sub test_where_is_non_suspect()
+  assert_response("where", "unhandled question response")
+  assert_response("where is the library", "unhandled question response")
+
+  ' Topical entries keep priority over the generic where fallback.
+  assert_response("where is the handkerchief", "handkerchief response")
+  assert_response("Where's your handkerchief?", "handkerchief response")
+End Sub
+
+Sub test_where_is_pantry()
+  assert_response("where is the butler's pantry", "arnold response")
+  assert_response("where is mellors cottage", "gamekeepers cottage response")
+End Sub
+
+Sub test_where_was_vouches()
+  assert_response("where was arthur last night", "vouch for arthur response")
+  assert_response("where did redvers sleep", "redvers sleeping response")
+  assert_response("where were you at 10:30", "alibi response")
+End Sub
+
+Sub test_where_is_self()
+  target_suspect("arthur")
+  assert_response("where is arthur", "Right here, old boy.", 1)
+  target_suspect("mellors")
+  assert_response("where is mellors", "Where d'you think? My cottage.", 1)
+  target_suspect("millicent")
+  assert_response("where is your stepmother", "Upstairs in the morning room, I believe.", 1)
+End Sub
+
+Sub test_where_is_butler_knows()
+  target_suspect("billingsgate")
+  assert_response("where is sarah", "Mrs. Darnley is in the morning room, sir.")
+  assert_response("where is millicent", "Miss Millicent is in the lounge, sir.")
+  assert_response("where is arthur", "Mr. Coniston is in the music room, sir.")
+  assert_response("where is redvers", "Sir Redvers is in the billiard room, sir.")
+  assert_response("where is the cook", "Mrs. Goodbody is in the kitchen, sir.")
+  assert_response("where is the maid", "Norah is upstairs in the servants' quarters, sir, seeing to the beds.")
+  assert_response("where is mellors", "Mr. Mellors keeps to the grounds, sir.", 1)
+  assert_response("where is the constable", "The constable is at the gate on the drive, sir.")
+End Sub
+
 Sub test_premature_accusation()
   assert_response("accuse", "premature accusation response")
   assert_response("guilty", "premature accusation response")
@@ -1948,11 +2042,17 @@ Sub test_question_fallback()
   assert_response("Whose shoes are these?", "unhandled question response")
 
   target_suspect("sarah")
-  assert_response("Where is your mother?", "I'm afraid I really couldn't say.", 1)
+  Local expected$ = "[[speech:"
+  Cat expected$, str.quote$("I'm afraid I really couldn't say. This has all been such a terrible shock.") + "]]"
+  Cat expected$, sys.CRLF$
+  Cat expected$, sys.CRLF$
+  Cat expected$, "[[red:That wasn't recognised. Try rephrasing it, or ask about a person, place, object or clue.]]"
+  Cat expected$, sys.CRLF$
+  assert_response_exact_equals("What colour is the moon?", expected$)
 
   reset_flags("x_newspaper")
   target_suspect("redvers")
-  assert_response("Do you like soup?", "No idea whatsoever. Can we stick to the point?")
+  assert_response("Do you like soup?", "No idea whatsoever. Can we stick to the point?", 1)
 End Sub
 
 ' No keyword line matches - falls through to "*"
@@ -1961,4 +2061,12 @@ Sub test_wildcard_fallback()
   assert_response("doormat", "wildcard response")
   assert_response("door-mat", "wildcard response")
   assert_response("Tell me about the sleeping draught", "wildcard response")
+
+  target_suspect("sarah")
+  Local expected$ = "[[speech:" + str.quote$("I'm not sure what you'd have me say to that, Inspector.") + "]]"
+  Cat expected$, sys.CRLF$
+  Cat expected$, sys.CRLF$
+  Cat expected$, "[[red:That wasn't recognised. Try rephrasing it, or ask about a person, place, object or clue.]]"
+  Cat expected$, sys.CRLF$
+  assert_response_exact_equals("Arsenic and old lace", expected$)
 End Sub

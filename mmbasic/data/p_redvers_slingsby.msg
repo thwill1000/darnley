@@ -347,7 +347,7 @@ evening, nor any particular wish to."
 "Never laid eyes on the fellow last night. Don't even know where his
 cottage is, come to that."
 
-+mother +(millicent/natural/real/birth/die) when | +wife +(first/previous) +colonel
++mother +millicent (natural/real/birth/die) when | +wife +(first/previous) +colonel
 "Died of a fever years ago, when the girl was a child. Darnley took it
 hard. That's all there is to it."
 
@@ -409,6 +409,15 @@ there myself, so you'll have to ask him or the butler for the details."
 +(body/colonel) where
 "In the study, so I'm told. I haven't been in to look, and I can't say
 I've any wish to."
+
++where +arthur
+"The young pup? In the music room, last I looked, smoking those damned expensive cigarettes."
+
++where +(redvers/you)
+"I'm here, aren't I? Billiard room. Where the devil did you expect me to be?"
+
++where +(sarah/millicent/arthur/redvers/servant/mellors/gamekeeper/chester/cat/policeman) -(bedroom/room/pantry/cottage)
+"No idea. Do I look like a hall porter?"
 
 clues evidence found discovered proof
 "Haven't the faintest what you've dug up, and I don't much care to
@@ -511,7 +520,13 @@ explain mean meant repeat clarify elaborate
 "I said what I meant, man. Don't make me say it twice."
 
 (who/whose/whom/why/what/where/when/how/which/?)
-"No idea whatsoever. Can we stick to the point?"
+"No idea whatsoever. Can we stick to the point?"@
+@
+[[red:That wasn't recognised. Try rephrasing it, or ask about a person, place,
+object or clue.]]
 
 *
-"Don't know what you expect me to make of that, man."
+"Don't know what you expect me to make of that, man."@
+@
+[[red:That wasn't recognised. Try rephrasing it, or ask about a person, place,
+object or clue.]]

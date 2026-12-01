@@ -282,7 +282,7 @@ daimler car motor saloon garage
 +(mellors/gamekeeper) +(confirm/corroborate/vouch/alibi/with) you | +(mellors/gamekeeper) +where +was
 "vouch for mellors response"
 
-+mother +(millicent/natural/real/birth/die) when | +wife +(first/previous) +colonel
++mother +millicent (natural/real/birth/die) when | +wife +(first/previous) +colonel
 "millicent's mother response"
 
 -thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +sleep +you
@@ -328,13 +328,46 @@ daimler car motor saloon garage
 +(body/colonel) where
 "body location response"
 
++where +sarah -(bedroom/room)
+"where is sarah response"
+
++where +millicent -(bedroom/room)
+"where is millicent response"
+
++where +arthur
+"where is arthur response"
+
++where +redvers
+"where is redvers response"
+
++where +(billingsgate/butler) -pantry
+"where is butler response"
+
++where +(goodbody/cook)
+"where is cook response"
+
++where +(bagsby/maid)
+"where is maid response"
+
++where +(mellors/gamekeeper) -cottage
+"where is mellors response"
+
++where +(cat/chester/ginger)
+"where is cat response"
+
++where +(officer/policeman)
+"where is constable response"
+
++where +(sarah/millicent/arthur/redvers/servant/mellors/gamekeeper/chester/cat/policeman) -(bedroom/room/pantry/cottage)
+"where is suspect unknown response"
+
 clues evidence found discovered proof
 "evidence response"
 
 +summerhouse -handkerchief -cigarette
 "summer house response"
 
-gamekeeper cottage
+(gamekeeper/mellors) cottage
 "gamekeepers cottage response"
 
 # Double count 'affair' for 2 points

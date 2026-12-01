@@ -109,7 +109,7 @@ who was in the house."
 -you +(when/time) +(die/murder)
 "Couldn't say, sir. I only came on duty this morning."
 
-+mother +(millicent/natural/real/birth/die) when | +wife +(first/previous) +colonel
++mother +millicent (natural/real/birth/die) when | +wife +(first/previous) +colonel
 "Couldn't say, sir. I don't know the family."
 
 +(motive/reason/would) why murder
@@ -130,6 +130,12 @@ account, I believe."
 "In the study, sir, same as when it was found. Nobody's to go in or move
 anything until you say so."
 
++where +(officer/policeman)
+"Here at the gate, sir, where I was posted. I've not left it."
+
++where +(sarah/millicent/arthur/redvers/servant/mellors/gamekeeper/chester/cat/policeman) -(bedroom/room/pantry/cottage)
+"Couldn't say, sir. I've not left the gate."
+
 -constable +(police/scotland/yard/inspector/detective) investigation opinion here
 "Glad to have you here, sir. I'll keep the drive clear and pass
 along anyone who needs to come through."
@@ -145,7 +151,13 @@ explain mean meant repeat clarify elaborate
 "I've told you all I know, sir."
 
 (who/whose/whom/why/what/where/when/how/which/?)
-"Can't help you there, sir - I'm only posted at the gate."
+"Can't help you there, sir - I'm only posted at the gate."@
+@
+[[red:That wasn't recognised. Try rephrasing it, or ask about a person, place,
+object or clue.]]
 
 *
-"Not much I can say to that, sir - I just mind the gate."
+"Not much I can say to that, sir - I just mind the gate."@
+@
+[[red:That wasn't recognised. Try rephrasing it, or ask about a person, place,
+object or clue.]]
