@@ -324,7 +324,7 @@ Course, we was asleep by 10:30, so I couldn't swear to any of us after that."
 "Nothing to do with me, dear. Mr. Mellors keeps to his cottage of an
 evening, same as always. I couldn't vouch for him one way or another."
 
-+mother +(millicent/natural/real/birth/die) when | +wife +(first/previous) +colonel
++mother +millicent (natural/real/birth/die) when | +wife +(first/previous) +colonel
 "Before my time, dear. A fever when Miss Millicent was little, so I'm
 told. Poor mite."
 
@@ -386,6 +386,27 @@ about it after, same as the rest of us."
 +(body/colonel) where
 "In the study, dear, so they tell me. I've not set foot in there myself,
 and don't intend to."
+
++where +(billingsgate/butler) -pantry
+"Mr. B.? In his pantry, dear, through that door."
+
++where +(goodbody/cook/you)
+"In my kitchen, dear, where I always am. Where did you think?"
+
++where +(bagsby/maid)
+"Norah's upstairs seeing to the beds, dear, if she's not slacking."
+
++where +(mellors/gamekeeper) -cottage
+"Down at his cottage, I'd think, dear, or out on the grounds with his traps."
+
++where +(cat/chester/ginger)
+"That cat? Stables, dear, unless he's smelt my kitchen."
+
++where +(officer/policeman)
+"The young constable? Stood out at the gate. I took him a cup of tea earlier."
+
++where +(sarah/millicent/arthur/redvers/servant/mellors/gamekeeper/chester/cat/policeman) -(bedroom/room/pantry/cottage)
+"Couldn't say, dear. I've been in my kitchen all morning."
 
 clues evidence found discovered proof
 "That's your business, dear, not mine. I wouldn't know a clue if it
@@ -479,7 +500,13 @@ explain mean meant repeat clarify elaborate
 "I said what I said, dear. Ask me something I can answer."
 
 (who/whose/whom/why/what/where/when/how/which/?)
-"I'm afraid you're asking the wrong person, dear."
+"I'm afraid you're asking the wrong person, dear."@
+@
+[[red:That wasn't recognised. Try rephrasing it, or ask about a person, place,
+object or clue.]]
 
 *
-"I don't rightly know what to make of that, dear."
+"I don't rightly know what to make of that, dear."@
+@
+[[red:That wasn't recognised. Try rephrasing it, or ask about a person, place,
+object or clue.]]

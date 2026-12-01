@@ -310,7 +310,7 @@ after we all dropped off, though."
 "I don't know anything about Mr. Mellors of an evening, sir. He
 doesn't come up to the house after dark unless he's sent for."
 
-+mother +(millicent/natural/real/birth/die) when | +wife +(first/previous) +colonel
++mother +millicent (natural/real/birth/die) when | +wife +(first/previous) +colonel
 "She died long before I came, sir. Mrs. G. says it was a fever, and
 Miss Millicent only little."
 
@@ -366,6 +366,27 @@ commotion started."
 +(body/colonel) where
 "In the study, sir. I haven't been in - I don't think I could look, if
 I'm honest."
+
++where +sarah -(bedroom/room)
+"Mrs. Sarah's in the morning room, sir. I took her a tray earlier."
+
++where +(billingsgate/butler) -pantry
+"Mr. B. is in his pantry, sir."
+
++where +(goodbody/cook)
+"Mrs. G. will be in the kitchen, sir, like always."
+
++where +(bagsby/maid/you)
+"Me, sir? I'm here, in the servants' quarters, doing the beds."
+
++where +(cat/chester/ginger)
+"Chester? Down at the stables, sir, I think."
+
++where +(officer/policeman)
+"He's out at the gate, sir. I saw him from the landing window."
+
++where +(sarah/millicent/arthur/redvers/servant/mellors/gamekeeper/chester/cat/policeman) -(bedroom/room/pantry/cottage)
+"I wouldn't know, sir. Nobody tells me anything."
 
 clues evidence found discovered proof
 "I don't know anything about that, sir. I hope you find whatever
@@ -455,7 +476,13 @@ explain mean meant repeat clarify elaborate
 "I'm ever so sorry, sir, I don't know how else to say it."
 
 (who/whose/whom/why/what/where/when/how/which/?)
-"I wouldn't know about that. Nobody tells me anything."
+"I wouldn't know about that. Nobody tells me anything."@
+@
+[[red:That wasn't recognised. Try rephrasing it, or ask about a person, place,
+object or clue.]]
 
 *
-"Oh - is that something I ought to know, sir? I'm ever so sorry."
+"Oh - is that something I ought to know, sir? I'm ever so sorry."@
+@
+[[red:That wasn't recognised. Try rephrasing it, or ask about a person, place,
+object or clue.]]

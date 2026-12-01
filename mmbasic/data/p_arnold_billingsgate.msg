@@ -360,7 +360,7 @@ retired, though - I was asleep myself until Mr. Coniston woke me."
 "I have no knowledge of Mr. Mellors' movements last night, sir. He
 does not come up to the house after dark unless sent for."
 
-+mother +(millicent/natural/real/birth/die) when | +wife +(first/previous) +colonel
++mother +millicent (natural/real/birth/die) when | +wife +(first/previous) +colonel
 "The late Mrs. Darnley passed away when Miss Millicent was a child, sir
 - a fever. It was a sad time for the house."
 
@@ -427,6 +427,37 @@ you that for a certainty - I felt the catch myself before I turned it."
 +(body/colonel) where
 "In the study, sir, upon the rug - just as Mr. Coniston and I found him.
 I understand nothing has been moved since."
+
++where +sarah -(bedroom/room)
+"Mrs. Darnley is in the morning room, sir."
+
++where +millicent -(bedroom/room)
+"Miss Millicent is in the lounge, sir."
+
++where +arthur
+"Mr. Coniston is in the music room, sir."
+
++where +redvers
+"Sir Redvers is in the billiard room, sir."
+
++where +(billingsgate/butler/you) -pantry
+"I am in my pantry, sir, at your disposal."
+
++where +(goodbody/cook)
+"Mrs. Goodbody is in the kitchen, sir."
+
++where +(bagsby/maid)
+"Norah is upstairs in the servants' quarters, sir, seeing to the beds."
+
++where +(mellors/gamekeeper) -cottage
+"Mr. Mellors keeps to the grounds, sir. His cottage most likely, though I could
+not swear he is not somewhere about the estate."
+
++where +(cat/chester/ginger)
+"Chester will be at the stables, sir, as ever."
+
++where +(officer/policeman)
+"The constable is at the gate on the drive, sir."
 
 clues evidence found discovered proof
 "I couldn't say what you have found, sir, nor would I presume to
@@ -526,7 +557,13 @@ explain mean meant repeat clarify elaborate
 "I regret that I cannot put it more plainly, sir."
 
 (who/whose/whom/why/what/where/when/how/which/?)
-"I don't believe that falls within my knowledge, I'm afraid."
+"I don't believe that falls within my knowledge, I'm afraid."@
+@
+[[red:That wasn't recognised. Try rephrasing it, or ask about a person, place,
+object or clue.]]
 
 *
-"I'm not sure what response you'd be expecting to that, sir."
+"I'm not sure what response you'd be expecting to that, sir."@
+@
+[[red:That wasn't recognised. Try rephrasing it, or ask about a person, place,
+object or clue.]]

@@ -226,7 +226,7 @@ stable door as if expecting dinner.@
 @
 "Mrp."
 
-+mother +(millicent/natural/real/birth/die) when | +wife +(first/previous) +colonel
++mother +millicent (natural/real/birth/die) when | +wife +(first/previous) +colonel
 The cat knows nothing of the late Mrs. Darnley, and cares less.@
 @
 "Mrow."
@@ -253,6 +253,17 @@ The cat shows no interest whatsoever in broken glass, being some
 distance from where it happened.@
 @
 "Mrow?"
+
++where +(cat/chester/ginger)
+The cat regards you calmly from his straw-lined doorway, plainly of the
+opinion that you are looking right at him.@
+@
+"Mrow."
+
++where +(sarah/millicent/arthur/redvers/servant/mellors/gamekeeper/chester/cat/policeman) -(bedroom/room/pantry/cottage)
+The cat gives a slow blink and declines to say where anyone is.@
+@
+"Mrow."
 
 -constable +(police/scotland/yard/inspector/detective) investigation opinion here
 He sniffs your trouser leg, decides you'll do, and headbutts your

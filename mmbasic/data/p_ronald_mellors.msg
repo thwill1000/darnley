@@ -267,7 +267,7 @@ cottage."
 "Nobody vouches for me of an evening, and I don't ask them to. I was
 alone, same as always."
 
-+mother +(millicent/natural/real/birth/die) when | +wife +(first/previous) +colonel
++mother +millicent (natural/real/birth/die) when | +wife +(first/previous) +colonel
 "Dead long since, before my time here. Fever, I heard. Nothing to do
 with me."
 
@@ -324,6 +324,15 @@ do with me - I was in my cottage the whole time."
 +(body/colonel) where
 "In the study, so I was told. Nothing to do with me - I keep to the grounds."
 
++where +(mellors/gamekeeper/you) -cottage
+"Where d'you think? My cottage. Look around you."
+
++where +(cat/chester/ginger)
+"Stables, where he always is. Earns his keep there."
+
++where +(sarah/millicent/arthur/redvers/servant/mellors/gamekeeper/chester/cat/policeman) -(bedroom/room/pantry/cottage)
+"Not my business where folk get to."
+
 clues evidence found discovered proof
 "Not my concern what you've found. I've told you what I know.
 Rest's up to you."
@@ -332,7 +341,7 @@ Rest's up to you."
 "No reason for me to go in there. Croquet and tea's not my line - I've
 got the grounds to see to."
 
-gamekeeper cottage | yourself cottage
+(gamekeeper/mellors/your) cottage
 "This is my cottage. Door's open to anyone who's got a warrant."
 
 +affair +affair sarah mellors summerhouse
@@ -418,7 +427,13 @@ explain mean meant repeat clarify elaborate
 "Said all I'm going to."
 
 (who/whose/whom/why/what/where/when/how/which/?)
-"Do I look like I'd know anything about that?"
+"Do I look like I'd know anything about that?"@
+@
+[[red:That wasn't recognised. Try rephrasing it, or ask about a person, place,
+object or clue.]]
 
 *
-"Don't know what you want me to say to that."
+"Don't know what you want me to say to that."@
+@
+[[red:That wasn't recognised. Try rephrasing it, or ask about a person, place,
+object or clue.]]

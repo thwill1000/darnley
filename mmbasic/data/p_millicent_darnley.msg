@@ -126,7 +126,7 @@ words."
 "Daddy was a tyrant but always kind to me. He was always fearful that
 Sarah would leave him for a younger man."
 
-+(sarah/mother) -affair opinion
++(sarah/mother/stepmother) -affair opinion
 "We got on well enough though it is difficult to have a stepmother
 who is almost the same age. I thought she would leave Daddy some day
 as soon as she found a lover. But, of course, she would need Daddy's
@@ -320,7 +320,7 @@ got up to on his own."
 "I'm not sure how I'm meant to vouch for myself, Inspector - I was
 alone in my room the whole time."
 
-+(sarah/mother) -affair +(confirm/corroborate/vouch/alibi/with) you | +(sarah/mother) -affair +where +was
++(sarah/mother/stepmother) -affair +(confirm/corroborate/vouch/alibi/with) you | +(sarah/mother/stepmother) -affair +where +was
 "I fell asleep listening to her playing, so I really couldn't swear to
 when she stopped, or started again for that matter."
 
@@ -336,7 +336,7 @@ something I'd notice."
 "I shouldn't think anyone in the house could vouch for Mellors. He
 keeps to himself down at the cottage."
 
-+mother +(millicent/your/natural/real/birth/die) when | +wife +(first/previous) +colonel
++mother +(millicent/your) (natural/real/birth/die) when | +wife +(first/previous) +colonel
 "My own mother died when I was very small - a fever, nothing more than
 that. If you mean Sarah, she's my stepmother; Daddy married her two years
 ago. I scarcely remember my mother, to be honest."
@@ -366,7 +366,7 @@ now."
 about a letter. If Daddy did write to him, he never mentioned it to
 me. But I shouldn't be surprised."
 
--again marriage (colonel/husband/father) (sarah/mother/wife) happy get jealous
+-again marriage (colonel/husband/father) (sarah/mother/stepmother/wife) happy get jealous
 "Daddy was thirty years older than Sarah and never quite trusted
 that she'd stay. I don't think either of them was truly happy,
 if I'm honest. But that's marriage for you, isn't it?"
@@ -401,6 +401,24 @@ find - well. I wasn't there to see it."
 "In the study, on that dreadful rug. I haven't seen it - I don't want
 to, if I can help it."
 
++where +(sarah/mother/stepmother) -(bedroom/room)
+"Upstairs in the morning room, I believe. I haven't seen her since this morning."
+
++where +(millicent/you) -(bedroom/room)
+"I'm here, Inspector. In the lounge, as you can see."
+
++where +arthur
+"In the music room, last I knew. He said he wanted to be quiet for a while."
+
++where +(cat/chester/ginger)
+"Chester will be down at the stables, where he always is."
+
++where +(officer/policeman)
+"The constable is at the gate. I've seen him from the window, standing there in the cold."
+
++where +(sarah/millicent/arthur/redvers/servant/mellors/gamekeeper/chester/cat/policeman) -(bedroom/room/pantry/cottage)
+"I couldn't tell you, Inspector. I haven't kept track of anyone this morning."
+
 clues evidence found discovered proof
 "I don't know what you've found and I'm not sure I want to. Just -
 please be certain, whatever you conclude. It matters rather a lot."
@@ -409,7 +427,7 @@ please be certain, whatever you conclude. It matters rather a lot."
 "We use it for croquet, in summer. I've no reason to go there in this
 weather."
 
-+affair +affair (sarah/mother) mellors summerhouse
++affair +affair (sarah/mother/stepmother) mellors summerhouse
 !requires x_handkerchief x_cigarettes
 She goes quite still, and for a moment says nothing at all.@
 @
@@ -417,7 +435,7 @@ She goes quite still, and for a moment says nothing at all.@
 room, I heard her playing all evening. I really don't think you
 should say things like that."
 
-+affair +affair (sarah/mother) mellors summerhouse
++affair +affair (sarah/mother/stepmother) mellors summerhouse
 "Goodness, what a thing to ask. I don't know anything about that,
 and I'm not sure I want to."
 
@@ -498,7 +516,13 @@ explain mean meant repeat clarify elaborate
 
 (who/whose/whom/why/what/where/when/how/which/?)
 "I'm afraid that is rather outside my knowledge.
-Have you tried asking the servants?"
+Have you tried asking the servants?"@
+@
+[[red:That wasn't recognised. Try rephrasing it, or ask about a person, place,
+object or clue.]]
 
 *
-"I don't follow you, Inspector. Was that a question?"
+"I don't follow you, Inspector. Was that a question?"@
+@
+[[red:That wasn't recognised. Try rephrasing it, or ask about a person, place,
+object or clue.]]

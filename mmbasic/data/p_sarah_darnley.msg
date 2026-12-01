@@ -375,7 +375,7 @@ wasn't paying attention to the servants that evening."
 "I don't see why you should ask me about Mellors' evening, Inspector.
 I'm sure I couldn't tell you."
 
-+mother +(millicent/natural/real/birth/die) when | +wife +(first/previous) +colonel
++mother +millicent (natural/real/birth/die) when | +wife +(first/previous) +colonel
 "Sebastian's first wife died of a fever when Millicent was a little
 girl, long before I knew the family. I never met her."
 
@@ -447,6 +447,21 @@ as everyone else."
 +(body/colonel/husband) where
 "In his study, I'm told - I haven't gone in there myself, and I don't
 think I could bear to."
+
++where +(sarah/you) -(bedroom/room)
+"I am standing right here, Inspector. Where else would I be?"
+
++where +(millicent/daughter) -(bedroom/room)
+"Millicent is in the lounge, I believe. I haven't had the heart to go down and sit with her."
+
++where +(cat/chester/ginger)
+"Chester? Down at the stables, I imagine. He lives there."
+
++where +(officer/policeman)
+"The constable is at the gate, Inspector. I can see him from the window."
+
++where +(sarah/millicent/arthur/redvers/servant/mellors/gamekeeper/chester/cat/policeman) -(bedroom/room/pantry/cottage)
+"I'm afraid I couldn't say, Inspector. You would have to look for yourself."
 
 clues evidence found discovered proof
 "I don't know what you've discovered, Inspector, and I find I'm
@@ -546,7 +561,13 @@ explain mean meant repeat clarify elaborate
 I answered as well as I was able."
 
 (who/whose/whom/why/what/where/when/how/which/?)
-"I'm afraid I really couldn't say. This has all been such a terrible shock."
+"I'm afraid I really couldn't say. This has all been such a terrible shock."@
+@
+[[red:That wasn't recognised. Try rephrasing it, or ask about a person, place,
+object or clue.]]
 
 *
-"I'm not sure what you'd have me say to that, Inspector."
+"I'm not sure what you'd have me say to that, Inspector."@
+@
+[[red:That wasn't recognised. Try rephrasing it, or ask about a person, place,
+object or clue.]]

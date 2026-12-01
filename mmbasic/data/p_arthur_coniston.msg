@@ -356,7 +356,7 @@ notice - servants keep rather different hours to the rest of us."
 "Never even laid eyes on the fellow, far as I recall. Couldn't tell
 you a thing about his evening."
 
-+mother +(millicent/natural/real/birth/die) when | +wife +(first/previous) +colonel
++mother +millicent (natural/real/birth/die) when | +wife +(first/previous) +colonel
 "Died when Millicent was quite small, I gather. Sad business, but
 ancient history, old boy."
 
@@ -429,6 +429,27 @@ were locked and no-one was answering."
 +(body/colonel) where
 "Still in the study, old boy, last I saw - on the carpet, more or less
 where he fell. Billingsgate and I found him there."
+
++where +sarah -(bedroom/room)
+"Sarah? Resting in the morning room, I should think, old boy. Poor girl looked done in."
+
++where +millicent -(bedroom/room)
+"I left her in the lounge, old boy. Best leave her be for now."
+
++where +(arthur/you)
+"Right here, old boy. Music room. Not going anywhere, I assure you."
+
++where +redvers
+"Slingsby? Last I saw he'd stalked off to the billiard room to sulk."
+
++where +(cat/chester/ginger)
+"Chester? Down at the stables, I should think, old boy."
+
++where +(officer/policeman)
+"The constable? Out at the gate, freezing, poor fellow."
+
++where +(sarah/millicent/arthur/redvers/servant/mellors/gamekeeper/chester/cat/policeman) -(bedroom/room/pantry/cottage)
+"Haven't the foggiest, old boy. Best have a look round for yourself."
 
 clues evidence found discovered proof
 "No idea what you've turned up, old boy, and I shan't pretend I'm
@@ -537,7 +558,13 @@ explain mean meant repeat clarify elaborate
 "Sorry, old boy - can't put it any plainer than that."
 
 (who/whose/whom/why/what/where/when/how/which/?)
-"Can't say I know anything about that. Sorry, old boy."
+"Can't say I know anything about that. Sorry, old boy."@
+@
+[[red:That wasn't recognised. Try rephrasing it, or ask about a person, place,
+object or clue.]]
 
 *
-"Can't say that means a great deal to me, old boy, but there it is."
+"Can't say that means a great deal to me, old boy, but there it is."@
+@
+[[red:That wasn't recognised. Try rephrasing it, or ask about a person, place,
+object or clue.]]

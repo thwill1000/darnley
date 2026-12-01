@@ -83,6 +83,11 @@ function assertResponse(cmd, expected, partial = false) {
   }
 }
 
+/** Asserts the response body exactly matches expected (no quoting assumptions). */
+function assertResponseExactEquals(cmd, expected) {
+  expect(respond(cmd)).toBe(expected);
+}
+
 /** Asserts every command in cmds gives the same (full) response. */
 function all(expected, cmds) {
   for (const cmd of cmds) assertResponse(cmd, expected);
@@ -1413,7 +1418,7 @@ describe('verbSay() against the real template/suspect .msg files', () => {
     target('mellors');
     assertResponse('tell me about the cottage', "This is my cottage. Door's open to anyone", true);
     assertResponse('tell me about your cottage', "This is my cottage. Door's open to anyone", true);
-    assertResponse('what about the maze', "Do I look like I'd know anything about that?");
+    assertResponse('what about the maze', "Do I look like I'd know anything about that?", true);
   });
 
   it('What happened at dinner?', () => {
@@ -1591,6 +1596,67 @@ describe('verbSay() against the real template/suspect .msg files', () => {
     }
   });
 
+  it('Where is Sarah? (and the other suspects)', () => {
+    all('where is sarah response', ['where is sarah', "where's Sarah?", 'where can I find Sarah']);
+    assertResponse('where is millicent', 'where is millicent response');
+    assertResponse('where is arthur', 'where is arthur response');
+    assertResponse('where is redvers', 'where is redvers response');
+    assertResponse('where is the butler', 'where is butler response');
+    assertResponse('where is the cook', 'where is cook response');
+    assertResponse('where is the maid', 'where is maid response');
+    assertResponse('where is the gamekeeper', 'where is mellors response');
+    assertResponse('where is the cat', 'where is cat response');
+    assertResponse('where is the constable', 'where is constable response');
+
+    // Topical entries that tie at 2 keep priority.
+    assertResponse('Where is Slingsby staying?', 'redvers sleeping response');
+    assertResponse('Where is Coniston staying?', 'arthur sleeping response');
+  });
+
+  it('Where is a suspect this suspect knows nothing about?', () => {
+    target('redvers');
+    assertResponse('where is sarah', 'No idea. Do I look like a hall porter?');
+    assertResponse('where is the cook', 'No idea. Do I look like a hall porter?');
+  });
+
+  it("Where is something that isn't a suspect?", () => {
+    all('unhandled question response', ['where', 'where is the library']);
+    assertResponse('where is the handkerchief', 'handkerchief response');
+    assertResponse("Where's your handkerchief?", 'handkerchief response');
+  });
+
+  it("Where is the butler's pantry? (place names are excluded)", () => {
+    assertResponse("where is the butler's pantry", 'arnold response');
+    assertResponse('where is mellors cottage', 'gamekeepers cottage response');
+  });
+
+  it('Where was Arthur? (still the vouch response)', () => {
+    assertResponse('where was arthur last night', 'vouch for arthur response');
+    assertResponse('where did redvers sleep', 'redvers sleeping response');
+    assertResponse('where were you at 10:30', 'alibi response');
+  });
+
+  it('Where is the suspect themselves? (self answer)', () => {
+    target('arthur');
+    assertResponse('where is arthur', 'Right here, old boy.', true);
+    target('mellors');
+    assertResponse('where is mellors', "Where d'you think? My cottage.", true);
+    target('millicent');
+    assertResponse('where is your stepmother', 'Upstairs in the morning room, I believe.', true);
+  });
+
+  it('Billingsgate knows where everyone is', () => {
+    target('billingsgate');
+    assertResponse('where is sarah', 'Mrs. Darnley is in the morning room, sir.');
+    assertResponse('where is millicent', 'Miss Millicent is in the lounge, sir.');
+    assertResponse('where is arthur', 'Mr. Coniston is in the music room, sir.');
+    assertResponse('where is redvers', 'Sir Redvers is in the billiard room, sir.');
+    assertResponse('where is the cook', 'Mrs. Goodbody is in the kitchen, sir.');
+    assertResponse('where is the maid', "Norah is upstairs in the servants' quarters, sir, seeing to the beds.");
+    assertResponse('where is mellors', 'Mr. Mellors keeps to the grounds, sir.', true);
+    assertResponse('where is the constable', 'The constable is at the gate on the drive, sir.');
+  });
+
   const accusations = [
     'accuse',
     'guilty',
@@ -1695,11 +1761,15 @@ describe('verbSay() against the real template/suspect .msg files', () => {
     ]);
 
     target('sarah');
-    assertResponse('Where is your mother?', "I'm afraid I really couldn't say.", true);
+    assertResponseExactEquals(
+      'What colour is the moon?',
+      `"I'm afraid I really couldn't say. This has all been such a terrible shock."\n\n` +
+      `[[red:That wasn't recognised. Try rephrasing it, or ask about a person, place, object or clue.]]`,
+    );
 
     target('redvers');
     resetFlags('x_newspaper');
-    assertResponse('Do you like soup?', "No idea whatsoever. Can we stick to the point?");
+    assertResponse('Do you like soup?', "No idea whatsoever. Can we stick to the point?", true);
   });
 
   it('Something nonsensical falls back to the non-question wildcard', () => {
@@ -1709,6 +1779,13 @@ describe('verbSay() against the real template/suspect .msg files', () => {
       'door-mat',
       'Tell me about the sleeping draught',
     ]);
+
+    target('sarah');
+    assertResponseExactEquals(
+      'Arsenic and old lace',
+      `"I'm not sure what you'd have me say to that, Inspector."\n\n` +
+      `[[red:That wasn't recognised. Try rephrasing it, or ask about a person, place, object or clue.]]`,
+    );
   });
 
 });
