@@ -399,7 +399,7 @@ letter was ever delivered, only that the master intended it."
 will say the Colonel was a generous husband, whatever else might be
 said of him."
 
-+(engagement/marriage) millicent arthur when
++(engagement/marriage) millicent arthur when | +arthur +colonel +(yes/agree/agreed/consent/permission/blessing)
 "The Colonel gave his consent only yesterday afternoon, as I
 understand it. Miss Millicent seemed very happy about it indeed."
 

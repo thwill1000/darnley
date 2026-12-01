@@ -1364,6 +1364,8 @@ Sub test_engagement()
   target_suspect("sarah")
   assert_response("Tell me about your daughter's engagement", "Sebastian only agreed to it yesterday afternoon", 1)
 
+  target_suspect("millicent")
+  assert_response("What time did Arthur tell you your father said yes?", "Late yesterday afternoon, before dinner", 1)
 End Sub
 
 Sub test_engagement_letter()
@@ -1377,6 +1379,9 @@ Sub test_engagement_letter()
 
   target_suspect("sarah")
   assert_response("tell me about the engagement", "Sebastian only agreed to it yesterday afternoon", 1)
+
+  target_suspect("millicent")
+  assert_response("What time did Arthur tell you your father said yes?", "Late yesterday afternoon, before dinner", 1)
 End Sub
 
 Sub test_locked_study()

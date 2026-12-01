@@ -300,7 +300,7 @@ of one bad word from a man who'd had too much port."
 "None of my business what goes on in the big house between man and
 wife. I keep to my own affairs."
 
-+(engagement/marriage) millicent arthur when
++(engagement/marriage) millicent arthur when | +arthur +colonel +(yes/agree/agreed/consent/permission/blessing)
 "Didn't hear about it till it was all round the house. Don't know
 the young gentleman well enough to say more than that."
 

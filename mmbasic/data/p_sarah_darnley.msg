@@ -418,7 +418,7 @@ Her expression cools noticeably.@
 haven't the smallest intention of discussing my future, Inspector -
 not while my husband isn't yet in the ground."
 
-+(engagement/marriage) (millicent/daughter) arthur when
++(engagement/marriage) (millicent/daughter) arthur when | +arthur +colonel +(yes/agree/agreed/consent/permission/blessing)
 "Sebastian only agreed to it yesterday afternoon. Millicent was
 positively glowing when she told me. Arthur asked us not to raise it
 with Sebastian until he had announced it himself, so I didn't. Now,
