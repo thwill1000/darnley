@@ -286,6 +286,10 @@ shortly after 10:30 until Mr. Coniston woke me at 11:30."
 roast pheasant and an apple charlotte. I served port in the billiard
 room and withdrew a little after 9:00."
 
+(suspicious/suspiciously/unusual/strange/peculiar/ordinary/odd)
+"Nothing, sir, until Mr. Coniston woke me. I was cleaning boots in the
+kitchen until the bang at 10:30, and saw no-one in that time."
+
 -dinner events yesterday murder last happened happened
 "Last night I waited on the guests at dinner. There was the family,
 Mr. Coniston, and Sir Redvers, who had arrived unannounced in the afternoon.

@@ -219,6 +219,10 @@ go past the kitchen door up there."
 (dinner/supper/coffee)
 "Wasn't at the house for dinner. I was at my cottage."
 
+(suspicious/suspiciously/unusual/strange/peculiar/ordinary/odd)
+"Saw nothing, and I'd have seen it. Snow shows every track and there
+wasn't one on my rounds at 8:00. After that I was in my cottage."
+
 -dinner events yesterday murder last happened happened
 "Last night I did my last rounds at 8:00. I saw nothing suspicious. I spent the
 rest of the evening at home and went to bed at 10:00. I didn't hear any strange

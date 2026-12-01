@@ -307,6 +307,12 @@ Millicent and I had coffee in the lounge. Nobody said anything about
 Millicent and Arthur - Arthur had asked us to leave it for Sebastian to
 announce."
 
+(suspicious/suspiciously/unusual/strange/peculiar/ordinary/odd)
+"Nothing, Inspector. The only things out of the ordinary were the
+noises - a bang at about 10:30, which I took for Sir Redvers leaving
+the study, and something like a shot around 11:30, which I took for
+poachers."
+
 -dinner events yesterday murder last happened happened
 "Last night we all had dinner together. Afterwards the men played billiards
 while Millicent and I had coffee in the lounge.@

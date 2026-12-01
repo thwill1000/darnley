@@ -196,6 +196,12 @@ distance, then decides it isn't worth further investigation.@
 @
 "Mrp."
 
+(suspicious/suspiciously/unusual/strange/peculiar/ordinary/odd)
+The cat blinks slowly. He was asleep in the stables all night, as
+usual.@
+@
+"Mrow."
+
 -dinner events yesterday murder last happened happened
 The cat stares at you with enormous, unblinking green eyes, offering
 absolutely nothing by way of testimony. He was, after all, asleep in

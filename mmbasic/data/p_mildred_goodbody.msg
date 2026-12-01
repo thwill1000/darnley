@@ -268,6 +268,11 @@ pheasant and an apple charlotte to follow, and I had to stretch it
 for Sir Redvers turning up without warning. We servants had our own
 supper at 9:30."
 
+(suspicious/suspiciously/unusual/strange/peculiar/ordinary/odd)
+"Nothing, dear. I was asleep till a shot woke me at 11:20 by my clock,
+and I took it for poachers. Mr. Coniston turned up a few minutes later
+in his dressing gown and slippers to wake Mr. B."
+
 -dinner events yesterday murder last happened happened
 "Last night I cooked and washed up with Norah. At about 10:30 I heard a
 loud bang, which gave me quite a shock. Not long after we went to bed; me and

@@ -284,6 +284,11 @@ quarters, where I went straight to bed. What the devil is this in aid of?"
 Afterwards port and a game of billiards, then the ladies in the lounge
 for half an hour."
 
+(suspicious/suspiciously/unusual/strange/peculiar/ordinary/odd)
+"Nothing. I left Darnley at 10:30, went to bed and slept like
+a log. If anything went on after that, I was in no position to see
+it."
+
 -dinner events yesterday murder last happened happened
 "I arrived yesterday afternoon, without warning, to see Darnley on
 business. He asked me to stay, so I had dinner with the family and

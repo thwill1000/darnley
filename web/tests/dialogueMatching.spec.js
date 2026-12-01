@@ -1559,6 +1559,38 @@ describe('verbSay() against the real template/suspect .msg files', () => {
     assertResponse('Were you in the music room last night?', 'Not the house.', 1);
   });
 
+  it('Did you see anything suspicious?', () => {
+    all('suspicious response', [
+      'did you see anything suspicious',
+      'did you notice anything unusual',
+      'did you hear anything strange',
+      'did you see anything out of the ordinary',
+      'has anyone been acting suspiciously',
+      'did you see anything suspicious last night',
+    ]);
+
+    // Neighbouring topics keep their own answers.
+    assertResponse('did you see anything last night', 'events response');
+    assertResponse('is there anything odd about the boots', 'boots response');
+
+    const cases = [
+      ['sarah', 'Nothing, Inspector. The only things out of the ordinary'],
+      ['millicent', "Nothing I'd call suspicious."],
+      ['arthur', 'Nothing at the time, old boy.'],
+      ['redvers', 'Nothing. I left Darnley at 10:30'],
+      ['billingsgate', 'Nothing, sir, until Mr. Coniston woke me.'],
+      ['goodbody', 'Nothing, dear. I was asleep till a shot'],
+      ['bagsby', 'Nothing, sir, honest.'],
+      ['mellors', "Saw nothing, and I'd have seen it."],
+      ['chester', 'The cat blinks slowly.'],
+      ['constable', 'Nothing I could tell you, sir.'],
+    ];
+    for (const [key, expected] of cases) {
+      target(key);
+      assertResponse('did you see anything suspicious', expected, true);
+    }
+  });
+
   const accusations = [
     'accuse',
     'guilty',
