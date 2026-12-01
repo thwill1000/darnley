@@ -312,6 +312,10 @@ he is."
 +(stone/rock)
 "Don't know about any stone. I was at my cottage all night."
 
++arthur +study (ask/asked/open/door/window/key/keys/knock/knocked/broken/find/found/go/went/when)
+"Nothing to do with me. I was at my cottage all night and never went
+near the study."
+
 +study -drinks (locked/sealed) door
 "Nothing to do with me. I don't go near the house of an evening
 unless I'm sent for. Whatever went on with locked doors, you'll not

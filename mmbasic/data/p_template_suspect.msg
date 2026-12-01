@@ -319,6 +319,9 @@ daimler car motor saloon garage
 +(stone/rock)
 "stone response"
 
++arthur +study (ask/asked/open/door/window/key/keys/knock/knocked/broken/find/found/go/went/when)
+"arthur study response"
+
 +study -drinks (locked/sealed) door
 "locked study response"
 

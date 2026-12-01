@@ -415,6 +415,12 @@ last night. But don't quote me, old boy."
 "That's the one I used, old boy - picked it up from the terrace. Not that big,
 but it did the job. Can't think it matters where it ended up."
 
++(arthur/you) +study (ask/asked/open/door/window/key/keys/knock/knocked/broken/find/found/go/went/when)
+"About 11:30, old boy - I came down for a cigar and noticed a light
+under the study door. Knocked, no answer, and the keyhole was blocked
+with the key on the inside. Billingsgate offered his own keys, but
+there was no point, so we went round to the french window."
+
 +study -drinks (locked/sealed) door
 "Damned peculiar business. Billingsgate and I found both doors
 locked from the inside with the Colonel's own keys still in them.

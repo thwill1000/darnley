@@ -172,6 +172,7 @@ add_test("Where is the butler's pantry? (place names are excluded)", "test_where
 add_test("Where was Arthur? (still the vouch response)", "test_where_was_vouches")
 add_test("Where is the suspect themselves? (self answer)", "test_where_is_self")
 add_test("Billingsgate knows where everyone is", "test_where_is_butler_knows")
+add_test("Asked of Billingsgate: Did Arthur ask you to open the study door?", "test_arthur_study")
 add_test("I accuse you! (but don't have all the clues)", "test_premature_accusation")
 add_test("I accuse you! (the first time)", "test_first_accusation")
 add_test("I accuse you! (subsequent times)", "test_subsequent_accusation")
@@ -1899,6 +1900,17 @@ Sub test_where_is_butler_knows()
   assert_response("where is the maid", "Norah is upstairs in the servants' quarters, sir, seeing to the beds.")
   assert_response("where is mellors", "Mr. Mellors keeps to the grounds, sir.", 1)
   assert_response("where is the constable", "The constable is at the gate on the drive, sir.")
+End Sub
+
+Sub test_arthur_study()
+  assert_response("Did Arthur ask you to open the study door?", "arthur study response")
+  assert_response("What time did Arthur go to the study?", "arthur study response")
+
+  target_suspect("billingsgate")
+  assert_response("Did Arthur ask you to open the study door?", "Mr. Coniston woke me at about 11:30, sir.", 1)
+
+  target_suspect("arthur")
+  assert_response("What time did you go to the study?", "About 11:30, old boy", 1)
 End Sub
 
 Sub test_premature_accusation()
