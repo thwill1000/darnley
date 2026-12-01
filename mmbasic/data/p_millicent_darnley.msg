@@ -387,6 +387,11 @@ proof, is it? Just a feeling."
 suppose it must still be lying in there somewhere. I haven't
 been in, and I don't mean to."
 
++arthur +study (ask/asked/open/door/window/key/keys/knock/knocked/broken/find/found/go/went/when)
+"I was asleep until the racket started, so I couldn't say. I
+understand Arthur found the study door locked and broke in by the
+window. You would have to ask him or Billingsgate."
+
 +study -drinks (locked/sealed) door
 "It doesn't make sense, does it? Both doors locked, the window
 broken from outside - I heard people saying it's impossible. I

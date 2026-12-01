@@ -353,6 +353,11 @@ been. I don't mean nothing by that, mind."
 "I heard Mr. Coniston threw a stone through the window, sir. I
 didn't see it - I was asleep till all the commotion started."
 
++arthur +study (ask/asked/open/door/window/key/keys/knock/knocked/broken/find/found/go/went/when)
+"I only woke when Mr. Coniston came for Mr. B., sir, and I stayed where
+I was behind the curtain. I never heard what he wanted, honest I
+didn't."
+
 +study -drinks (locked/sealed) door
 "It frightens me something dreadful, sir, thinking about it. A
 locked room and nobody able to get in or out - it doesn't seem

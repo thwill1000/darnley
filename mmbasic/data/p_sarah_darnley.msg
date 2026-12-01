@@ -434,6 +434,11 @@ don't like to say more than that."
 "I'm told Arthur threw a stone through the pane. I haven't been
 in to look, and I don't think I could."
 
++arthur +study (ask/asked/open/door/window/key/keys/knock/knocked/broken/find/found/go/went/when)
+"I wasn't there, Inspector. I was upstairs changing when I heard
+Billingsgate hurry up to wake Sir Redvers. I understood afterwards that
+Arthur had found the study locked and gone round to the window."
+
 +study -drinks (locked/sealed) door
 "I still can't make sense of it. Both doors locked with his own
 keys, and that broken window - it's as though no one could possibly

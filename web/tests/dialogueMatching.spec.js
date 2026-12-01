@@ -1663,6 +1663,17 @@ describe('verbSay() against the real template/suspect .msg files', () => {
     assertResponse('where is the constable', 'The constable is at the gate on the drive, sir.');
   });
 
+  it('Did Arthur ask you to open the study door?', () => {
+    assertResponse('Did Arthur ask you to open the study door?', 'arthur study response');
+    assertResponse('What time did Arthur go to the study?', 'arthur study response');
+
+    target('billingsgate');
+    assertResponse('Did Arthur ask you to open the study door?', 'Mr. Coniston woke me at about 11:30, sir.', true);
+
+    target('arthur');
+    assertResponse('What time did you go to the study?', 'About 11:30, old boy', true);
+  });
+
   const accusations = [
     'accuse',
     'guilty',

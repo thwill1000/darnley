@@ -373,6 +373,11 @@ the house hasn't felt right since. Make of that what you will."
 "A stone, dear? So I'm told - Mr. Coniston threw it through the
 study window. I wasn't there, mind. I was asleep behind the curtain."
 
++arthur +study (ask/asked/open/door/window/key/keys/knock/knocked/broken/find/found/go/went/when)
+"I couldn't tell you, dear. A bang woke me at 11:20 by my clock, and a few
+minutes later Mr. Coniston came to wake Mr. B. in his dressing gown and
+slippers. I couldn't hear what it was about."
+
 +study -drinks (locked/sealed) door
 "I don't understand it at all, dear. Locked doors, broken windows -
 sounds like something out of a novel, not something that happens in

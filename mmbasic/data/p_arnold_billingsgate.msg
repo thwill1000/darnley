@@ -413,6 +413,13 @@ are ever told, above stairs or below."
 afterwards to try the catch. Beyond that I couldn't tell you anything - I never
 saw where it came from, nor where it landed."
 
++arthur +study (ask/asked/open/door/window/key/keys/knock/knocked/broken/find/found/go/went/when)
+"Mr. Coniston woke me at about 11:30, sir. He had seen a light under
+the study door and could get no answer. I offered to fetch my keys,
+but he said the keyhole was blocked by the Colonel's key on the inside,
+so they would have been of no use. We went round to the french window
+instead."
+
 +study -drinks (locked/sealed) door
 "I have turned it over in my mind and I confess I cannot account
 for it, sir. I keep my own keys on me, as I told you, and the

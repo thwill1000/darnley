@@ -396,6 +396,10 @@ of his, watchful sort of fellow. But that's guesswork, mind."
 "Heard the young pup used a stone on the window. Sensible enough.
 Not my concern where it ended up."
 
++arthur +study (ask/asked/open/door/window/key/keys/knock/knocked/broken/find/found/go/went/when)
+"Couldn't tell you, man. I was asleep by 11:00 and heard nothing until
+Billingsgate woke me at midnight. Ask the young pup yourself."
+
 +study -drinks (locked/sealed) door
 "I left by the hall door at 10:30 and heard it slam behind me -
 I certainly didn't lock it. If it was locked afterwards, someone
