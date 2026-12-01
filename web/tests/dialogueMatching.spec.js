@@ -1098,6 +1098,9 @@ describe('verbSay() against the real template/suspect .msg files', () => {
 
     target("sarah");
     assertResponse("Tell me about your daughter's engagement", 'Sebastian only agreed to it yesterday afternoon', true);
+
+    target('millicent');
+    assertResponse("What time did Arthur tell you your father said yes?", "Late yesterday afternoon, before dinner", true);
   });
 
   it('When did Arthur and Millicent get engaged? (after the letter is found)', () => {
@@ -1112,6 +1115,9 @@ describe('verbSay() against the real template/suspect .msg files', () => {
 
     target('sarah');
     assertResponse('tell me about the engagement', 'Sebastian only agreed to it yesterday afternoon', true);
+
+    target('millicent');
+    assertResponse("What time did Arthur tell you your father said yes?", "Late yesterday afternoon, before dinner", true);
   });
 
   it('How was the study locked?', () => {

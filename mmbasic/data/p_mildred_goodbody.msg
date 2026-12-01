@@ -360,7 +360,7 @@ with his position."
 what you'd call content. Still, that's their business and none of
 mine."
 
-+(engagement/marriage) millicent arthur when
++(engagement/marriage) millicent arthur when | +arthur +colonel +(yes/agree/agreed/consent/permission/blessing)
 "Oh, Miss Millicent was thrilled when it was agreed yesterday. She
 came straight down to the kitchen to tell me, bless her."
 

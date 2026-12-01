@@ -371,10 +371,10 @@ me. But I shouldn't be surprised."
 that she'd stay. I don't think either of them was truly happy,
 if I'm honest. But that's marriage for you, isn't it?"
 
-+(engagement/marriage) millicent arthur when
-"I'm the last person to ask objectively! Daddy agreed only
-yesterday - I still can hardly believe it. Arthur asked me not to
-say a word to him until he'd announced it himself, so I was bursting
++(engagement/marriage) (millicent/you) arthur when | +arthur +(colonel/father) +(yes/agree/agreed/consent/permission/blessing)
+"Late yesterday afternoon, before dinner - Arthur came straight to find me.
+Daddy agreed only yesterday - I still can hardly believe it. Arthur asked me
+not to say a word to him until he'd announced it himself, so I was bursting
 with it all evening. Now he never will, and I find I can't bear that."
 
 +who +(accuse/murder/murderer/suspect) him | +who +did +(it/this) | +who +shot

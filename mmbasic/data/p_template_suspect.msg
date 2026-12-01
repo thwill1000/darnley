@@ -310,7 +310,7 @@ daimler car motor saloon garage
 !requires x_letter
 "millicent's engagement given letter response"
 
-+(engagement/marriage) millicent arthur when
++(engagement/marriage) millicent arthur when | +arthur +colonel +(yes/agree/agreed/consent/permission/blessing)
 "millicent's engagement response"
 
 +who +(accuse/murder/murderer/suspect) him | +who +did +(it/this) | +who +shot
