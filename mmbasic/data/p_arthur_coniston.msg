@@ -274,6 +274,12 @@ about 11:30."
 charlotte. Afterwards a little billiards with the men, then coffee with
 the ladies."
 
+(suspicious/suspiciously/unusual/strange/peculiar/ordinary/odd)
+"Nothing at the time, old boy. The gramophone was playing Chopin in
+the morning room with no-one there, and the study door was locked.
+Afterwards there were the bootprints, of course - I followed them
+round to the kitchen door."
+
 -dinner events yesterday murder last happened happened
 "I was down for the weekend. It was no secret that I was going to ask
 Colonel Darnley for permission to marry Millicent. I popped the question

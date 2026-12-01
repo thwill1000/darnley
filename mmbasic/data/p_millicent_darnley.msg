@@ -264,6 +264,11 @@ that I went up to my bedroom and stayed there."
 and the men joined us for half an hour. Nobody mentioned the engagement -
 Arthur wanted Daddy to announce it in his own time, and now he never will."
 
+(suspicious/suspiciously/unusual/strange/peculiar/ordinary/odd)
+"Nothing I'd call suspicious. I think I saw Sir Redvers going into the
+servants' quarters, and later Sarah kept playing the same piano passage
+over and over, but that's all."
+
 -dinner events yesterday murder last happened happened
 "Last night we all ate together until coffee which Sarah and I took
 together in the lounge. The men joined us later for half an hour,

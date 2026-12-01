@@ -255,6 +255,10 @@ honest I don't."
 apple charlotte after - and served the ladies' coffee in
 the lounge. Then we washed up while Mr. B. cleaned the boots."
 
+(suspicious/suspiciously/unusual/strange/peculiar/ordinary/odd)
+"Nothing, sir, honest. I was asleep until Mr. Coniston woke Mr. B.,
+and I stayed where I was."
+
 -dinner events yesterday murder last happened happened
 "Last night I helped Mrs. Goodbody to prepare dinner and afterwards I served
 coffee in the lounge to Mrs. Sarah and Miss Millicent. Then I helped Mrs. G.

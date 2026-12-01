@@ -241,6 +241,9 @@ daimler car motor saloon garage
 (dinner/supper/coffee)
 "dinner response"
 
+(suspicious/suspiciously/unusual/strange/peculiar/ordinary/odd)
+"suspicious response"
+
 # "happened" deliberately scores 2
 -dinner events yesterday murder last happened happened
 "events response"
