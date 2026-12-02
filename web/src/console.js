@@ -27,16 +27,23 @@ export function escapeHtml(s) {
  *                                         "link" class so they are clickable.
  * @returns {string} HTML
  */
- export function markupToHtml(text, { links = false, isSpeakable = null } = {}) {
-   return escapeHtml(text).replace(
-     /\[\[(\w+):(.*?)\]\]/gs,
-     (_, colour, body) => {
-       const isLink = links && colour === 'green';
-       const span = `<span class="colour-${colour}${isLink ? ' link' : ''}">${body}</span>`;
-       const talk = isLink && isSpeakable?.(body)
-         ? '<span class="talk" role="button" title="Talk">\u{1F4AC}</span>'
-         : '';
-       return span + talk;
-     },
-   );
- }
+export function markupToHtml(text, { links = false, isSpeakable = null } = {}) {
+  var html = escapeHtml(text);
+
+  // Data files sometimes use backticks for quoted words (e.g. `bang,`).
+  // Render those as literal double-quotes in the web UI, but do this at the
+  // final HTML stage so speechBody() quote parsing still keys only off real ".
+  html = html.replace(/`/g, '"');
+
+  return html.replace(
+    /\[\[(\w+):(.*?)\]\]/gs,
+    (_, colour, body) => {
+      const isLink = links && colour === 'green';
+      const span = `<span class="colour-${colour}${isLink ? ' link' : ''}">${body}</span>`;
+      const talk = isLink && isSpeakable?.(body)
+        ? '<span class="talk" role="button" title="Talk">\u{1F4AC}</span>'
+        : '';
+      return span + talk;
+    },
+  );
+}
