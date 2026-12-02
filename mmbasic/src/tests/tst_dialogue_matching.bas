@@ -1026,6 +1026,17 @@ Sub test_footprints()
   assert_response("Tell me about the shoe prints", "footprints response")
   assert_response("What about the shoe-prints?", "footprints response")
   assert_response("What about the shoe tracks?", "footprints response")
+
+  ' Test singular forms of footprint terms.
+  assert_response("footprint", "footprints response")
+  assert_response("bootprint", "footprints response")
+  assert_response("shoeprint", "footprints response")
+  assert_response("foot print", "footprints response")
+  assert_response("boot print", "footprints response")
+  assert_response("shoe print", "footprints response")
+  assert_response("foot-print", "footprints response")
+  assert_response("boot-print", "footprints response")
+  assert_response("shoe-print", "footprints response")
 End Sub
 
 Sub test_pond()
