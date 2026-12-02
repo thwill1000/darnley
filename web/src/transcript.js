@@ -44,3 +44,10 @@ export function clearTranscript(storage = globalThis.localStorage) {
 export function transcriptText(commands, now = new Date()) {
   return [`# ${now.toISOString()}`, '# The Sealed Room Murder transcript', ...commands].join('\n') + '\n';
 }
+
+/** Parses the command lines from a MMBasic .scr file. */
+export function parseReplayScript(text) {
+  return text.replace(/^\uFEFF/, '').split(/\r\n?|\n/)
+    .map((line) => line.trim())
+    .filter((line) => line !== '' && !line.startsWith('#') && !line.toLowerCase().includes('*record'));
+}

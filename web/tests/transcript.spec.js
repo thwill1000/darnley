@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import {
   TRANSCRIPT_KEY, shouldRecord, loadCommands, recordCommand, clearTranscript, transcriptText,
+  parseReplayScript,
 } from '../src/transcript.js';
 
 function fakeStorage() {
@@ -72,6 +73,18 @@ describe('transcriptText()', () => {
     expect(text).toBe(
       '# 2026-10-04T12:00:00.000Z\n# The Sealed Room Murder transcript\ngo hall\nlook\n',
     );
+  });
+
+  describe('parseReplayScript()', () => {
+    it('skips headers, blank lines, and record markers while retaining commands', () => {
+      const text = '\uFEFF# date\r\n# name\r\n\r\n look \r\n*record 2\r\nhelp\r\n';
+      expect(parseReplayScript(text)).toEqual(['look', 'help']);
+    });
+
+    it('returns no commands for an empty or header-only script', () => {
+      expect(parseReplayScript('')).toEqual([]);
+      expect(parseReplayScript('# date\n# name\n')).toEqual([]);
+    });
   });
   it('is just the header when there are no commands', () => {
     expect(transcriptText([], new Date(0)).split('\n').filter(Boolean)).toHaveLength(2);

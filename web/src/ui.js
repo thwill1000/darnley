@@ -136,6 +136,7 @@ export class UI {
     this._pendingSubmit = null; // set by readLine() while a line is awaited
     this._busy = false; // true from readLine() being called until its line is submitted
     this._linksActive = false;  // true only for a readLine() that opted in to clickable links
+    this._replayCommands = [];
     this.resolveLink = null;    // (text) => command string; set by main.js
     this.resolveTalk = null;
     this.transcriptEl.addEventListener('click', (event) => this._onClick(event));
@@ -413,14 +414,17 @@ export class UI {
     }
     this._busy = true;
     this._scrollToBottom(scroll);
-    return this._readLine(promptText, links);
+    const replaying = this._replayCommands.length > 0;
+    const promise = this._readLine(promptText, links, !replaying);
+    if (replaying) this._submitLine(this._replayCommands.shift());
+    return promise;
   }
 
-  _readLine(promptText, links = false) {
+  _readLine(promptText, links = false, focus = true) {
     this._linksActive = links;
     this.promptEl.textContent = promptText;
     this.inputEl.disabled = false;
-    this.inputEl.focus({ preventScroll: true });
+    if (focus) this.inputEl.focus({ preventScroll: true });
 
     return new Promise((resolve) => {
       this._pendingSubmit = (line) => {
@@ -434,6 +438,17 @@ export class UI {
         resolve(line);
       };
     });
+  }
+
+  queueReplay(commands) {
+    this._replayCommands = [...commands];
+    if (this._pendingSubmit && this._replayCommands.length > 0) {
+      this._submitLine(this._replayCommands.shift());
+    }
+  }
+
+  cancelReplay() {
+    this._replayCommands = [];
   }
 
   _append(el) {

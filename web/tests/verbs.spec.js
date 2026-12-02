@@ -81,9 +81,10 @@ describe('VERB_HANDLERS.restart', () => {
   });
 
   it('does nothing when declined', async () => {
-    const ui = { confirmRestart: async () => false };
+    const ui = { confirmRestart: async () => false, cancelReplay: vi.fn() };
     await expect(VERB_HANDLERS.restart({}, createState(1), [], ui))
       .resolves.toEqual({});
+    expect(ui.cancelReplay).toHaveBeenCalledOnce();
   });
 });
 

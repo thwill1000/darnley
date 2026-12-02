@@ -32,7 +32,9 @@ import { handleNewAccusation } from './accuse.js';
 import { handleNewClue } from './clues.js';
 import { parseCommand } from './words.js';
 import { printBody } from './engine.js';
-import { recordCommand, clearTranscript, loadCommands, transcriptText } from './transcript.js';
+import {
+  recordCommand, clearTranscript, loadCommands, transcriptText, parseReplayScript,
+} from './transcript.js';
 import { createUI } from './ui.js';
 import { APP_VERSION } from './version.js';
 
@@ -157,6 +159,7 @@ export async function startGame(ui, onFinished) {
 
     const outcome = await runCommandLoop(ui, gameData, state, { scrollFirstPrompt: restored });
     if (outcome === 'quit') {
+      ui.cancelReplay?.();
       onFinished?.();
       return;
     }
@@ -289,6 +292,8 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
     const runGame = () => {
       startGame(ui, () => setFinishedMenu(true)).catch(reportGameError);
     };
+    const scriptUpload = document.getElementById('script-upload');
+    setupScriptUpload(scriptUpload, ui);
     setFinishedMenu = setupMenu(
       menuButton,
       document.getElementById('menu-dialog'),
@@ -304,6 +309,7 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
           ui.downloadText('darnley-transcript.txt', transcriptText(loadCommands()));
         }
       },
+      () => scriptUpload?.click(),
     );
     pinToVisualViewport(menuButton);
 
@@ -334,12 +340,12 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
  * Wires the menu button to its dialog. At the end screen, only Restart,
  * Download, and Cancel remain available.
  */
-export function setupMenu(button, dialog, ui, onFinishedCommand) {
+export function setupMenu(button, dialog, ui, onFinishedCommand, onReplayScript) {
   if (!button || !dialog) return () => {};
 
   let finished = false;
   const promptOnlyOptions = [...dialog.querySelectorAll('button')]
-    .filter((option) => ['help', 'recap', 'save', 'restore'].includes(option.value));
+    .filter((option) => ['help', 'recap', 'save', 'restore', 'replay'].includes(option.value));
   const setFinished = (value) => {
     finished = value;
     promptOnlyOptions.forEach((option) => { option.hidden = finished; });
@@ -359,10 +365,49 @@ export function setupMenu(button, dialog, ui, onFinishedCommand) {
       if (command === 'restart' || command === 'download') onFinishedCommand?.(command);
       return;
     }
+    if (command === 'replay') {
+      onReplayScript?.();
+      return;
+    }
     ui.submitQuick(command);
   });
 
   return setFinished;
+}
+
+export function setupScriptUpload(input, ui) {
+  if (!input) return;
+
+  input.addEventListener('change', async () => {
+    const file = input.files?.[0];
+    input.value = '';
+    if (!file) return;
+    if (!file.name.toLowerCase().endsWith('.scr')) {
+      ui.printFail('Please select a .scr script file.');
+      return;
+    }
+
+    let text;
+    try {
+      text = await file.text();
+    } catch (error) {
+      console.error(error);
+      ui.printFail('Unable to read the selected script file.');
+      return;
+    }
+
+    const commands = parseReplayScript(text);
+    if (commands.length === 0) {
+      ui.printFail('The selected script contains no commands.');
+      return;
+    }
+    if (!ui.canSubmitQuick()) {
+      ui.printFail('A script can only be replayed at the main command prompt.');
+      return;
+    }
+
+    ui.queueReplay(commands);
+  });
 }
 
 /** Keeps a position:fixed element pinned to the visual viewport. */

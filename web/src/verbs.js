@@ -173,6 +173,7 @@ export const VERB_HANDLERS = {
 
   async restart(gameData, state, words, ui) {
     if (await ui.confirmRestart()) return { restart: true };
+    ui.cancelReplay?.();
     return {};
   },
 

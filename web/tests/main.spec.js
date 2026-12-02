@@ -1,5 +1,5 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
-import { startGame, prepareSession, setupMenu } from '../src/main.js';
+import { startGame, prepareSession, setupMenu, setupScriptUpload } from '../src/main.js';
 import { createState, serializeState, setVisited, isVisited } from '../src/state.js';
 import { TRANSCRIPT_KEY } from '../src/transcript.js';
 
@@ -255,13 +255,14 @@ describe('setupMenu()', () => {
     const button = fakeEl();
     const dialog = fakeEl();
     dialog.buttons.push(
-      ...['help', 'recap', 'save', 'restore', 'restart', 'download', '']
+      ...['help', 'recap', 'save', 'restore', 'replay', 'restart', 'download', '']
         .map((value) => ({ value, hidden: false })),
     );
     const ui = { canSubmitQuick: vi.fn(() => canSubmit), submitQuick: vi.fn() };
     const onFinishedCommand = vi.fn();
-    const setFinished = setupMenu(button, dialog, ui, onFinishedCommand);
-    return { button, dialog, ui, setFinished, onFinishedCommand };
+    const onReplayScript = vi.fn();
+    const setFinished = setupMenu(button, dialog, ui, onFinishedCommand, onReplayScript);
+    return { button, dialog, ui, setFinished, onFinishedCommand, onReplayScript };
   }
 
   it('opens the dialog when the button is clicked at the main prompt', () => {
@@ -277,7 +278,7 @@ describe('setupMenu()', () => {
   });
 
   it('allows only Restart, Download, and Cancel after the game ends', () => {
-    const { button, dialog, ui, setFinished, onFinishedCommand } = setup(false);
+    const { button, dialog, ui, setFinished, onFinishedCommand, onReplayScript } = setup(false);
     setFinished(true);
 
     expect(dialog.buttons.filter((option) => !option.hidden).map((option) => option.value))
@@ -287,6 +288,7 @@ describe('setupMenu()', () => {
 
     dialog.close('download');
     expect(onFinishedCommand).toHaveBeenCalledExactlyOnceWith('download');
+    expect(onReplayScript).not.toHaveBeenCalled();
     expect(ui.submitQuick).not.toHaveBeenCalled();
   });
 
@@ -324,11 +326,63 @@ describe('setupMenu()', () => {
     }
   });
 
+  it('opens the script picker action without submitting a game command', () => {
+    const { button, dialog, ui, onReplayScript } = setup();
+    button.fire('click');
+    dialog.close('replay');
+
+    expect(onReplayScript).toHaveBeenCalledOnce();
+    expect(ui.submitQuick).not.toHaveBeenCalled();
+  });
+
   it('submits nothing when Close is chosen', () => {
     const { button, dialog, ui } = setup();
     button.fire('click');
     dialog.close('');
     expect(ui.submitQuick).not.toHaveBeenCalled();
+  });
+
+  describe('setupScriptUpload()', () => {
+    function makeInput(file) {
+      let change;
+      return {
+        input: {
+          files: file ? [file] : [],
+          value: 'selected.scr',
+          addEventListener: (type, cb) => { if (type === 'change') change = cb; },
+        },
+        fire: () => change(),
+      };
+    }
+
+    it('loads a .scr file and queues its commands without restarting', async () => {
+      const file = { name: 'walkthrough.scr', text: async () => '# header\nlook\nhelp\n' };
+      const { input, fire } = makeInput(file);
+      const ui = {
+        canSubmitQuick: vi.fn(() => true),
+        queueReplay: vi.fn(),
+        submitQuick: vi.fn(),
+        printFail: vi.fn(),
+      };
+      setupScriptUpload(input, ui);
+
+      await fire();
+
+      expect(input.value).toBe('');
+      expect(ui.queueReplay).toHaveBeenCalledExactlyOnceWith(['look', 'help']);
+      expect(ui.submitQuick).not.toHaveBeenCalled();
+    });
+
+    it('rejects files that are not .scr scripts', async () => {
+      const file = { name: 'notes.txt', text: async () => 'look\n' };
+      const { input, fire } = makeInput(file);
+      const ui = { printFail: vi.fn() };
+      setupScriptUpload(input, ui);
+
+      await fire();
+
+      expect(ui.printFail).toHaveBeenCalledOnce();
+    });
   });
 
   it('does not resubmit a previous choice when dismissed with Escape', () => {

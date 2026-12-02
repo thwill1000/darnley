@@ -191,6 +191,40 @@ describe('UI.readLine()', () => {
     expect(transcript.scrollTop).toBe(42);
   });
 
+  it('replays queued commands in order, then returns to interactive input', async () => {
+    const { ui, input } = makeUI();
+    ui.queueReplay(['look', 'help']);
+
+    await expect(ui.readLine('> ')).resolves.toBe('look');
+    await expect(ui.readLine('> ')).resolves.toBe('help');
+
+    const next = ui.readLine('> ');
+    input.value = 'typed';
+    pressEnter(input);
+    await expect(next).resolves.toBe('typed');
+  });
+
+  it('uses the first replay command to answer the current prompt', async () => {
+    const { ui } = makeUI();
+    const currentPrompt = ui.readLine('> ');
+
+    ui.queueReplay(['look', 'help']);
+
+    await expect(currentPrompt).resolves.toBe('look');
+    await expect(ui.readLine('> ')).resolves.toBe('help');
+  });
+
+  it('can cancel queued replay commands', async () => {
+    const { ui, input } = makeUI();
+    ui.queueReplay(['look']);
+    ui.cancelReplay();
+
+    const next = ui.readLine('> ');
+    input.value = 'typed';
+    pressEnter(input);
+    await expect(next).resolves.toBe('typed');
+  });
+
   it('shows the prompt text and enables + focuses the input', async () => {
     const { ui, input, prompt } = makeUI();
     ui.readLine('What would you like to do? ');
