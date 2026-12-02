@@ -329,6 +329,7 @@ export class UI {
     const dialog = this.restartDialogEl;
     if (!dialog) throw new Error('UI: restart dialog element not found');
 
+    dialog.returnValue = '';
     return new Promise((resolve, reject) => {
       const onClose = () => {
         dialog.removeEventListener('close', onClose);

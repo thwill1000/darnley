@@ -63,8 +63,8 @@ class FakeElement {
     this.open = true;
   }
 
-  close(value = '') {
-    this.returnValue = value;
+  close(value) {
+    if (value !== undefined) this.returnValue = value;
     this.open = false;
     this.dispatchEvent('close', {});
   }
@@ -292,6 +292,17 @@ describe('UI.confirmRestart()', () => {
     const { ui, dialog } = makeUI();
     const result = ui.confirmRestart();
     dialog.close();
+    await expect(result).resolves.toBe(false);
+  });
+
+  it('clears a previous choice before reopening the dialog', async () => {
+    const { ui, dialog } = makeUI();
+    dialog.returnValue = 'yes';
+
+    const result = ui.confirmRestart();
+    expect(dialog.returnValue).toBe('');
+    dialog.close();
+
     await expect(result).resolves.toBe(false);
   });
 
