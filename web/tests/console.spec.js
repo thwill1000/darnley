@@ -33,6 +33,10 @@ describe('markupToHtml()', () => {
     expect(markupToHtml('Fribourg & Treyer <b>')).toBe('Fribourg &amp; Treyer &lt;b&gt;');
     expect(markupToHtml('[[red:<script>]]')).toBe(span('red', '&lt;script&gt;'));
   });
+  it('renders backticks as double-quotes in plain text and span bodies', () => {
+    expect(markupToHtml('The cat heard `bang,` then slept.')).toBe('The cat heard "bang," then slept.');
+    expect(markupToHtml('[[red:`bang,`]]')).toBe(span('red', '"bang,"'));
+  });
 });
 
 describe('markupToHtml() links option', () => {

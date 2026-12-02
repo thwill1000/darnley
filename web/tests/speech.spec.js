@@ -28,6 +28,9 @@ describe('speechBody()', () => {
   it('an unbalanced quote colours the remainder', () => {
     expect(speechBody(['A "b'])).toBe(`A ${speechSpan('"b')}`);
   });
+  it('renders backticks as double-quotes without speech highlighting', () => {
+    expect(speechBody(['The cat heard `bang,` then slept.'])).toBe('The cat heard "bang," then slept.');
+  });
 });
 
 describe('SAY data files', () => {
