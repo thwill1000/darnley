@@ -95,7 +95,22 @@ function all(expected, cmds) {
 
 describe('verbSay() against the real template/suspect .msg files', () => {
   it('Good morning.', () => {
-    all('greeting response', ['hello', 'hi there', 'good morning', 'afternoon', 'evening', 'warm greetings']);
+    all('greeting response', [
+      'hello',
+      'hi there',
+      'good morning',
+      'afternoon',
+      'evening',
+      'warm greetings'
+    ]);
+
+    // Use of time words that shouldn't trigger the greeting
+    // - they are questions about events, not greetings.
+    all('unhandled question response', [
+      'Did you see anything this morning?',
+      'Did you see anything this afternoon?',
+      'Did you see anything this evening?'
+    ]);
   });
 
   it('Who are you? / What\'s your name?', () => {

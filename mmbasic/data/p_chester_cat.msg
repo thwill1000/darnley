@@ -1,4 +1,4 @@
-hello hi greetings | -room morning | afternoon | evening
+(hello/hi/greetings) | +(morning/afternoon/evening) -(room/you/did/where/what/why/how/who)
 The cat opens one eye, assesses you as unimportant, and closes it again.@
 @
 "Mrow."
