@@ -198,10 +198,12 @@ export class UI {
   }
 
   _onClick(event) {
-    if (!this._pendingSubmit || !this._linksActive) return;
+    if (!this._pendingSubmit) return;
 
-    const talk = event.target?.closest?.('.talk');
+    const target = event.target;
+    const talk = target?.closest?.('.talk');
     if (talk) {
+      if (!this._linksActive) return;
       if (!this.resolveTalk) return;
       const name = talk.previousElementSibling?.textContent;
       if (!name) return;
@@ -214,10 +216,37 @@ export class UI {
       return;
     }
 
-    if (!this.resolveLink) return;
-    const el = event.target?.closest?.('.link');
-    if (!el) return;
-    this._submitLine(this.resolveLink(el.textContent));
+    const el = target?.closest?.('.link');
+    if (el) {
+      if (this._linksActive && this.resolveLink) this._submitLine(this.resolveLink(el.textContent));
+      return;
+    }
+
+    if (target?.closest?.('a, button, [role="button"], .icon, svg')) return;
+    if (this._isScrollbarClick(event)) return;
+    this.inputEl.focus({ preventScroll: true });
+  }
+
+  _isScrollbarClick(event) {
+    const rect = this.transcriptEl.getBoundingClientRect?.();
+    if (!rect) return false;
+
+    const leftScrollbar = this.transcriptEl.clientLeft;
+    const rightScrollbar = this.transcriptEl.offsetWidth
+      - this.transcriptEl.clientWidth
+      - leftScrollbar;
+    if (leftScrollbar > 0 && event.clientX < rect.left + leftScrollbar) return true;
+    if (
+      rightScrollbar > 0
+      && event.clientX >= rect.left + leftScrollbar + this.transcriptEl.clientWidth
+    ) return true;
+
+    const topScrollbar = this.transcriptEl.clientTop;
+    const bottomScrollbar = this.transcriptEl.offsetHeight
+      - this.transcriptEl.clientHeight
+      - topScrollbar;
+    return bottomScrollbar > 0
+      && event.clientY >= rect.top + topScrollbar + this.transcriptEl.clientHeight;
   }
 
   /**

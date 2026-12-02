@@ -18,6 +18,11 @@ class FakeElement {
     this.scrollTop = 0;
     this.scrollHeight = 0;
     this.clientHeight = 0;
+    this.clientWidth = 0;
+    this.clientLeft = 0;
+    this.offsetHeight = 0;
+    this.offsetWidth = 0;
+    this.clientTop = 0;
     this.hidden = false;
     this.open = false;
     this.returnValue = '';
@@ -78,6 +83,10 @@ class FakeElement {
 
   click() {
     this.clicked = true;
+  }
+
+  getBoundingClientRect() {
+    return { left: 0, top: 0, right: this.offsetWidth, bottom: this.offsetHeight };
   }
 }
 
@@ -424,6 +433,45 @@ describe('UI link clicks', () => {
     input.value = 'typed';
     pressEnter(input);
     await expect(p).resolves.toBe('typed');
+  });
+});
+
+describe('UI transcript clicks', () => {
+  it('focuses the prompt when clicking transcript content', () => {
+    const { ui, transcript, input } = makeUI();
+    ui.readLine('> ');
+    input._focused = false;
+
+    transcript.dispatchEvent('click', { target: transcript });
+
+    expect(input._focused).toBe(true);
+  });
+
+  it('does not focus the prompt when clicking a button or icon', () => {
+    const { ui, transcript, input } = makeUI();
+    ui.readLine('> ');
+    input._focused = false;
+    const target = {
+      closest: (selector) => selector === 'a, button, [role="button"], .icon, svg' ? {} : null,
+    };
+
+    transcript.dispatchEvent('click', { target });
+
+    expect(input._focused).toBe(false);
+  });
+
+  it('does not focus the prompt when clicking the scrollbar', () => {
+    const { ui, transcript, input } = makeUI();
+    ui.readLine('> ');
+    input._focused = false;
+    transcript.offsetWidth = 300;
+    transcript.clientWidth = 285;
+    transcript.offsetHeight = 200;
+    transcript.clientHeight = 200;
+
+    transcript.dispatchEvent('click', { target: transcript, clientX: 290, clientY: 100 });
+
+    expect(input._focused).toBe(false);
   });
 });
 
