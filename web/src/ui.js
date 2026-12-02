@@ -131,6 +131,7 @@ export class UI {
     this.doc = doc;
     this.restartDialogEl = restartDialogEl ?? null;
     this.scrollButtonEl = scrollButtonEl ?? null;
+    this._scrollbarWidth = null;
 
     this._pendingSubmit = null; // set by readLine() while a line is awaited
     this._busy = false; // true from readLine() being called until its line is submitted
@@ -441,6 +442,14 @@ export class UI {
   }
 
   _updateScrollButton() {
+    const scrollbarWidth = Math.max(0, this.transcriptEl.offsetWidth - this.transcriptEl.clientWidth);
+    if (scrollbarWidth !== this._scrollbarWidth) {
+      this._scrollbarWidth = scrollbarWidth;
+      this.doc.documentElement?.style?.setProperty(
+        '--transcript-scrollbar-width',
+        `${scrollbarWidth}px`,
+      );
+    }
     if (!this.scrollButtonEl) return;
     this.scrollButtonEl.hidden =
       this.transcriptEl.scrollTop + this.transcriptEl.clientHeight >= this.transcriptEl.scrollHeight - 1;

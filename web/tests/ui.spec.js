@@ -91,7 +91,14 @@ class FakeElement {
 }
 
 function fakeDoc() {
-  return { createElement: (tag) => new FakeElement(tag) };
+  const properties = {};
+  return {
+    createElement: (tag) => new FakeElement(tag),
+    documentElement: {
+      style: { setProperty: (name, value) => { properties[name] = value; } },
+      properties,
+    },
+  };
 }
 
 function makeUI() {
@@ -100,8 +107,9 @@ function makeUI() {
   const prompt = new FakeElement('span');
   const dialog = new FakeElement('dialog');
   const scrollButton = new FakeElement('button');
-  const ui = new UI(transcript, input, prompt, fakeDoc(), dialog, scrollButton);
-  return { ui, transcript, input, prompt, dialog, scrollButton };
+  const doc = fakeDoc();
+  const ui = new UI(transcript, input, prompt, doc, dialog, scrollButton);
+  return { ui, transcript, input, prompt, dialog, scrollButton, doc };
 }
 
 function pressEnter(input) {
@@ -655,6 +663,16 @@ describe('UI scroll anchor', () => {
   });
 
   describe('UI scroll-to-bottom button', () => {
+    it('offsets the controls by the measured transcript scrollbar width', () => {
+      const { ui, transcript, doc } = makeUI();
+      transcript.offsetWidth = 300;
+      transcript.clientWidth = 285;
+
+      ui.printLine('More text');
+
+      expect(doc.documentElement.properties['--transcript-scrollbar-width']).toBe('15px');
+    });
+
     it('is shown when the transcript is scrolled up and hides at the bottom', () => {
       const { ui, transcript, scrollButton } = makeUI();
       transcript.clientHeight = 100;
