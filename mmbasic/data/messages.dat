@@ -362,7 +362,7 @@ and mind it.
 
 OBJ201_POND
 !provides x_pond
-Near the empty pedestal the ice is thinner as if it had frozen again after
+Near the empty pedestal the ice is thinner, as if it had frozen again after
 having been broken. A stout [[green:broken branch]] lies discarded on the ice
 nearby. Beneath the ice you can see the [[green:sunken statue]] and a
 [[green:revolver]].
@@ -587,9 +587,9 @@ the corner of the house, to and from the maze and the main drive.
 
 OBJ245_CIGARETTE_ENDS_SH
 !provides x_cigarettes new_clue
-These cigarette ends come from a cheap, mass-produced brand. There are perhaps a
-dozen of them scattered about the summer house floor, some trodden into the
-dust. The tobacco inside is coarse and poor quality.
+These cigarette ends come from a cheap, mass-produced brand. There are perhaps
+a dozen of them scattered about the summer house floor, some trodden into the
+dust.
 
 OBJ246_HANDKERCHIEF
 !requires x_perfume
@@ -618,11 +618,9 @@ Deep and purposeful, hobnailed bootprints can be seen in the snow going to and
 from the stables and the cottage.
 
 OBJ250_CIGARETTE_ENDS_GC
-These cigarette ends come from a cheap, mass-produced brand. There are
-perhaps twenty of them heaped in a saucer on the table, with a few more
-dropped on the hearth. The tobacco is coarse and cheap. Ronald Mellors
-apparently smokes incessantly, and his choice of cigarette reflects his
-station.
+These cigarette ends come from a cheap, mass-produced brand. There are perhaps
+twenty of them heaped in a saucer on the table, with a few more dropped on the
+hearth.
 
 OBJ251_ARMOUR
 Two suits of Civil War three-quarter armour stand to either side of the
@@ -641,11 +639,10 @@ one noticeably smaller than the other. The mat has not yet dried.
 OBJ253_CHEROOT_BUTT
 !requires x_statue
 !provides x_cheroot_butt new_clue
-The sodden butt of a Burmah cheroot, waterlogged from its time in
-the pond. Despite being soaked, you can still make out its straight dark
-cylinder shape, characteristic of a cheroot rather than a conventional
-cigarette. It was wedged in a crevice of the statue as if placed there
-deliberately or dropped in haste.
+Wedged in a crevice of the statue is the sodden butt of a Burmah cheroot.
+Despite being watelogged from its time in the pond, you can still make out its
+straight dark cylinder shape, characteristic of a cheroot rather than a
+conventional cigarette.
 
 OBJ254_MUSIC_ROOM_ASHTRAY
 A brass ashtray of considerable quality sits on the piano. It contains

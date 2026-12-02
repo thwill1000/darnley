@@ -544,8 +544,8 @@ was." A short, humourless laugh. "Funny thing, murder. Seemed awfully
 clever at the time."@
 @
 [[green:With your evidence, Arthur Coniston is arrested, tried, and found guilty
-of the murder of Colonel Sebastian Darnley. Sentenced to death by hanging, he is
-executed at His Majesty's pleasure behind the grey walls of the county gaol.]]
+of the murder of Colonel Sebastian Darnley. Sentenced to death, he is hanged
+behind the grey walls of the county gaol.]]
 
 # Response after accusation questions have been answered incorrectly
 accuse_fail

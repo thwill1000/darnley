@@ -19,8 +19,8 @@ size twelves. He gave them to me yesterday afternoon and I cleaned them in the
 kitchen after dinner, and left them there."
 
 knife
-"I don't know anything about the knife, sir - that's not a kitchen matter I'd
-concern myself with."
+"I don't know anything about the knife. That is not a matter I would concern
+myself with, sir."
 
 cigarette cigar cheroot smoking smoked smokes
 "I don't smoke. Colonel Darnley smoked cigars."

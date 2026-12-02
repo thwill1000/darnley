@@ -173,8 +173,8 @@ truth be told."
 out there in this cold, someone had to."
 
 +(flatfooted/flat/odd) (bootprints/footprints/prints)
-"I remember the gardener's child playing around in grown-ups' boots. They made
-flat-footed prints because the boots were too big for her."
+"I remember my nephew playing about in his father's boots when he was small.
+They made flat-footed prints because the boots were too big for him."
 
 +hobnailed +(bootprints/prints) boots
 "I don't know whose these are, dear - not something I make a study of."
@@ -218,9 +218,8 @@ there myself - too cold and too far from my ovens for my liking."
 +suit servant
 "That suit is Sir Redvers', dear. He came without warning and Mr. Coniston
 had already taken the east guest room - and the west one's all upside-down with
-the redecorating besides - so he ended up put in with me and Norah's
-things instead - poor man, having his good tweeds hung next to our
-aprons. We managed, though."
+the redecorating besides - so he ended up in our room, poor man, with his good
+tweeds hung next to our aprons. We managed, though."
 
 stacked furniture
 "That'll be the west guest room, I should think, dear - I heard
@@ -293,7 +292,8 @@ bangs and pops on a cold night like that."
 
 +door +(slam/slammed/slamming/slams)
 "I heard a bang at about 10:30 that gave me quite a turn, dear.
-I couldn't tell you whether it was a door."
+Some door slamming, I took it for, dear, and so did Mr. B. I couldn't tell you
+which."
 
 -you +(when/time) +(die/murder)
 "I couldn't tell you, dear. A bang woke me at 11:20 by my clock and I

@@ -39,7 +39,7 @@ crossing the drive since I was posted here."
 crossing the drive since I was posted here."
 
 +arthur opinion
-"Young gentleman in the tweed overcoat? He's been in and out past me
+"Young gentleman in the dark overcoat? He's been in and out past me
 a time or two this morning, sir, nothing more I can tell you."
 
 +redvers opinion
@@ -48,8 +48,7 @@ the station yesterday afternoon, so I'm told. That's as much as I can tell
 you."
 
 +(billingsgate/butler) opinion
-"The butler, sir? Answered the door to the station when we were sent
-for. Seemed a steady sort."
+"The butler, sir? He is the one who sent for us. Seemed a steady sort."
 
 +(goodbody/cook) opinion
 "Couldn't rightly say, sir - though there was a woman from the kitchen
