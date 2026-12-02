@@ -745,6 +745,15 @@ describe('verbSay() against the real template/suspect .msg files', () => {
       'What about the shoeprints?',
       'What about the shoe-prints?',
       'What about the shoe tracks?',
+      'footprint',
+      'bootprint',
+      'shoeprint',
+      'foot print',
+      'boot print',
+      'shoe print',
+      'foot-print',
+      'boot-print',
+      'shoe-print',
     ]);
   });
 
