@@ -40,7 +40,7 @@ const DATA_DIR = 'data/';
 
 const START_ROOM = 'LOC017_DRIVE';
 const TITLE = 'The Sealed Room Murder';
-const COPYRIGHT = '© 1987-2026 Thomas Hugo Williams & Jim Williams'
+const COPYRIGHT = '© 1987-2026 Tom & Jim Williams'
 const AUTOSAVE_KEY = 'darnley_autosave'; // separate from the darnley_save_N slots
 
 /**
