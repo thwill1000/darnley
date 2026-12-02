@@ -59,6 +59,8 @@ const MAX_HISTORY = 100;
  * @param {Object} [options]
  * @param {Element} [options.transcript]  Defaults to
  *                                        document.getElementById('transcript').
+ * @param {Element} [options.scrollButton]  Button that returns the transcript to
+ *                                          the bottom.
  * @param {HTMLInputElement} [options.input]  Defaults to
  *                                            document.getElementById('command-input').
  * @param {Element} [options.prompt]  Defaults to
@@ -71,7 +73,7 @@ const MAX_HISTORY = 100;
  *                                  (see web/tests/ui.spec.js).
  * @returns {UI}
  */
-export function createUI({ transcript, input, prompt, restartDialog, doc } = {}) {
+export function createUI({ transcript, scrollButton, input, prompt, restartDialog, doc } = {}) {
   const document_ = doc ?? (typeof document !== 'undefined' ? document : undefined);
   if (!document_) throw new Error('UI: no document available; pass options.doc explicitly');
 
@@ -81,6 +83,7 @@ export function createUI({ transcript, input, prompt, restartDialog, doc } = {})
     prompt ?? document_.getElementById(DEFAULT_PROMPT_ID),
     document_,
     restartDialog ?? document_.getElementById(DEFAULT_RESTART_DIALOG_ID),
+    scrollButton ?? document_.getElementById('scroll-bottom-button'),
   );
 }
 
@@ -115,8 +118,9 @@ export class UI {
    * @param {Document} doc  Used for createElement() when building
    *                        transcript lines and image panel content.
    * @param {HTMLDialogElement} [restartDialogEl]  Confirmation dialog for RESTART.
+   * @param {Element} [scrollButtonEl]  Control for scrolling the transcript to the bottom.
    */
-  constructor(transcriptEl, inputEl, promptEl, doc, restartDialogEl) {
+  constructor(transcriptEl, inputEl, promptEl, doc, restartDialogEl, scrollButtonEl) {
     if (!transcriptEl) throw new Error('UI: transcript element not found');
     if (!inputEl) throw new Error('UI: input element not found');
     if (!promptEl) throw new Error('UI: prompt element not found');
@@ -126,6 +130,7 @@ export class UI {
     this.promptEl = promptEl;
     this.doc = doc;
     this.restartDialogEl = restartDialogEl ?? null;
+    this.scrollButtonEl = scrollButtonEl ?? null;
 
     this._pendingSubmit = null; // set by readLine() while a line is awaited
     this._busy = false; // true from readLine() being called until its line is submitted
@@ -133,6 +138,12 @@ export class UI {
     this.resolveLink = null;    // (text) => command string; set by main.js
     this.resolveTalk = null;
     this.transcriptEl.addEventListener('click', (event) => this._onClick(event));
+    this.transcriptEl.addEventListener('scroll', () => this._updateScrollButton());
+    this.scrollButtonEl?.addEventListener('click', () => {
+      this.transcriptEl.scrollTop = this.transcriptEl.scrollHeight;
+      this._updateScrollButton();
+    });
+    this._updateScrollButton();
 
     // Command history, oldest first. _historyIndex === history.length means
     // "not browsing" (showing the line currently being typed, kept in _draft).
@@ -146,17 +157,20 @@ export class UI {
 
     this._scrollAnchor = null; // element that must not scroll off the top on the next readLine()
     this._promptAnchor = null; // anchor in force for the currently pending prompt
+    this._promptScrollEnabled = true;
 
     // The soft keyboard resizes the visual viewport after focus(); redo the scroll
     // after viewport-driven layout changes so it is computed against the visible
     // transcript size.
     globalThis.visualViewport?.addEventListener('resize', () => {
+      this._updateScrollButton();
       if (this._pendingSubmit) {
         globalThis.requestAnimationFrame(() => {
           if (this._pendingSubmit) this._applyScroll();
         });
       }
     });
+    globalThis.addEventListener?.('resize', () => this._updateScrollButton());
   }
 
   _onKeyDown(event) {
@@ -359,14 +373,15 @@ export class UI {
    * original's single blocking get_input$() call in the game loop.
    *
    * @param {string} [promptText]
+   * @param {{links?: boolean, scroll?: boolean}} [options]
    * @returns {Promise<string>}
    */
-  readLine(promptText = '', { links = false } = {}) {
+  readLine(promptText = '', { links = false, scroll = true } = {}) {
     if (this._busy) {
       throw new Error('UI.readLine() called while a previous call is still pending');
     }
     this._busy = true;
-    this._scrollToBottom();
+    this._scrollToBottom(scroll);
     return this._readLine(promptText, links);
   }
 
@@ -392,6 +407,13 @@ export class UI {
 
   _append(el) {
     this.transcriptEl.appendChild(el);
+    this._updateScrollButton();
+  }
+
+  _updateScrollButton() {
+    if (!this.scrollButtonEl) return;
+    this.scrollButtonEl.hidden =
+      this.transcriptEl.scrollTop + this.transcriptEl.clientHeight >= this.transcriptEl.scrollHeight - 1;
   }
 
   /**
@@ -405,21 +427,29 @@ export class UI {
     this.transcriptEl.replaceChildren();
     this._scrollAnchor = null;
     this._promptAnchor = null;
+    this._promptScrollEnabled = true;
+    this._updateScrollButton();
   }
 
-  _scrollToBottom() {
+  _scrollToBottom(enabled = true) {
+    this._promptScrollEnabled = enabled;
     this._promptAnchor = this._scrollAnchor;
     this._scrollAnchor = null; // one-shot: only applies to the next prompt
     this._applyScroll();
   }
 
   _applyScroll() {
+    if (!this._promptScrollEnabled) {
+      this._updateScrollButton();
+      return;
+    }
     const anchor = this._promptAnchor;
     // scrollTop is clamped to the maximum, so this is "the bottom, unless that
     // would push the anchor above the top of the view".
     this.transcriptEl.scrollTop = anchor
       ? Math.min(this.transcriptEl.scrollHeight, anchor.offsetTop)
       : this.transcriptEl.scrollHeight;
+    this._updateScrollButton();
   }
 
   /** True only at the main command prompt, where canned commands are accepted. */

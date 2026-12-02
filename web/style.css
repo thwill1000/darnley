@@ -111,9 +111,9 @@ html, body {
 }
 
 #look-button,
-#menu-button {
+#menu-button,
+#scroll-bottom-button {
   position: fixed;
-  top: max(0.5em, env(safe-area-inset-top));
   z-index: 10;
   width: 2.2em;
   height: 2.2em;
@@ -126,6 +126,10 @@ html, body {
   border-radius: 0.3em;
   cursor: pointer;
 }
+#look-button,
+#menu-button {
+  top: max(0.5em, env(safe-area-inset-top));
+}
 #menu-button {
   right: max(2.4em, calc(env(safe-area-inset-right) + 1.6em)); /* clear of the transcript scrollbar */
 }
@@ -133,10 +137,16 @@ html, body {
   /* one button-width (2.2em) plus a small gap, to the left of the menu button */
   right: calc(max(2.4em, calc(env(safe-area-inset-right) + 1.6em)) + 2.6em);
 }
+#scroll-bottom-button {
+  right: max(2.4em, calc(env(safe-area-inset-right) + 1.6em));
+  bottom: max(3.4em, calc(env(safe-area-inset-bottom) + 3.4em));
+}
 #look-button:hover,
 #look-button:focus-visible,
 #menu-button:hover,
-#menu-button:focus-visible { background: #222; }
+#menu-button:focus-visible,
+#scroll-bottom-button:hover,
+#scroll-bottom-button:focus-visible { background: #222; }
 
 #menu-dialog,
 #restart-dialog {

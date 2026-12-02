@@ -41,8 +41,8 @@ function createFakeUI(commands) {
     printFail(text) { calls.push(['printFail', text]); },
     setImage(id, name) { calls.push(['setImage', id, name]); },
     confirmRestart: vi.fn(async () => true),
-    async readLine(prompt) {
-      calls.push(['readLine', prompt]);
+    async readLine(prompt, options) {
+      calls.push(['readLine', prompt, options]);
       if (prompt !== 'What would you like to do? ') return '';
       if (cmdIndex >= commands.length) throw new Error('STOP');
       return commands[cmdIndex++];
@@ -73,6 +73,16 @@ describe('startGame() RESTART', () => {
 
     // Once for the initial startup, once again after RESTART.
     expect(splashCalls.length).toBe(2);
+  });
+
+  it('does not auto-scroll on startup or after RESTART', async () => {
+    const ui = createFakeUI(['restart']);
+
+    await expect(startGame(ui)).rejects.toThrow('STOP');
+
+    const prompts = ui.calls.filter((c) => c[0] === 'readLine');
+    expect(prompts).toHaveLength(2);
+    expect(prompts.map((c) => c[2].scroll)).toEqual([false, false]);
   });
 
   it('clears the transcript at startup and again on RESTART', async () => {
@@ -113,6 +123,7 @@ describe('startGame() RESTART', () => {
       (c) => c[0] === 'printHtml' && typeof c[1] === 'string' && c[1].startsWith('Welcome back')
     );
     expect(welcomeBack).toBeTruthy();
+    expect(ui.calls.find((c) => c[0] === 'readLine')[2].scroll).toBe(true);
   });
 });
 

@@ -154,7 +154,7 @@ export async function startGame(ui) {
     await showSplashIntro(ui, gameData, state, restored);
     restore = false;
 
-    const outcome = await runCommandLoop(ui, gameData, state);
+    const outcome = await runCommandLoop(ui, gameData, state, { scrollFirstPrompt: restored });
     if (outcome === 'quit') return;
 
     // outcome === 'restart'
@@ -202,10 +202,12 @@ async function showSplashIntro(ui, gameData, state, welcomeBack) {
  * @param {import('./ui.js').UI} ui
  * @param {object} gameData
  * @param {object} state
+ * @param {{scrollFirstPrompt?: boolean}} [options]
  * @returns {Promise<'quit'|'restart'>}
  */
-async function runCommandLoop(ui, gameData, state) {
+async function runCommandLoop(ui, gameData, state, { scrollFirstPrompt = true } = {}) {
   let redescribe = true;
+  let firstPrompt = true;
   ui.resolveLink = (text) => linkCommand(gameData, state, text);
   ui.resolveTalk = talkInput;
 
@@ -218,7 +220,9 @@ async function runCommandLoop(ui, gameData, state) {
     autosave(state);   // <-- state is consistent here, before every prompt
 
     ui.printLine();
-    const cmd = await ui.readLine('What would you like to do? ', { links: true });
+    const scroll = !firstPrompt || scrollFirstPrompt;
+    firstPrompt = false;
+    const cmd = await ui.readLine('What would you like to do? ', { links: true, scroll });
     ui.printLine();
     const parsed = parseCommand(cmd);
 
@@ -268,6 +272,9 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
     const look = document.getElementById('look-button');
     look?.addEventListener('click', () => ui.submitQuick('look'));
     pinToVisualViewport(look);
+
+    const scrollButton = document.getElementById('scroll-bottom-button');
+    pinToVisualViewport(scrollButton, 'bottom');
 
     // MENU button wiring
     const menuButton = document.getElementById('menu-button');
@@ -321,15 +328,17 @@ export function setupMenu(button, dialog, ui) {
   });
 }
 
-/** Keeps a position:fixed element pinned to the top-right of the *visual* viewport. */
-function pinToVisualViewport(el) {
+/** Keeps a position:fixed element pinned to the visual viewport. */
+function pinToVisualViewport(el, vertical = 'top') {
   const vv = window.visualViewport;
   if (!vv || !el) return;
 
   const update = () => {
     const layoutWidth = document.documentElement.clientWidth;
     const dx = vv.offsetLeft + vv.width - layoutWidth; // right-edge correction
-    const dy = vv.offsetTop;                           // how far the view has panned down
+    const dy = vertical === 'bottom'
+      ? vv.offsetTop + vv.height - document.documentElement.clientHeight
+      : vv.offsetTop;
     el.style.transform = `translate(${dx}px, ${dy}px)`;
   };
 

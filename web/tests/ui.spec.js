@@ -17,6 +17,8 @@ class FakeElement {
     this.disabled = false;
     this.scrollTop = 0;
     this.scrollHeight = 0;
+    this.clientHeight = 0;
+    this.hidden = false;
     this.open = false;
     this.returnValue = '';
     this._listeners = {};
@@ -88,8 +90,9 @@ function makeUI() {
   const input = new FakeElement('input');
   const prompt = new FakeElement('span');
   const dialog = new FakeElement('dialog');
-  const ui = new UI(transcript, input, prompt, fakeDoc(), dialog);
-  return { ui, transcript, input, prompt, dialog };
+  const scrollButton = new FakeElement('button');
+  const ui = new UI(transcript, input, prompt, fakeDoc(), dialog, scrollButton);
+  return { ui, transcript, input, prompt, dialog, scrollButton };
 }
 
 function pressEnter(input) {
@@ -161,6 +164,16 @@ describe('UI.printHtml()', () => {
 });
 
 describe('UI.readLine()', () => {
+  it('can leave the transcript at its current scroll position', () => {
+    const { ui, transcript } = makeUI();
+    transcript.scrollTop = 42;
+    transcript.scrollHeight = 500;
+
+    ui.readLine('> ', { scroll: false });
+
+    expect(transcript.scrollTop).toBe(42);
+  });
+
   it('shows the prompt text and enables + focuses the input', async () => {
     const { ui, input, prompt } = makeUI();
     ui.readLine('What would you like to do? ');
@@ -580,6 +593,31 @@ describe('UI scroll anchor', () => {
     transcript.scrollHeight = 500;
     ui.readLine('> ');
     expect(transcript.scrollTop).toBe(500);
+  });
+
+  describe('UI scroll-to-bottom button', () => {
+    it('is shown when the transcript is scrolled up and hides at the bottom', () => {
+      const { ui, transcript, scrollButton } = makeUI();
+      transcript.clientHeight = 100;
+      transcript.scrollHeight = 300;
+      ui.printLine('More text');
+
+      expect(scrollButton.hidden).toBe(false);
+
+      transcript.scrollTop = 200;
+      transcript.dispatchEvent('scroll', {});
+      expect(scrollButton.hidden).toBe(true);
+    });
+
+    it('scrolls to the bottom when clicked', () => {
+      const { transcript, scrollButton } = makeUI();
+      transcript.clientHeight = 100;
+      transcript.scrollHeight = 300;
+      scrollButton.dispatchEvent('click', {});
+
+      expect(transcript.scrollTop).toBe(300);
+      expect(scrollButton.hidden).toBe(true);
+    });
   });
 
   it('stops at the anchor when scrolling to the bottom would hide it', () => {
