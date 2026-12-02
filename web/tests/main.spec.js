@@ -235,9 +235,12 @@ describe('startGame() transcript', () => {
 describe('setupMenu()', () => {
   function fakeEl() {
     const listeners = {};
+    const buttons = [];
     return {
       returnValue: '',
       open: false,
+      buttons,
+      querySelectorAll(selector) { return selector === 'button' ? buttons : []; },
       addEventListener(type, cb) { (listeners[type] ??= []).push(cb); },
       fire(type) { (listeners[type] ?? []).forEach((cb) => cb()); },
       showModal() { this.open = true; },
@@ -251,9 +254,14 @@ describe('setupMenu()', () => {
   function setup(canSubmit = true) {
     const button = fakeEl();
     const dialog = fakeEl();
+    dialog.buttons.push(
+      ...['help', 'recap', 'save', 'restore', 'restart', 'download', '']
+        .map((value) => ({ value, hidden: false })),
+    );
     const ui = { canSubmitQuick: vi.fn(() => canSubmit), submitQuick: vi.fn() };
-    setupMenu(button, dialog, ui);
-    return { button, dialog, ui };
+    const onFinishedCommand = vi.fn();
+    const setFinished = setupMenu(button, dialog, ui, onFinishedCommand);
+    return { button, dialog, ui, setFinished, onFinishedCommand };
   }
 
   it('opens the dialog when the button is clicked at the main prompt', () => {
@@ -266,6 +274,38 @@ describe('setupMenu()', () => {
     const { button, dialog } = setup(false);
     button.fire('click');
     expect(dialog.open).toBe(false);
+  });
+
+  it('allows only Restart, Download, and Cancel after the game ends', () => {
+    const { button, dialog, ui, setFinished, onFinishedCommand } = setup(false);
+    setFinished(true);
+
+    expect(dialog.buttons.filter((option) => !option.hidden).map((option) => option.value))
+      .toEqual(['restart', 'download', '']);
+    button.fire('click');
+    expect(dialog.open).toBe(true);
+
+    dialog.close('download');
+    expect(onFinishedCommand).toHaveBeenCalledExactlyOnceWith('download');
+    expect(ui.submitQuick).not.toHaveBeenCalled();
+  });
+
+  it('ignores gameplay commands selected after the game ends', () => {
+    const { button, dialog, ui, setFinished, onFinishedCommand } = setup(false);
+    setFinished(true);
+    button.fire('click');
+    dialog.close('help');
+
+    expect(onFinishedCommand).not.toHaveBeenCalled();
+    expect(ui.submitQuick).not.toHaveBeenCalled();
+  });
+
+  it('restores all menu choices when a new game starts', () => {
+    const { dialog, setFinished } = setup(false);
+    setFinished(true);
+    setFinished(false);
+
+    expect(dialog.buttons.some((option) => option.hidden)).toBe(false);
   });
 
   it('submits the chosen command when the dialog closes', () => {

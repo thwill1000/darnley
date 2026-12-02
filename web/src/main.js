@@ -32,7 +32,7 @@ import { handleNewAccusation } from './accuse.js';
 import { handleNewClue } from './clues.js';
 import { parseCommand } from './words.js';
 import { printBody } from './engine.js';
-import { recordCommand, clearTranscript } from './transcript.js';
+import { recordCommand, clearTranscript, loadCommands, transcriptText } from './transcript.js';
 import { createUI } from './ui.js';
 import { APP_VERSION } from './version.js';
 
@@ -140,8 +140,9 @@ export function prepareSession(state, restore) {
  * `Do ... Loop` in darnley.bas. Never returns under normal play.
  *
  * @param {import('./ui.js').UI} ui
+ * @param {() => void} [onFinished]
  */
-export async function startGame(ui) {
+export async function startGame(ui, onFinished) {
   const gameData = await loadGameData();
   let restore = true;
   ui.onSubmit = (line) => { recordCommand(line); };
@@ -155,7 +156,10 @@ export async function startGame(ui) {
     restore = false;
 
     const outcome = await runCommandLoop(ui, gameData, state, { scrollFirstPrompt: restored });
-    if (outcome === 'quit') return;
+    if (outcome === 'quit') {
+      onFinished?.();
+      return;
+    }
 
     // outcome === 'restart'
   }
@@ -253,7 +257,6 @@ async function runCommandLoop(ui, gameData, state, { scrollFirstPrompt = true } 
       const accuseOutcome = await handleNewAccusation(gameData, state, ui);
       if (accuseOutcome.quit) {
         clearAutosave();
-        clearTranscript();
         return 'quit';
       } // won: input stays disabled
       if (accuseOutcome.redescribe) redescribe = true;
@@ -278,15 +281,35 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
 
     // MENU button wiring
     const menuButton = document.getElementById('menu-button');
-    setupMenu(menuButton, document.getElementById('menu-dialog'), ui);
+    let setFinishedMenu = () => {};
+    const reportGameError = (err) => {
+      console.error(err);
+      ui.printLine('A fatal error occurred - see the browser console for details.');
+    };
+    const runGame = () => {
+      startGame(ui, () => setFinishedMenu(true)).catch(reportGameError);
+    };
+    setFinishedMenu = setupMenu(
+      menuButton,
+      document.getElementById('menu-dialog'),
+      ui,
+      (command) => {
+        if (command === 'restart') {
+          ui.confirmRestart().then((confirmed) => {
+            if (!confirmed) return;
+            setFinishedMenu(false);
+            runGame();
+          }).catch(reportGameError);
+        } else if (command === 'download') {
+          ui.downloadText('darnley-transcript.txt', transcriptText(loadCommands()));
+        }
+      },
+    );
     pinToVisualViewport(menuButton);
 
     fitToVisualViewport(document.getElementById('app'));
 
-    startGame(ui).catch((err) => {
-      console.error(err);
-      ui.printLine('A fatal error occurred - see the browser console for details.');
-    });
+    runGame();
   });
 }
 
@@ -308,15 +331,22 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
   }
 
 /**
- * Wires the menu button to its dialog. Opening is only allowed at the main
- * command prompt; choosing an item submits the corresponding command, and
- * Close/Escape submits nothing.
+ * Wires the menu button to its dialog. At the end screen, only Restart,
+ * Download, and Cancel remain available.
  */
-export function setupMenu(button, dialog, ui) {
-  if (!button || !dialog) return;
+export function setupMenu(button, dialog, ui, onFinishedCommand) {
+  if (!button || !dialog) return () => {};
+
+  let finished = false;
+  const promptOnlyOptions = [...dialog.querySelectorAll('button')]
+    .filter((option) => ['help', 'recap', 'save', 'restore'].includes(option.value));
+  const setFinished = (value) => {
+    finished = value;
+    promptOnlyOptions.forEach((option) => { option.hidden = finished; });
+  };
 
   button.addEventListener('click', () => {
-    if (!ui.canSubmitQuick()) return;
+    if (!finished && !ui.canSubmitQuick()) return;
     dialog.returnValue = ''; // Escape leaves the previous choice in place
     dialog.showModal();
   });
@@ -324,8 +354,15 @@ export function setupMenu(button, dialog, ui) {
   dialog.addEventListener('close', () => {
     const command = dialog.returnValue;
     dialog.returnValue = '';
-    if (command) ui.submitQuick(command);
+    if (!command) return;
+    if (finished) {
+      if (command === 'restart' || command === 'download') onFinishedCommand?.(command);
+      return;
+    }
+    ui.submitQuick(command);
   });
+
+  return setFinished;
 }
 
 /** Keeps a position:fixed element pinned to the visual viewport. */
