@@ -1003,6 +1003,7 @@ describe('verbSay() against the real template/suspect .msg files', () => {
       'Can you vouch for Norah?',
       'Where was the cook yesterday evening?',
       'Where was the butler last night?',
+      'Where was the maid last night?',
     ]);
   });
 
