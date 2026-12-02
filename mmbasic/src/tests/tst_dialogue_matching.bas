@@ -274,6 +274,12 @@ Sub test_greeting()
   assert_response("afternoon", "greeting response")
   assert_response("evening", "greeting response")
   assert_response("warm greetings", "greeting response")
+
+  ' Use of time words that shouldn't trigger the greeting
+  ' - they are questions about events, not greetings.
+  assert_response("Did you see anything this morning?", "unhandled question response")
+  assert_response("Did you see anything this afternoon?", "unhandled question response")
+  assert_response("Did you see anything this evening?", "unhandled question response")
 End Sub
 
 Sub test_who_are_you()

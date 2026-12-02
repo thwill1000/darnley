@@ -1,4 +1,4 @@
-hello hi greetings | -room morning | afternoon | evening
+(hello/hi/greetings) | +(morning/afternoon/evening) -(room/you/did/where/what/why/how/who)
 "Ah, hello there. Ghastly business, all this - still, glad to have
 someone competent looking into it."
 

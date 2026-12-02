@@ -1,4 +1,4 @@
-hello hi greetings | -room morning | afternoon | evening
+(hello/hi/greetings) | +(morning/afternoon/evening) -(room/you/did/where/what/why/how/who)
 "Oh - good morning, sir. Sorry, I'm all of a fluster still, what
 with everything that's happened."
 

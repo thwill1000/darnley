@@ -1,4 +1,4 @@
-hello hi greetings | -room morning | afternoon | evening
+(hello/hi/greetings) | +(morning/afternoon/evening) -(room/you/did/where/what/why/how/who)
 "Morning, sir. Constable on duty at the gate - nothing gets past me,
 for what that's worth."
 

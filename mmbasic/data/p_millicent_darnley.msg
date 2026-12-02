@@ -1,4 +1,4 @@
-hello hi greetings | -room morning | afternoon | evening
+(hello/hi/greetings) | +(morning/afternoon/evening) -(room/you/did/where/what/why/how/who)
 "Hello, Inspector. I suppose there's nothing 'good' about this
 morning, but you're welcome all the same."
 

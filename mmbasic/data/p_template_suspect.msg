@@ -14,7 +14,7 @@
 # suspect-specific (accuse_b4_<tag>) and are normalized to a common
 # placeholder for comparison (see msgorder.normalize_token$()).
 
-hello hi greetings | -room morning | afternoon | evening
+(hello/hi/greetings) | +(morning/afternoon/evening) -(room/you/did/where/what/why/how/who)
 "greeting response"
 
 +who +are +you | +name +(your/yourself) | +(call/called) +you

@@ -1,4 +1,4 @@
-hello hi greetings | -room morning | afternoon | evening
+(hello/hi/greetings) | +(morning/afternoon/evening) -(room/you/did/where/what/why/how/who)
 "Morning. Get on with your questions, then, if you've got some."
 
 +who +are +you | +name +(your/yourself) | +(call/called) +you
