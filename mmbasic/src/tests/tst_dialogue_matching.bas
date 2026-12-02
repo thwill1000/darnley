@@ -1273,6 +1273,7 @@ Sub test_confirm_servants()
   assert_response("Can you vouch for Norah?", "vouch for servants response")
   assert_response("Where was the cook yesterday evening?", "vouch for servants response")
   assert_response("Where was the butler last night?", "vouch for servants response")
+  assert_response("Where was the maid last night?", "vouch for servants response")
 End Sub
 
 Sub test_confirm_mellors()
