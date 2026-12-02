@@ -4,7 +4,7 @@
 # wildcard "*" entry. Bodies below are placeholders only - this file is
 # not loaded by the game itself.
 #
-# The nine-entry "opinion of each suspect" block below (colonel darnley
+# The twelve-entry "opinion of each suspect" block below (colonel darnley
 # .. ronald mellors) has each suspect's own slot replaced IN PLACE by a
 # self-description entry (e.g. "arthur coniston | yourself") in their
 # own file. This is validated the same way as any other entry: the

@@ -11,7 +11,7 @@ slippers
 "I don't give a damn about slippers."
 
 boots
-"Piss off! I'm not showing anyone my boots."
+"Clear off! I'm not showing anyone my boots."
 
 knife
 "That's my knife, for the game. Left it on the draining board after I
