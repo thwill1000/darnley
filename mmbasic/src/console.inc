@@ -73,8 +73,8 @@ End Sub
 Function con.in$(p$, echo)
   Local s$
 
-  ' Reset line counter to prevent unwanted [MORE] prompt.
-  con.lines = 0
+  ' Except during non-batch file replay reset line counter to prevent unwanted [MORE] prompt.
+  If (con.fd_in = 0) Or con.batch% Then con.lines = 0
 
   ' If replaying, read the next command BEFORE printing the prompt so that in
   ' batch mode we can end without leaving a dangling prompt.
@@ -106,7 +106,7 @@ Function con.in$(p$, echo)
   If con.fd_in Then con.println(s$)
 
   ' If we read from the console then clear con.lines.
-  If Not con.fd_in Then con.lines = 0 : con.count = 1
+  If con.fd_in = 0 Then con.lines = 0 : con.count = 1
 
   con.x = 1
 
@@ -427,7 +427,7 @@ Sub con.show_more_prompt(extra%)
 End Sub
 
 Function con.wait_for_key$(duration%)
-  If con.fd_in% <> 0 Then Exit Function
+  If con.batch% Then Exit Function
   Do While Inkey$ <> "" : Pause 1 : Loop
   Local end_wait% = Timer + duration%
   If duration% = 0 Then end_wait% = &h7FFFFFFFFFFFFFFF

@@ -129,6 +129,9 @@ Sub describe_loc()
 
   Const show_gfx% = advent.has_gfx% And (Mid$(visited$, r, 1) = "0")
 
+  ' During non-batch file replay show a [MORE] prompt before clearing and displaying graphics.
+  If show_gfx% And (con.fd_in <> 0) And Not con.batch% Then con.show_more_prompt()
+
   If show_gfx% Then con.clear()
 
   con.foreground("green")
