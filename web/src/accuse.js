@@ -154,7 +154,6 @@ export async function handleNewAccusation(gameData, state, ui, rng = Math.random
     ui.printHtml(messageHtml(messages, 'WHAT_REALLY_HAPPENED', state));
     ui.printLine();
     ui.setImage('END_SCREEN', 'THE END');
-    ui.printHtml(markupToHtml('[[red:THE END]]'));
     return { quit: true };
   }
 

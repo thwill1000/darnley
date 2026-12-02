@@ -39,12 +39,13 @@ function fakeUI(answers) {
   const queue = [...answers];
   const out = [];
   const asked = [];
+  const images = [];
   return {
-    out, asked,
+    out, asked, images,
     printLine: (t = '') => out.push(t),
     printHtml: (h) => out.push(h.replace(/<[^>]*>/g, '')),
     printFail: (t) => out.push(t),
-    setImage: () => {},
+    setImage: (...args) => images.push(args),
     readLine: async () => {
       asked.push(out.filter((l) => l.startsWith('Question')).at(-1));
       return queue.shift() ?? '';
@@ -91,6 +92,8 @@ describe('handleNewAccusation()', () => {
     const text = ui.out.join('\n');
     expect(text).toContain('success speech');
     expect(text).toContain('The truth.');
+    expect(text).not.toContain('THE END');
+    expect(ui.images).toEqual([['END_SCREEN', 'THE END']]);
     expect(hasFlag(state, 'accuse_succeed')).toBe(false);
   });
 
