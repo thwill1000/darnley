@@ -449,6 +449,10 @@ have got to him. And yet someone did."
 I wasn't there myself, of course - I only heard of it afterwards, same
 as everyone else."
 
++(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
+"I believe it has been stuck since the autumn, Inspector. Nobody uses it in
+winter."
+
 +(body/colonel/husband) where
 "In his study, I'm told - I haven't gone in there myself, and I don't
 think I could bear to."

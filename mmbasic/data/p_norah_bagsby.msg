@@ -368,6 +368,9 @@ natural."
 wouldn't open. I didn't see it happen myself - I was asleep till all the
 commotion started."
 
++(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
+"Nobody goes through it, sir. It's rusted shut."
+
 +(body/colonel) where
 "In the study, sir. I haven't been in - I don't think I could look, if
 I'm honest."
