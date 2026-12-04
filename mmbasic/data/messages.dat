@@ -67,7 +67,7 @@ Bare apple trees stand in rows across the frozen orchard ground,
 branches black against a white sky. A park wall runs along the north boundary.
 Snow covers the ground between the trunks, unmarked but for the odd bird track.
 A path to the east leads to the [[green:Kitchen garden]]. In the south wall a
-weathered door leads through to the [[green:Paved terrace]], though it looks
+weathered gate leads through to the [[green:Paved terrace]], though it looks
 long unused.
 
 LOC003_KITCHEN_GARDEN
@@ -93,7 +93,7 @@ back.
 LOC006_TERRACE
 A paved terrace extends from the house westward toward an
 [[green:Ornamental pond]]. The snow shows a profusion of [[green:footprints]] -
-many feet have crossed here. To the north, beyond a shut door in a high stone
+many feet have crossed here. To the north, beyond a shut gate in a high stone
 wall, lies the [[green:Orchard]], east a [[green:french window]] into the
 [[green:Colonel's study]], and south the [[green:Tennis court]].
 
@@ -785,7 +785,7 @@ guessed what was happening and devised his plan. He had stolen a gun from the
 study earlier in the day. He now changed into dressing gown and slippers and
 went outside the house and around to the kitchen door which was open. Reaching
 through the door he picked up Sir Redvers Slingsby's boots. Changing into them
-he walked the long way round the house to the terrace, knowing that the door
+he walked the long way round the house to the terrace, knowing that the gate
 through the orchard wall had been rusted shut all winter. The boots being too
 large, they left flat-footed bootprints. From the terrace Coniston looked into
 the study where the Colonel was drinking. He tapped on the window, the Colonel
@@ -935,13 +935,13 @@ the other side is blocked with furniture from the west guest room. Go round
 through the pantry, if you don't mind."]]
 
 ORCHARD_TO_TERRACE
-A weathered door in the old brick wall leads through to the terrace, but it
+A weathered gate in the old brick wall leads through to the terrace, but it
 is shut fast. Rust and a skin of ice have seized the bolt, and the snow
 banked against it has not been disturbed all winter. You will have to go
 another way round.
 
 TERRACE_TO_ORCHARD
-A weathered door in the orchard wall stands shut. Rust and a skin of ice
+A weathered gate in the orchard wall stands shut. Rust and a skin of ice
 have seized the bolt, and the snow drifted against it has not been
 disturbed all winter. You will have to go another way round.
 

@@ -388,6 +388,10 @@ a respectable house."
 so I'm told, on account of the doors being locked fast. I heard all
 about it after, same as the rest of us."
 
++(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
+"That old gate, dear? Rusted to the frame - hasn't opened since the autumn.
+Everyone has to go around the front."
+
 +(body/colonel) where
 "In the study, dear, so they tell me. I've not set foot in there myself,
 and don't intend to."

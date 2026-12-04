@@ -431,6 +431,10 @@ in or out."
 my hand through afterwards to test the lock. It was locked, I can tell
 you that for a certainty - I felt the catch myself before I turned it."
 
++(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
+"The gate in the orchard wall, sir? It has been shut fast since the autumn.
+The bolt is rusted. We have to go the long way around."
+
 +(body/colonel) where
 "In the study, sir, upon the rug - just as Mr. Coniston and I found him.
 I understand nothing has been moved since."

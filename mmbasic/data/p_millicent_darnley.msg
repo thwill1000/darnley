@@ -402,6 +402,9 @@ suppose that's why they needed a proper detective."
 resourceful of him, though I don't suppose it was easy, breaking in to
 find - well. I wasn't there to see it."
 
++(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
+"That old gate? It has been stuck for months, I think. We always go out of the front."
+
 +(body/colonel/father) where
 "In the study, on that dreadful rug. I haven't seen it - I don't want
 to, if I can help it."

@@ -328,6 +328,9 @@ daimler car motor saloon garage
 +(window/glass/pane) +(french/broken/smashed/shattered)
 "broken window response"
 
++(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
+"orchard gate response"
+
 +(body/colonel) where
 "body location response"
 

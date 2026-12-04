@@ -325,6 +325,10 @@ get an answer from me."
 "Heard something about a window getting smashed to get in. Nothing to
 do with me - I was in my cottage the whole time."
 
++(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
+"That gate? Stuck solid since the first frost. Nobody's had it open this
+winter - there's not a mark in the snow against it."
+
 +(body/colonel) where
 "In the study, so I was told. Nothing to do with me - I keep to the grounds."
 

@@ -172,7 +172,8 @@ add_test("Where is the butler's pantry? (place names are excluded)", "test_where
 add_test("Where was Arthur? (still the vouch response)", "test_where_was_vouches")
 add_test("Where is the suspect themselves? (self answer)", "test_where_is_self")
 add_test("Billingsgate knows where everyone is", "test_where_is_butler_knows")
-add_test("Asked of Billingsgate: Did Arthur ask you to open the study door?", "test_arthur_study")
+add_test("Did Arthur ask you to open the study door?", "test_arthur_study")
+add_test("Tell me about the orchard gate", "test_orchard_gate")
 add_test("I accuse you! (but don't have all the clues)", "test_premature_accusation")
 add_test("I accuse you! (the first time)", "test_first_accusation")
 add_test("I accuse you! (subsequent times)", "test_subsequent_accusation")
@@ -1929,6 +1930,49 @@ Sub test_arthur_study()
 
   target_suspect("arthur")
   assert_response("What time did you go to the study?", "About 11:30, old boy", 1)
+End Sub
+
+Sub test_orchard_gate()
+  assert_response("tell me about the orchard door", "orchard gate response")
+  assert_response("what about the terrace door", "orchard gate response")
+  assert_response("is the door in the wall stuck", "orchard gate response")
+  assert_response("why is the door rusted", "orchard gate response")
+  assert_response("tell me about the orchard gate", "orchard gate response")
+  assert_response("what about the wall door", "orchard gate response")
+  assert_response("Tell me about the rusty door in the orchard wall", "orchard gate response")
+
+  ' The "door/gate" word alone, or with the wrong companion words, must not trigger it.
+  assert_response("did arthur ask you to open the study door", "arthur study response")
+  assert_response("who broke the glass in the door", "broken window response")
+  assert_response("kitchen passage door", "kitchen passage response")
+  assert_response("who came through the gate", "unhandled question response")
+
+  target_suspect("mellors")
+  assert_response("tell me about the orchard gate", "That gate? Stuck solid since the first frost.", 1)
+
+  target_suspect("billingsgate")
+  assert_response("tell me about the orchard gate", "The gate in the orchard wall, sir?", 1)
+
+  target_suspect("goodbody")
+  assert_response("tell me about the orchard gate", "That old gate, dear?", 1)
+
+  target_suspect("sarah")
+  assert_response("tell me about the orchard gate", "I believe it has been stuck since the autumn", 1)
+
+  target_suspect("millicent")
+  assert_response("tell me about the orchard gate", "That old gate? It has been stuck for months", 1)
+
+  target_suspect("arthur")
+  assert_response("tell me about the orchard gate", "The gate in the orchard wall? Can't say", 1)
+
+  target_suspect("bagsby")
+  assert_response("tell me about the orchard gate", "Nobody goes through it, sir.", 1)
+
+  target_suspect("redvers")
+  assert_response("tell me about the orchard gate", "A gate in a wall? Never noticed it.", 1)
+
+  target_suspect("constable")
+  assert_response("tell me about the orchard gate", "Not been round that side, sir.", 1)
 End Sub
 
 Sub test_premature_accusation()

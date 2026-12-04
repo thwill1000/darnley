@@ -125,6 +125,9 @@ doors being locked. I only came on duty this morning, so I couldn't
 speak to it firsthand - that'd be Mr. Coniston and Mr. Billingsgate's
 account, I believe."
 
++(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
+"Not been round that side, sir. I've kept to the drive."
+
 +(body/colonel) where
 "In the study, sir, same as when it was found. Nobody's to go in or move
 anything until you say so."

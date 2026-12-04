@@ -410,6 +410,9 @@ did that after I'd gone, and I couldn't tell you who or how."
 locked. Sensible enough, I suppose, under the circumstances. Wasn't
 there myself, so you'll have to ask him or the butler for the details."
 
++(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
+"A gate in a wall? Never noticed it. Ask the gamekeeper."
+
 +(body/colonel) where
 "In the study, so I'm told. I haven't been in to look, and I can't say
 I've any wish to."

@@ -1699,6 +1699,51 @@ describe('verbSay() against the real template/suspect .msg files', () => {
     assertResponse('What time did you go to the study?', 'About 11:30, old boy', true);
   });
 
+  it('Tell me about the orchard gate', () => {
+    all('orchard gate response', [
+      'tell me about the orchard door',
+      'what about the terrace door',
+      'is the door in the wall stuck',
+      'why is the door rusted',
+      'tell me about the orchard gate',
+      'what about the wall door',
+      'Tell me about the rusty door in the orchard wall',
+    ]);
+
+    // The "door/gate" word alone, or with the wrong companion words, must not trigger it.
+    assertResponse('did arthur ask you to open the study door', 'arthur study response');
+    assertResponse('who broke the glass in the door', 'broken window response');
+    assertResponse('kitchen passage door', 'kitchen passage response');
+    assertResponse('who came through the gate', 'unhandled question response');
+
+    target('mellors');
+    assertResponse('tell me about the orchard gate', 'That gate? Stuck solid since the first frost.', true);
+
+    target('billingsgate');
+    assertResponse('tell me about the orchard gate', 'The gate in the orchard wall, sir?', true);
+
+    target('goodbody');
+    assertResponse('tell me about the orchard gate', 'That old gate, dear?', true);
+
+    target('sarah');
+    assertResponse('tell me about the orchard gate', 'I believe it has been stuck since the autumn', true);
+
+    target('millicent');
+    assertResponse('tell me about the orchard gate', 'That old gate? It has been stuck for months', true);
+
+    target('arthur');
+    assertResponse('tell me about the orchard gate', "The gate in the orchard wall? Can't say", true);
+
+    target('bagsby');
+    assertResponse('tell me about the orchard gate', 'Nobody goes through it, sir.', true);
+
+    target('redvers');
+    assertResponse('tell me about the orchard gate', 'A gate in a wall? Never noticed it.', true);
+
+    target('constable');
+    assertResponse('tell me about the orchard gate', 'Not been round that side, sir.', true);
+  });
+
   const accusations = [
     'accuse',
     'guilty',

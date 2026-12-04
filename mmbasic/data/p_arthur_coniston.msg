@@ -432,6 +432,9 @@ managed it, honestly."
 through the pane myself. Seemed the quickest way in, given the doors
 were locked and no-one was answering."
 
++(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
+"The gate in the orchard wall? Can't say I've ever tried it, old boy."
+
 +(body/colonel) where
 "Still in the study, old boy, last I saw - on the carpet, more or less
 where he fell. Billingsgate and I found him there."
