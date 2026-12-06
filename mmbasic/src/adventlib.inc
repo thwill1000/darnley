@@ -897,17 +897,19 @@ Function verb_quit()
   con.foreground("yellow")
   con.println("Please choose [[green:(Q)]]uit, [[green:(R)]]estart or [[green:(C)]]ancel?")
   con.foreground("reset")
-  Select Case LCase$(con.wait_for_key$())
-  Case "q"
-    con.println()
-    con.println("Goodbye!")
-    con.println()
-    End
-  Case "r"
-    state.restart% = 1
-  Case Else
-    con.println()
-    con.println("Cancelled.")
+  Local key$ = LCase$(con.wait_for_key$())
+  If sys.break_flag% Then key$ = "q"
+  Select Case key$
+    Case "q"
+      con.println()
+      con.println("Goodbye!")
+      con.println()
+      End
+    Case "r"
+      state.restart% = 1
+    Case Else
+      con.println()
+      con.println("Cancelled.")
   End Select
 End Function
 
