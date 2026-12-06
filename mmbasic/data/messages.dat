@@ -639,7 +639,7 @@ OBJ253_CHEROOT_BUTT
 !requires x_statue
 !provides x_cheroot_butt new_clue
 Wedged in a crevice of the statue is the sodden butt of a Burmah cheroot.
-Despite being watelogged from its time in the pond, you can still make out its
+Despite being waterlogged from its time in the pond, you can still make out its
 straight dark cylinder shape, characteristic of a cheroot rather than a
 conventional cigarette.
 
@@ -711,7 +711,7 @@ directions between the kitchen garden and the maze.
 OBJ265_FOOTPRINTS_MZ
 The hedges have scuffed most of the snow on the paths into a trampled slush.
 Only along the sheltered foot of the hedge can a single trail be followed:
-flat-footed bootprints and slipper prints, both traveling back and forth
+flat-footed bootprints and slipper prints, both travelling back and forth
 between the outhouses and the avenue of statues.
 
 OBJ266_PERFUME
@@ -730,18 +730,17 @@ stopper in place. The scent is floral, sweet and distinctly expensive.
 WHAT_REALLY_HAPPENED
 [[green:What really happened at Darnley Park?]]@
 @
-On the morning of the murder Arthur Coniston, the boy-friend of
+On the day of the murder Arthur Coniston, the boy-friend of
 Millicent Darnley, arrived by arrangement to ask Colonel Darnley for
 permission to marry his daughter. This conversation took place during the
 afternoon. Colonel Darnley disliked a scene and did not refuse in so many
 words: he said that he would consider the matter and give his answer in
-writing. Although he found Coniston amusing, he felt that his visitor was after
-Millicent's inheritance, and he meant to refuse that very evening. Coniston
+writing the following morning. Although he found Coniston amusing, he felt that
+his visitor was after Millicent's inheritance, and he meant to refuse. Coniston
 understood perfectly well what "in writing" meant. Now resolved upon murder,
 he quietly told Millicent and the other members of the household that the
 Colonel had agreed to the marriage, adding that the Colonel wished to announce
-it himself and would take it ill if anyone raised it first. He was unaware
-that the Colonel had decided to write that night. During the
+it himself and would take it ill if anyone raised it first. During the
 afternoon an unexpected visitor arrived, Sir Redvers Slingsby who
 had invested in Peruvian mining shares on the advice of his friend
 Colonel Darnley. In the morning's papers was news of the collapse of
@@ -780,8 +779,9 @@ in his study and get drunk on such an occasion as this. Sarah next
 left the house and went down to the summer house where she met
 Mellors.@
 @
-Leaving the music room, Coniston tried the study door and finding it locked,
-guessed what was happening and devised his plan. He had stolen a gun from the
+Leaving the music room, Coniston tried the study door and, finding it locked,
+guessed that the Colonel was alone and drinking. He judged the moment had come
+and put his plan into action. He had stolen a gun from the
 study earlier in the day. He now changed into dressing gown and slippers and
 went outside the house and around to the kitchen door which was open. Reaching
 through the door he picked up Sir Redvers Slingsby's boots. Changing into them
@@ -839,13 +839,12 @@ Q_4
 Where did the murderer hide the gun?
 
 Q_5
-When did the murder occur: (type letter)@
+When did the murder occur? (type letter)@
  a) 10:05 - 10:35 pm@
  b) 10:35 - 11:05 pm@
  c) 11:05 - 11:35 pm@
  d) 11:35 - 12:05 am@
- e) 12:05 - 12:35 am@
-?
+ e) 12:05 - 12:35 am
 
 Q_6
 Which door did the murderer leave the kitchen by?

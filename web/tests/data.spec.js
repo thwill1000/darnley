@@ -205,7 +205,7 @@ describe('parseQuestions()', () => {
     const questions = parseQuestions(adventText);
     expect(questions.at(-1)).toEqual({
       id: 'Q_13',
-      pattern: '+millicent +(marriage/engagement/inheritance/money) | +millicent +consent +refused',
+      pattern: '+millicent +(marriage/engagement/inheritance/money) | +(consent/permission) +(refuse/refused) +(marriage/engagement)',
     });
   });
 });

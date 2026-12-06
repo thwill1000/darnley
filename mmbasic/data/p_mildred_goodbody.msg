@@ -10,7 +10,8 @@ everything, but sit yourself down if you need anything."
 name, and I've not asked."
 
 slippers
-"I don't know whose slippers these are."
+"Mr. Coniston was in slippers when he came to wake Mr. B., dear, but I
+couldn't swear these are the pair."
 
 boots
 "They're not mine or Norah's, dear - far too big. Mr. B. cleaned a
@@ -19,10 +20,9 @@ I believe, but I couldn't swear which pair is which. Mind you, the
 outside doors are left open all hours - we live in the country."
 
 knife
-"That's Mr. Mellors' knife, for the game - he brought it round with a
-brace before dinner and left it on the board. He's not the only one who's
-used it, mind. I skinned a hare with it myself the other day, which'd
-explain the blood as well as anything."
+"That's Mr. Mellors' knife, for the game - he brought it round with a hare
+before dinner and left it on the board. He's not the only one who's used it,
+mind. I skinned the hare with it myself."
 
 cigarette cigar cheroot smoking smoked smokes
 "I don't smoke. Colonel Darnley smoked cigars."
@@ -116,9 +116,9 @@ perfume
 "Upstairs business, dear. Ask Norah, she does the bedrooms."
 
 +colonel +argue
-"Not that I saw, dear, I keep to my kitchen. But there's been a queer
-atmosphere in this house since Sir Redvers arrived, if you want my
-honest opinion."
+"Not that I saw, dear, I keep to my kitchen. All I know is Sir Redvers
+turned up yesterday without a word of warning, and I had to stretch the
+dinner for him."
 
 +(die/bullet/bullets/wound/cause) | +how +murder
 "Shot, dear - Mr. B. told us after. Through the chest, he said. I didn't
@@ -227,7 +227,7 @@ tell it was being done up. Not my department, mind."
 
 +(guest/spare) west room
 "That's the one being done up, dear - new paper and I don't know
-what besides. Mrs. Darnley's business, not mine. All I know is the
+what besides. Mrs. Sarah's business, not mine. All I know is the
 furniture had to come out somewhere, and somewhere turned out to be
 the hall."
 
@@ -291,9 +291,9 @@ time, what with the hour and the season - you do get all sorts of
 bangs and pops on a cold night like that."
 
 +door +(slam/slammed/slamming/slams)
-"I heard a bang at about 10:30 that gave me quite a turn, dear.
-Some door slamming, I took it for, dear, and so did Mr. B. I couldn't tell you
-which."
+"I heard a bang at about 10:30 that gave me quite a turn, dear. I took
+it for a door slamming, and so did Mr. B., but I couldn't tell you
+which door."
 
 -you +(when/time) +(die/murder)
 "I couldn't tell you, dear. A bang woke me at 11:20 by my clock and I
@@ -317,8 +317,9 @@ up so sudden - me and Norah and Mr. B. were all down in his pantry
 that night, nowhere near him."
 
 +servant +(confirm/corroborate/vouch/alibi/with) you | +servant +where +was
-"We was all three together, dear - me, Norah and Mr. B. in his pantry from 9:30.
-Course, we was asleep by 10:30, so I couldn't swear to any of us after that."
+"We was all three together, dear - me, Norah and Mr. B., in the kitchen
+and then in his pantry, from 9:30. Course, we was asleep not long after
+10:30, so I couldn't swear to any of us after that."
 
 +(mellors/gamekeeper) +(confirm/corroborate/vouch/alibi/with) you | +(mellors/gamekeeper) +where +was
 "Nothing to do with me, dear. Mr. Mellors keeps to his cottage of an
@@ -329,20 +330,21 @@ evening, same as always. I couldn't vouch for him one way or another."
 told. Poor mite."
 
 -thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +sleep +you
-"We was all three together, me, Norah and Mr. B. in Mr. B.'s pantry
-at 10:30 and 11:30. Of course we was asleep at 11:30 so I suppose
-any of us could have slipped out without the others noticing."
+"We was all three together, me, Norah and Mr. B. - in the kitchen at
+9:30 and in Mr. B.'s pantry at 10:30. Of course we was asleep at 11:30
+so I suppose any of us could have slipped out without the others
+noticing."
 
 -thanks alone (confirm/confirmed) corroborate witness anyone time
-"Well, there was the three of us in Mr. B.'s pantry, dear, so I
-suppose we can vouch for each other up to a point - but once we
-were all asleep, I couldn't tell you who might've slipped out
-without the rest of us noticing."
+"Well, there was the three of us together that evening, dear - the
+kitchen and then Mr. B.'s pantry - so I suppose we can vouch for each
+other up to a point. But once we were all asleep, I couldn't tell you
+who might've slipped out without the rest of us noticing."
 
 +(motive/reason/would) why murder
 "I couldn't say, dear. Folk don't usually tell the cook their
-darkest secrets. Though there's been a queer atmosphere in this
-house since Sir Redvers arrived, if you want my honest opinion."
+darkest secrets. The Colonel was a hard man to like, but I never heard
+of anyone threatening him."
 
 (inheritance/inherit) will estate money (left/leave)
 "That's not something the Colonel would ever discuss in front of the
@@ -365,9 +367,9 @@ mine."
 came straight down to the kitchen to tell me, bless her."
 
 +who +(accuse/murder/murderer/suspect) him | +who +did +(it/this) | +who +shot
-"I try not to speculate, it's not my place. Though I'll say Sir
-Redvers turned up out of the blue yesterday in a black temper, and
-the house hasn't felt right since. Make of that what you will."
+"I try not to speculate, it's not my place. I'll only say Sir Redvers
+turned up out of the blue yesterday in a black temper. Make of that
+what you will."
 
 +(stone/rock)
 "A stone, dear? So I'm told - Mr. Coniston threw it through the
@@ -438,9 +440,9 @@ than a young wife ought to be. That's all I'll say on it."
 care to guess at."
 
 +(money/mining/business/much) ask troubles redvers colonel
-"I don't know the ins and outs of it, dear, but there was a queer tension in the
-house since Sir Redvers arrived. Mr. B. had it from the family that the two of
-them were shut up in the study a good while, talking business."
+"I don't know the ins and outs of it, dear. Mr. B. had it from the
+family that the two of them were shut up in the study a good while,
+talking business."
 
 -constable +(police/scotland/yard/inspector/detective) investigation opinion here
 "Well, someone's got to sort this out, haven't they? You ask what

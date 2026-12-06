@@ -52,17 +52,17 @@ describe('answerMatches() against the real accusation questions', () => {
   });
 
   it("Q2 who dropped the handkerchief: Sarah, including the 'sara' replacement", () => {
-    right(2, ['sarah', 'Mrs Sarah Darnley', 'sara']);
+    right(2, ['sarah', 'Mrs Sarah Darnley', 'sara', "The Colonel's wife"]);
     wrong(2, ['millicent', 'the maid']);
   });
 
   it('Q3 source of the music: gramophone/record, including the misspelling', () => {
-    right(3, ['gramophone', 'a gramaphone', 'a record']);
+    right(3, ['gramophone', 'a gramaphone', 'a record', 'records']);
     wrong(3, ['the piano', 'sarah playing']);
   });
 
   it('Q4 where the gun was hidden: the pond', () => {
-    right(4, ['pond', 'in the pond']);
+    right(4, ['pond', 'in the pond', 'under the ice']);
     wrong(4, ['in the kitchen garden', 'under the terrace']);
   });
 
@@ -72,7 +72,7 @@ describe('answerMatches() against the real accusation questions', () => {
   });
 
   it('Q6 which door the murderer left the kitchen by: the outside one', () => {
-    right(6, ['outside', 'the outside door', 'the garden door', 'exterior']);
+    right(6, ['outside', 'the outside door', 'the garden door', 'the back door', 'exterior']);
     wrong(6, ['the butlers pantry', 'pantry']);
   });
 
@@ -84,6 +84,9 @@ describe('answerMatches() against the real accusation questions', () => {
       'oversized',
       'they were too loose',
       'huge boots',
+      'bigger',
+      'larger',
+      'enormous',
     ]);
     wrong(7, ['small', 'he was lame', 'tiny']);
   });
@@ -94,7 +97,7 @@ describe('answerMatches() against the real accusation questions', () => {
   });
 
   it('Q9 where the murderer was when the shot was fired: the terrace', () => {
-    right(9, ['terrace', 'on the terrace']);
+    right(9, ['terrace', 'on the terrace', 'outside the study window']);
     wrong(9, ['in the study', 'by the pond']);
   });
 
@@ -105,7 +108,7 @@ describe('answerMatches() against the real accusation questions', () => {
 
   it('Q11 who the letter was for: Arthur, by name, alias or "you"', () => {
     right(11, ['arthur'], 'arthur');
-    right(11, ['arthur', 'coniston'], 'sarah');
+    right(11, ['arthur', 'coniston', "Millicent's fiance"], 'sarah');
     right(11, ['you'], 'arthur');
     wrong(11, ['millicent', 'sir redvers'], 'arthur');
   });
@@ -131,6 +134,7 @@ describe('answerMatches() against the real accusation questions', () => {
       'millicent inheritance',
       'he wanted millicents money',
       'refused consent to marry millicent',
+      'The Colonel was going to refuse permission to marry'
     ]);
     wrong(13, ['marriage', 'millicent', 'money', 'inheritance', 'consent']);
   });

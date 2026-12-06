@@ -18,9 +18,7 @@ a house, however draughty."
 boots
 "Those are my boots, size twelves. I last wore them yesterday afternoon
 and put them out for Billingsgate to clean. I certainly didn't wear
-them after dinner and can't explain who may have. I suppose that, if
-the staff were asleep, someone could have sneaked into the kitchen
-and taken them."
+them after dinner."
 
 knife
 "Never seen it before in my life. What the devil would I want with a
@@ -150,8 +148,7 @@ to complain of him."
 +sarah -affair opinion
 "Darnley should never have married her. I told him so at the time but he wouldn't
 hear of it. She's half his age and twice as clever. A man in Darnley's position
-needs a wife who knows her place, not one who is always looking for something
-better. I shouldn't wonder if she had her eye on someone else entirely."
+needs a wife who knows her place."
 
 +millicent opinion
 "A charming young lady. Spoiled by her father. Personally I

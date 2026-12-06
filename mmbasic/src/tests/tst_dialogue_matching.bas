@@ -363,7 +363,7 @@ Sub test_alibi()
   assert_response("Where were you yesterday evening?", "alibi response")
 
   target_suspect("billingsgate")
-  assert_response("Where were you at 10:30?", "I was with Mrs. Goodbody and young Norah in my pantry", 1)
+  assert_response("Where were you at 10:30?", "I was with Mrs. Goodbody and young Norah, in the kitchen", 1)
 
   target_suspect("goodbody")
   assert_response("Where were you at the time of the murder?", "We was all three together", 1)

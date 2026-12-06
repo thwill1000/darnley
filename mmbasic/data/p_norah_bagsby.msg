@@ -212,7 +212,7 @@ suit up next to my own things, but Mrs. G. said not to make a fuss."
 stacked furniture
 "That's the west guest room's furniture, sir - it's having new
 paper hung, so I've not been in to do it these past two weeks.
-Mrs. Darnley gave the order herself, I believe."
+Mrs. Sarah gave the order herself, I believe."
 
 +(guest/spare) west room
 "I heard it's having new paper hung, sir. I don't go in there
@@ -302,9 +302,9 @@ up so sudden - Mrs. G. and me and Mr. B. were all down in the
 butler's pantry that night, nowhere near him."
 
 +servant +(confirm/corroborate/vouch/alibi/with) you | +servant +where +was
-"We was all together in Mr. B.'s pantry from 9:30, sir - me,
-Mrs. G. and Mr. B. I couldn't say for certain what anyone got up to
-after we all dropped off, though."
+"We was all together from 9:30, sir - in the kitchen first, then Mr.
+B.'s pantry - me, Mrs. G. and Mr. B. I couldn't say for certain what
+anyone got up to after we all dropped off, though."
 
 +(mellors/gamekeeper) +(confirm/corroborate/vouch/alibi/with) you | +(mellors/gamekeeper) +where +was
 "I don't know anything about Mr. Mellors of an evening, sir. He

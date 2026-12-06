@@ -352,9 +352,10 @@ quarters to himself that night - Mrs. Goodbody, Norah and I were all
 down in my pantry, a floor below and out of earshot."
 
 +servant +(confirm/corroborate/vouch/alibi/with) you | +servant +where +was
-"Mrs. Goodbody and young Norah were with me in my pantry from 9:30.
-I couldn't swear to their whereabouts after we all
-retired, though - I was asleep myself until Mr. Coniston woke me."
+"Mrs. Goodbody and young Norah were with me from 9:30 - in the kitchen
+until a little after 10:30, and then in my pantry. I couldn't swear to
+their whereabouts after we all retired, though - I was asleep myself
+until Mr. Coniston woke me."
 
 +(mellors/gamekeeper) +(confirm/corroborate/vouch/alibi/with) you | +(mellors/gamekeeper) +where +was
 "I have no knowledge of Mr. Mellors' movements last night, sir. He
@@ -365,13 +366,14 @@ does not come up to the house after dark unless sent for."
 - a fever. It was a sad time for the house."
 
 -thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +sleep +you
-"I was with Mrs. Goodbody and young Norah in my pantry at both 10:30
-and 11:30."
+"I was with Mrs. Goodbody and young Norah, in the kitchen at 9:30 and
+in my pantry at 10:30."
 
 -thanks alone (confirm/confirmed) corroborate witness anyone time
-"We three were together in my pantry from 9:30, sir, and I
-could vouch for that much. Once we had all fallen asleep, however, I
-could not swear to anyone's whereabouts - my own included."
+"We three were together from 9:30, sir - in the kitchen, and then in my
+pantry - and I could vouch for that much. Once we had all fallen
+asleep, however, I could not swear to anyone's whereabouts - my own
+included."
 
 +(motive/reason/would) why murder
 "I couldn't begin to guess, sir. The Colonel was not universally

@@ -14,8 +14,8 @@ boots
 "Clear off! I'm not showing anyone my boots."
 
 knife
-"That's my knife, for the game. Left it on the draining board after I
-brought a brace round before dinner - meant to collect it after, forgot.
+"That's my knife, for the game. Forgot it on the draining board after I
+brought a hare round before dinner - meant to collect it after, forgot.
 Doesn't mean I used it on anything but a hare, whatever you're thinking."
 
 cigarette cigar cheroot smoking smoked smokes

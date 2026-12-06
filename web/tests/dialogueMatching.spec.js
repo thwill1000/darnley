@@ -183,7 +183,7 @@ describe('verbSay() against the real template/suspect .msg files', () => {
     ]);
 
     target('billingsgate');
-    assertResponse('Where were you at 10:30?', 'I was with Mrs. Goodbody and young Norah in my pantry', true);
+    assertResponse('Where were you at 10:30?', 'I was with Mrs. Goodbody and young Norah, in the kitchen', true);
 
     target('goodbody');
     assertResponse('Where were you at the time of the murder?', 'We was all three together', true);
