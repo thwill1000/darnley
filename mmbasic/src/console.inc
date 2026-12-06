@@ -428,11 +428,11 @@ End Sub
 
 Function con.wait_for_key$(duration%)
   If con.batch% Then Exit Function
-  Do While Inkey$ <> "" : Pause 1 : Loop
+  Do While Inkey$ <> "" And Not sys.break_flag% : Pause 1 : Loop
   Local end_wait% = Timer + duration%
   If duration% = 0 Then end_wait% = &h7FFFFFFFFFFFFFFF
   con.wait_for_key$ = Inkey$
-  Do While Timer < end_wait% And con.wait_for_key$ = ""
+  Do While Timer < end_wait% And con.wait_for_key$ = "" And Not sys.break_flag%
     Pause 1
     con.wait_for_key$ = Inkey$
   Loop
@@ -700,7 +700,7 @@ Function con.readln$(initial$, max_len%, history%())
   Local show% = 1
   Local t% = Timer + 500
 
-  Do While Inkey$ <>  "" : Loop ' Discard anything else in the keyboard buffer.
+  Do While Inkey$ <>  "" And Not sys.break_flag% : Loop ' Discard anything else in the keyboard buffer.
 
   Do While Not sys.break_flag%
     If Timer > t% Then show% = Not show% : t% = Timer + 500
@@ -817,7 +817,11 @@ Function con.readln$(initial$, max_len%, history%())
     End Select
   Loop
 
-  If sys.break_flag% Then con.readln$ = ""
+  If sys.break_flag% Then
+    con.show_cursor(0)
+    Print
+    con.readln$ = ""
+  EndIf
 End Function
 
 ' Writes s$ directly to the console, immediately and without word-wrapping,

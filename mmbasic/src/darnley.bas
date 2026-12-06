@@ -33,6 +33,7 @@ Dim result%
 Dim r_old%
 
 init_darnley()
+sys.override_break()
 
 game_start:
 
@@ -43,6 +44,8 @@ r_old% = r
 show_splash()
 show_intro(1)
 show_help(1)
+
+sys.break_flag% = 0 ' Clear break flag set during introduction.
 
 Do
   If state.restart% Then Goto game_start
@@ -58,6 +61,10 @@ Do
   cmd$ = get_input$()
   con.println()
   con.lines = 0 ' So we don't show [MORE] with a blank line at top of display
+  If sys.break_flag% Then
+    sys.break_flag% = 0
+    cmd$ = "QUIT"
+  EndIf
 
   ' Parse command
   If FAILED(parse(cmd$)) Then Continue Do
@@ -188,6 +195,12 @@ Sub handle_new_accusation()
     answer$ = get_input$(" ")
     con.foreground("reset")
     con.println()
+
+    If answer$ = "" Or sys.break_flag% Then
+      con.println("Accusation cancelled.")
+      sys.break_flag% = 0
+      Exit Sub
+    EndIf
 
     ' Split the answer into words
     Select Case split_words%(answer$, words$())
