@@ -78,12 +78,27 @@ End Function
 Sub show_splash()
   If Not advent.has_gfx% Then Exit Sub
   con.clear()
-  Local y% = Int((Mm.VRes - 240) / 2)
+  Const w% = 240, h% = 160, fw% = Mm.Info(FontWidth), fh% = Mm.Info(FontHeight)
+  Local x% = (Mm.HRes - w%) / 2
+  Local y% = 5
   Const mode% = Choice(InStr(Mm.Device$, "PicoMiteVGA"), 4, -1)
-  Load Jpg adv.game_root$ + "/images/SPLASH_SCREEN.jpg", 0, y%, mode%
+  Load Jpg adv.game_root$ + "/images/SPLASH_SCREEN.jpg", x%, y%, mode%
+
+  Colour Rgb(Green)
+  Inc y%, h% + 1.2 * fh%
+  Text Mm.Hres / 2, y%, "The Sealed Room Murder", C
+  Inc y%, 1.2 * fh%
   Const v$ = "v" + sys.format_version$(VERSION)
-  y% = Mm.VRes - Mm.Info(FontHeight) - y%
-  Text Mm.HRes - Len(v$) * Mm.Info(FontWidth),y%, v$
+  Text Mm.Hres / 2, y%, v$, C
+
+  Colour Rgb(White)
+  Inc y%, 2* fh%
+  Text Mm.Hres / 2, y%, "(c) 1987-2026 Tom & Jim Williams", C
+  Inc y%, 1.2 * fh%
+  Text Mm.Hres / 2, y%, "www.sockpuppetstudios.com", C
+
+  Colour Rgb(Yellow)
+  y% = Mm.VRes - fh% - 5
   Local key$ = con.wait_for_key$(1000)
   If key$ = "" Then
     Text Mm.HRes / 2, y%, " PRESS A KEY ", C
@@ -114,7 +129,7 @@ End Sub
 Sub show_intro(new_screen%)
   If new_screen% Then con.clear()
   Const v$ = "v" + sys.format_version$(VERSION)
-  con.println("[[green:" + advent.title$ + " (" + v$ + ")]]")
+  con.println("[[green:" + advent.title$ + "]]")
   con.println()
   print_message_or_fail("INTRO")
   If new_screen% Then
