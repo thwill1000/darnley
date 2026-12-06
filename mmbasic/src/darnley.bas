@@ -93,7 +93,7 @@ Sub init_darnley()
       ElseIf InStr(Mm.Device$, "HDMI") Then
         Mode 5
       EndIf
-    ElseIf
+    Else
       Mode 7
     EndIf
   EndIf
