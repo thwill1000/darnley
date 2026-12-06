@@ -104,6 +104,11 @@ export async function handleNewAccusation(gameData, state, ui, rng = Math.random
     const answer = await ui.readLine('> ');
     ui.printLine('');
 
+    if (answer === '') {
+      ui.printLine('Accusation cancelled.');
+      return {};
+    }
+
     const words = splitWords(answer);
     if (words.length > MAX_WORDS) {
       ui.printFail('Too many words.');

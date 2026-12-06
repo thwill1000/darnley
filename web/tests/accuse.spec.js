@@ -121,6 +121,20 @@ describe('handleNewAccusation()', () => {
     expect(text).toContain('You answered 10 of 11 questions correctly.');
   });
 
+  it('an empty answer cancels the accusation without scoring it', async () => {
+    accuse('arthur'); setFlag(state, 'all_clues');
+    const ui = fakeUI(['', ...rightAnswers()]);
+    const r = await handleNewAccusation(gameData, state, ui, rng);
+    const text = ui.out.join('\n');
+
+    expect(r).toEqual({});
+    expect(ui.asked).toHaveLength(1);
+    expect(text).toContain('Accusation cancelled.');
+    expect(text).not.toContain('success speech');
+    expect(text).not.toContain('fail speech');
+    expect(text).not.toContain('questions correctly.');
+  });
+
   it('re-asks the same question after too many words', async () => {
     accuse('arthur'); setFlag(state, 'all_clues');
     const tooMany = Array.from({ length: 21 }, (_, i) => `w${i}`).join(' ');
