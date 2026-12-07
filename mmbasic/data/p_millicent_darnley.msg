@@ -403,7 +403,8 @@ resourceful of him, though I don't suppose it was easy, breaking in to
 find - well. I wasn't there to see it."
 
 +(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
-"That old gate? It has been stuck for months, I think. We always go out of the front."
+"That old gate? It has been stuck for months. I showed Arthur round the grounds
+after lunch and we tried it, but it wouldn't budge."
 
 +(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)
 "I've no idea - I never go through the kitchen. You would have to ask Mrs.
@@ -466,9 +467,10 @@ not the sort of thing anyone discusses with me."
 horrid feeling, being looked at that way in one's own home. But I
 want whoever did this caught, so ask what you must."
 
-weather cold snow
-"Isn't it awful? Though I suppose all this snow means every
-footstep shows. Small mercies, given everything else."
++(cold/snow/snowing/snowed/snowfall/weather) yesterday (evening/last/night)
+"Isn't it awful? It began snowing soon after Arthur and I came in from the
+garden, and stopped before dinner. Every footstep shows, I suppose - small
+mercies, given everything else."
 
 +(goodbye/bye/farewell/thanks/thank) very
 "Goodbye, Inspector. I do hope you find whoever did this."

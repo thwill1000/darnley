@@ -271,7 +271,7 @@ shin companionably.@
 @
 "Prrrp."
 
-weather cold snow
++(cold/snow/snowing/snowed/snowfall/weather) yesterday (evening/last/night)
 He is tucked into the sheltered doorway, furthest from the draught,
 tail curled neatly around his paws.@
 @

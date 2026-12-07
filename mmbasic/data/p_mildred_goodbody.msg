@@ -453,9 +453,10 @@ talking business."
 you need to, dear, I've nothing to hide. Can't say the same for
 everyone in this house, mind."
 
-weather cold snow
-"Cold enough to freeze the milk, dear. Still, keeps the larder fresh
-at least. Silver linings, as they say."
++(cold/snow/snowing/snowed/snowfall/weather) yesterday (evening/last/night)
+"Cold enough to freeze the milk, dear. It came down thick from the middle of the
+afternoon till just before dinner, and not a flake since. Still, keeps the
+larder fresh at least. Silver linings, as they say."
 
 +(goodbye/bye/farewell/thanks/thank) very
 "Off you go then, dear. Mind you eat something - you look like you

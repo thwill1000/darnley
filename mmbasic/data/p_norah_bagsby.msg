@@ -428,9 +428,10 @@ know more than that."
 house. I haven't done anything wrong, sir, honest I haven't - I just
 get nervous with all the questions."
 
-weather cold snow
-"Ever so cold, sir. My hands are chapped something dreadful from all
-the extra fires we've had to lay."
++(cold/snow/snowing/snowed/snowfall/weather) yesterday (evening/last/night)
+"Ever so cold, sir. It snowed ever so hard from the middle of the afternoon and
+stopped before dinner. My hands are chapped something dreadful from all the
+extra fires we've had to lay."
 
 +(goodbye/bye/farewell/thanks/thank) very
 "Goodbye, sir. I hope you don't need me again - not because I mind,

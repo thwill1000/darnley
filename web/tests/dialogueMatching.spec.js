@@ -137,9 +137,46 @@ describe('verbSay() against the real template/suspect .msg files', () => {
 
   it("Bit cold isn't it?", () => {
     all('weather response', [
-      "it's cold today", "bit cold isn't it", 'what dreadful weather', 'all this snow',
-      'freezing cold out there', "some weather we're having",
+      'When did it snow?',
+      'When did the snow start?',
+      'When did the snow end?',
+      'When did the snow begin?',
+      'When did the snow finish?',
+      'When did it start snowing?',
+      'When did it stop snowing?',
+      'What time did it snow?',
+      'What time did the snow start?',
+      'Did it snow yesterday?',
+      'Did it snow last night?',
+      'Did it snow yesterday evening?',
+      'Did it snow yesterday afternoon?',
+      'Did you see anything suspicious in the snow last night?',
+      "it's cold today",
+      "bit cold isn't it",
+      'what dreadful weather',
+      'all this snow',
+      'freezing cold out there',
+      "some weather we're having",
     ]);
+
+    target('arthur');
+    assertResponse('When did it snow?', "Beastly cold, isn't it. It started coming down", true);
+    target('sarah');
+    assertResponse('When did it snow?', 'Dreadfully cold. It snowed heavily from about the middle of the afternoon', true);
+    target('millicent');
+    assertResponse('When did it snow?', "Isn't it awful? It began snowing soon after Arthur and I came in", true);
+    target('redvers');
+    assertResponse('When did it snow?', 'Damnable. It was coming down when I arrived', true);
+    target('billingsgate');
+    assertResponse('When did it snow?', 'Bitter, sir, quite bitter. It began to snow a little after 3:00 pm', true);
+    target('goodbody');
+    assertResponse('W;hen did it snow?', 'Cold enough to freeze the milk, dear. It came down thick', true);
+    target('bagsby')
+    assertResponse('When did it snow?', 'Ever so cold, sir. It snowed ever so hard', true);
+    target('mellors');
+    assertResponse('When did it snow?', 'Cold. Came on about three yesterday', true);
+    target('constable');
+    assertResponse('When did it snow?', 'Bitter, sir. It was lying thick', true);
   });
 
   it('What happened last night?', () => {
@@ -1571,28 +1608,28 @@ describe('verbSay() against the real template/suspect .msg files', () => {
     assertResponse('Was Arthur in the music room?', 'arthur response');
 
     target('arthur');
-    assertResponse('Were you in the music room last night?', 'Which room, old boy?', 1);
+    assertResponse('Were you in the music room last night?', 'Which room, old boy?', true);
 
     target('millicent');
-    assertResponse('Were you in the music room last night?', 'Which room do you mean?', 1);
+    assertResponse('Were you in the music room last night?', 'Which room do you mean?', true);
 
     target('sarah');
-    assertResponse('Were you in the music room last night?', 'After dinner I was in the lounge', 1);
+    assertResponse('Were you in the music room last night?', 'After dinner I was in the lounge', true);
 
     target('redvers');
-    assertResponse('Were you in the music room last night?', 'Rooms? The billiard room', 1);
+    assertResponse('Were you in the music room last night?', 'Rooms? The billiard room', true);
 
     target('billingsgate');
-    assertResponse('Were you in the music room last night?', 'The dining room and the billiard room, sir', 1);
+    assertResponse('Were you in the music room last night?', 'The dining room and the billiard room, sir', true);
 
     target('goodbody');
-    assertResponse('Were you in the music room last night?', 'The kitchen, dear, all evening', 1);
+    assertResponse('Were you in the music room last night?', 'The kitchen, dear, all evening', true);
 
     target('bagsby');
-    assertResponse('Were you in the music room last night?', 'Only the kitchen, sir', 1);
+    assertResponse('Were you in the music room last night?', 'Only the kitchen, sir', true);
 
     target('mellors');
-    assertResponse('Were you in the music room last night?', 'Not the house.', 1);
+    assertResponse('Were you in the music room last night?', 'Not the house.', true);
   });
 
   it('Did you see anything suspicious?', () => {
@@ -1732,7 +1769,7 @@ describe('verbSay() against the real template/suspect .msg files', () => {
     assertResponse('tell me about the orchard gate', 'That old gate? It has been stuck for months', true);
 
     target('arthur');
-    assertResponse('tell me about the orchard gate', "The gate in the orchard wall? Can't say", true);
+    assertResponse('tell me about the orchard gate', "The gate in the orchard wall?", true);
 
     target('bagsby');
     assertResponse('tell me about the orchard gate', 'Nobody goes through it, sir.', true);

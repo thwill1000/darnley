@@ -145,9 +145,9 @@ anything until you say so."
 "Glad to have you here, sir. I'll keep the drive clear and pass
 along anyone who needs to come through."
 
-weather cold snow
-"Bitter, sir. Been standing here since first light and I can't feel
-my feet, if I'm honest."
++(cold/snow/snowing/snowed/snowfall/weather) yesterday (evening/last/night)
+"Bitter, sir. It was lying thick when I came on, though nothing coming down - I
+couldn't tell you when it stopped. I can't feel my feet, if I'm honest."
 
 +(goodbye/bye/farewell/thanks/thank) very
 "Very good, sir. I'll stay at my post."
