@@ -1,5 +1,7 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
-import { startGame, prepareSession, setupMenu, setupScriptUpload } from '../src/main.js';
+import {
+  startGame, prepareSession, setupLookButton, setupMenu, setupScriptUpload,
+} from '../src/main.js';
 import { createState, serializeState, setVisited, isVisited } from '../src/state.js';
 import { TRANSCRIPT_KEY } from '../src/transcript.js';
 
@@ -459,5 +461,26 @@ describe('setupMenu()', () => {
     const ui = { canSubmitQuick: vi.fn(), submitQuick: vi.fn() };
     expect(() => setupMenu(null, fakeEl(), ui)).not.toThrow();
     expect(() => setupMenu(fakeEl(), null, ui)).not.toThrow();
+  });
+});
+
+describe('setupLookButton()', () => {
+  it('disables the look button during accusations and restores it afterward', () => {
+    let onClick;
+    const button = {
+      disabled: false,
+      addEventListener: (type, callback) => {
+        if (type === 'click') onClick = callback;
+      },
+    };
+    const ui = { submitQuick: vi.fn() };
+    const setDisabled = setupLookButton(button, ui);
+
+    setDisabled(true);
+    expect(button.disabled).toBe(true);
+    setDisabled(false);
+    expect(button.disabled).toBe(false);
+    onClick();
+    expect(ui.submitQuick).toHaveBeenCalledExactlyOnceWith('look');
   });
 });

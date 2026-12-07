@@ -7,7 +7,6 @@
 - Obfuscate walkthrough
 - Support more than one wildcard response
 - Web version
-  - Look button non-functional during accusations
   - Accusations don't use main prompt ... because of the time question (?)
 - Switch times in dialogue and messages to conventional spoken form instead of
   digits, e.g. 7:00 => seven

@@ -292,7 +292,7 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
 
     // LOOK button wiring
     const look = document.getElementById('look-button');
-    look?.addEventListener('click', () => ui.submitQuick('look'));
+    const setLookDisabled = setupLookButton(look, ui);
     pinToVisualViewport(look);
 
     const scrollButton = document.getElementById('scroll-bottom-button');
@@ -315,7 +315,10 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
           restartAfterAccusation = false;
           return requested;
         },
-        onAccusationChange: (active) => { accusationActive = active; },
+        onAccusationChange: (active) => {
+          accusationActive = active;
+          setLookDisabled(active);
+        },
       }).catch(reportGameError);
     };
     const scriptUpload = document.getElementById('script-upload');
@@ -357,6 +360,13 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
 
     runGame();
   });
+}
+
+export function setupLookButton(button, ui) {
+  if (!button) return () => {};
+
+  button.addEventListener('click', () => ui.submitQuick('look'));
+  return (disabled) => { button.disabled = disabled; };
 }
 
   /** Sizes #app to the visual viewport so the soft keyboard doesn't cover the transcript. */
