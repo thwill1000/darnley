@@ -437,6 +437,10 @@ you that for a certainty - I felt the catch myself before I turned it."
 "The gate in the orchard wall, sir? It has been shut fast since the autumn.
 The bolt is rusted. We have to go the long way around."
 
++(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)
+"Unlocked, sir, by long custom. I was cleaning boots in that kitchen until 10:30
+and it was not locked then."
+
 +(body/colonel) where
 "In the study, sir, upon the rug - just as Mr. Coniston and I found him.
 I understand nothing has been moved since."

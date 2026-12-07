@@ -1744,6 +1744,35 @@ describe('verbSay() against the real template/suspect .msg files', () => {
     assertResponse('tell me about the orchard gate', 'Not been round that side, sir.', true);
   });
 
+  it('Was the kitchen door open or locked?', () => {
+    all('kitchen door response', [
+      'Was the kitchen door open or locked?',
+      'Is the back door locked?',
+      'Were the kitchen doors left open?',
+    ]);
+
+    // Neighbouring topics keep their own answers.
+    assertResponse('Was the kitchen passage door blocked?', 'kitchen passage response');
+    assertResponse('Was the study door locked?', 'locked study response');
+    assertResponse('Was the study door locked from the outside?', 'locked study response');
+
+    const cases = [
+      ['goodbody', 'Open, dear - the outside doors are left open all hours'],
+      ['billingsgate', 'Unlocked, sir, by long custom.'],
+      ['bagsby', "It's never locked, sir"],
+      ['arthur', 'Open, old boy - the bootprints led right up to it'],
+      ['mellors', "Never locked, far as I've seen."],
+      ['sarah', "I couldn't say, Inspector. I don't go into the kitchen."],
+      ['millicent', "I've no idea - I never go through the kitchen."],
+      ['redvers', "No idea. I haven't set foot in the kitchen"],
+      ['constable', "Couldn't say, sir - I've kept to the drive."],
+    ];
+    for (const [key, expected] of cases) {
+      target(key);
+      assertResponse('Was the kitchen door open or locked?', expected, true);
+    }
+  });
+
   const accusations = [
     'accuse',
     'guilty',

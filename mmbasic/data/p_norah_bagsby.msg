@@ -371,6 +371,10 @@ commotion started."
 +(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
 "Nobody goes through it, sir. It's rusted shut."
 
++(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)
+"It's never locked, sir - Mrs. G. says there's no sense, with Mr. Mellors and
+the tradesmen in and out."
+
 +(body/colonel) where
 "In the study, sir. I haven't been in - I don't think I could look, if
 I'm honest."
