@@ -645,6 +645,16 @@ describe('UI.downloadText()', () => {
 });
 
 describe('UI.canSubmitQuick() / UI.submitQuick()', () => {
+  it('returns focus to a pending input prompt', () => {
+    const { ui, input } = makeUI();
+    ui.readLine('> ');
+    input._focused = false;
+
+    ui.focusInput();
+
+    expect(input._focused).toBe(true);
+  });
+
   it('is false when no readLine() is pending', () => {
     const { ui } = makeUI();
     expect(ui.canSubmitQuick()).toBe(false);
