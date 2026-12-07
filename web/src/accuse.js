@@ -149,7 +149,7 @@ export async function handleNewAccusation(gameData, state, ui, rng = Math.random
   // file supplies the closing speech.
   setFlag(state, flag);
   const said = VERB_HANDLERS.say(gameData, state, ['"', accused, ',', flag]);
-  if (said.html) ui.printHtml(said.html);
+  const responseLine = said.html ? ui.printHtml(said.html) : null;
   if (said.errorMessage) ui.printFail(said.errorMessage);
   clearFlag(state, flag);
 
@@ -164,6 +164,7 @@ export async function handleNewAccusation(gameData, state, ui, rng = Math.random
     ui.printHtml(messageHtml(messages, 'WHAT_REALLY_HAPPENED', state));
     ui.printLine();
     ui.setImage('END_SCREEN', 'THE END');
+    if (responseLine) ui.scrollToElement(responseLine);
     return { quit: true };
   }
 
