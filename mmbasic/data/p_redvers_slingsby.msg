@@ -12,7 +12,7 @@ it."
 
 slippers
 "Didn't pack the things. A man doesn't take slippers when he's called
-away on business at a moment's notice - boots'll do for getting about
+away on business at a moment's notice - brogues'll do for getting about
 a house, however draughty."
 
 boots
@@ -74,8 +74,8 @@ if my life depended on it."
 "Twelves, man. They're mine - what the devil is it to you?"
 
 +(shoes/boots) +(you/your) (wear/wearing/wore/size)
-"Twelves, man. Country boots, mostly. What the devil has my footwear to do with
-it?"
+"Twelves, man. Country boots or brogues, mostly. What the devil has my footwear
+to do with it?"
 
 +newspaper read
 !requires x_newspaper
