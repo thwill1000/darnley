@@ -178,9 +178,31 @@ describe('UI.printHtml()', () => {
     expect(transcript.children[0].className).toBe('transcript-line');
     expect(transcript.children[0].innerHTML).toBe('A <span class="colour-green">Hall</span>');
   });
+
+  it('returns the transcript element it appends', () => {
+    const { ui, transcript } = makeUI();
+    const line = ui.printHtml('Question');
+
+    expect(line).toBe(transcript.children[0]);
+  });
 });
 
 describe('UI.readLine()', () => {
+  it('appends the submitted response to the provided transcript line', async () => {
+    const { ui, input, transcript } = makeUI();
+    const questionLine = ui.printHtml('Who was there?');
+    const lineCount = transcript.children.length;
+    const answerPromise = ui.readLine('', { appendTo: questionLine });
+    input.value = '<script>';
+    pressEnter(input);
+
+    await expect(answerPromise).resolves.toBe('<script>');
+    expect(transcript.children).toHaveLength(lineCount);
+    expect(questionLine.children).toHaveLength(1);
+    expect(questionLine.children[0].className).toBe('colour-yellow');
+    expect(questionLine.children[0].textContent).toBe(' <script>');
+  });
+
   it('can leave the transcript at its current scroll position', () => {
     const { ui, transcript } = makeUI();
     transcript.scrollTop = 42;

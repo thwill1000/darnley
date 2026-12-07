@@ -39,15 +39,23 @@ function fakeUI(answers) {
   const queue = [...answers];
   const out = [];
   const asked = [];
+  const prompts = [];
+  const promptOptions = [];
   const images = [];
   return {
-    out, asked, images,
+    out, asked, prompts, promptOptions, images,
     printLine: (t = '') => out.push(t),
-    printHtml: (h) => out.push(h.replace(/<[^>]*>/g, '')),
+    printHtml: (h) => {
+      const textContent = h.replace(/<[^>]*>/g, '');
+      out.push(textContent);
+      return { textContent, appendChild() {} };
+    },
     printFail: (t) => out.push(t),
     setImage: (...args) => images.push(args),
-    readLine: async () => {
+    readLine: async (prompt, options) => {
       asked.push(out.filter((l) => l.startsWith('Question')).at(-1));
+      prompts.push(prompt);
+      promptOptions.push(options);
       return queue.shift() ?? '';
     },
   };
@@ -82,6 +90,22 @@ describe('handleNewAccusation()', () => {
     await handleNewAccusation(gameData, state, fakeUI(rightAnswers()), rng);
     expect(hasFlag(state, 'new_accuse')).toBe(false);
     expect(hasFlag(state, 'accuse_arthur')).toBe(false);
+  });
+
+  it('uses a question mark prompt for a multiline question', async () => {
+    accuse('arthur'); setFlag(state, 'all_clues');
+    const multilineMessages = new Map(messages);
+    multilineMessages.set('Q_1', msg([
+      'When did the murder occur (type letter)?@',
+      'a) 10:05 - 10:35 pm@',
+      'b) 10:35 - 11:05 pm',
+    ]));
+    const ui = fakeUI(['a']);
+
+    await handleNewAccusation({ ...gameData, messages: multilineMessages }, state, ui, rng);
+
+    expect(ui.prompts[0]).toBe('? ');
+    expect(ui.promptOptions[0].appendTo.textContent).toContain('10:05 - 10:35 pm');
   });
 
   it('all correct against Arthur wins, shows the closing speech and the truth, and quits', async () => {
