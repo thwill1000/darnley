@@ -277,6 +277,45 @@ describe('setupMenu()', () => {
     expect(dialog.open).toBe(false);
   });
 
+  it('allows only safe menu actions during an accusation', () => {
+    const button = fakeEl();
+    const dialog = fakeEl();
+    dialog.buttons.push(
+      ...['help', 'recap', 'save', 'restore', 'replay', 'restart', 'download', '']
+        .map((value) => ({ value, hidden: false })),
+    );
+    const ui = { canSubmitQuick: vi.fn(() => false), submitQuick: vi.fn() };
+    const onFinishedCommand = vi.fn();
+    const onAccusationRestart = vi.fn();
+    setupMenu(button, dialog, ui, onFinishedCommand, vi.fn(), {
+      isAccusing: () => true,
+      onAccusationRestart,
+    });
+
+    button.fire('click');
+    expect(dialog.open).toBe(true);
+    expect(dialog.buttons.filter((option) => !option.hidden).map((option) => option.value))
+      .toEqual(['restart', 'download', '']);
+
+    dialog.close('restart');
+    expect(onAccusationRestart).toHaveBeenCalledOnce();
+    expect(ui.submitQuick).not.toHaveBeenCalled();
+  });
+
+  it('allows transcript download during an accusation without submitting a command', () => {
+    const button = fakeEl();
+    const dialog = fakeEl();
+    const ui = { canSubmitQuick: vi.fn(() => false), submitQuick: vi.fn() };
+    const onFinishedCommand = vi.fn();
+    setupMenu(button, dialog, ui, onFinishedCommand, vi.fn(), { isAccusing: () => true });
+
+    button.fire('click');
+    dialog.close('download');
+
+    expect(onFinishedCommand).toHaveBeenCalledExactlyOnceWith('download');
+    expect(ui.submitQuick).not.toHaveBeenCalled();
+  });
+
   it('allows only Restart, Download, and Cancel after the game ends', () => {
     const { button, dialog, ui, setFinished, onFinishedCommand, onReplayScript } = setup(false);
     setFinished(true);

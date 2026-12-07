@@ -516,4 +516,11 @@ export class UI {
     if (!this.canSubmitQuick()) return;
     this._submitLine(command);
   }
+
+  /** Resolves any pending input prompt with an empty line. */
+  cancelPendingReadLine() {
+    if (!this._pendingSubmit) return false;
+    this._submitLine('');
+    return true;
+  }
 }
