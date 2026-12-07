@@ -686,6 +686,15 @@ describe('UI.canSubmitQuick() / UI.submitQuick()', () => {
     pressEnter(input);
     await expect(p).resolves.toBe('typed');
   });
+
+  it('cancels a pending readLine() even when it does not accept quick commands', async () => {
+    const { ui } = makeUI();
+    const p = ui.readLine('> ');
+
+    expect(ui.cancelPendingReadLine()).toBe(true);
+    await expect(p).resolves.toBe('');
+    expect(ui.cancelPendingReadLine()).toBe(false);
+  });
 });
 
 describe('UI scroll anchor', () => {

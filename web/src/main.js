@@ -143,8 +143,9 @@ export function prepareSession(state, restore) {
  *
  * @param {import('./ui.js').UI} ui
  * @param {() => void} [onFinished]
+ * @param {{isRestartRequested?: () => boolean, onAccusationChange?: (active: boolean) => void}} [controls]
  */
-export async function startGame(ui, onFinished) {
+export async function startGame(ui, onFinished, controls = {}) {
   const gameData = await loadGameData();
   let restore = true;
   ui.onSubmit = (line) => { recordCommand(line); };
@@ -157,7 +158,10 @@ export async function startGame(ui, onFinished) {
     await showSplashIntro(ui, gameData, state, restored);
     restore = false;
 
-    const outcome = await runCommandLoop(ui, gameData, state, { scrollFirstPrompt: restored });
+    const outcome = await runCommandLoop(ui, gameData, state, {
+      scrollFirstPrompt: restored,
+      ...controls,
+    });
     if (outcome === 'quit') {
       ui.cancelReplay?.();
       onFinished?.();
@@ -212,7 +216,11 @@ async function showSplashIntro(ui, gameData, state, welcomeBack) {
  * @param {{scrollFirstPrompt?: boolean}} [options]
  * @returns {Promise<'quit'|'restart'>}
  */
-async function runCommandLoop(ui, gameData, state, { scrollFirstPrompt = true } = {}) {
+async function runCommandLoop(ui, gameData, state, {
+  scrollFirstPrompt = true,
+  isRestartRequested = () => false,
+  onAccusationChange = () => {},
+} = {}) {
   let redescribe = true;
   let firstPrompt = true;
   ui.resolveLink = (text) => linkCommand(gameData, state, text);
@@ -230,6 +238,7 @@ async function runCommandLoop(ui, gameData, state, { scrollFirstPrompt = true } 
     const scroll = !firstPrompt || scrollFirstPrompt;
     firstPrompt = false;
     const cmd = await ui.readLine('What would you like to do? ', { links: true, scroll });
+    if (isRestartRequested()) return 'restart';
     ui.printLine();
     const parsed = parseCommand(cmd);
 
@@ -257,7 +266,14 @@ async function runCommandLoop(ui, gameData, state, { scrollFirstPrompt = true } 
     }
 
     if (hasFlag(state, 'new_accuse')) {
-      const accuseOutcome = await handleNewAccusation(gameData, state, ui);
+      onAccusationChange(true);
+      let accuseOutcome;
+      try {
+        accuseOutcome = await handleNewAccusation(gameData, state, ui);
+      } finally {
+        onAccusationChange(false);
+      }
+      if (isRestartRequested()) return 'restart';
       if (accuseOutcome.quit) {
         clearAutosave();
         return 'quit';
@@ -285,12 +301,22 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
     // MENU button wiring
     const menuButton = document.getElementById('menu-button');
     let setFinishedMenu = () => {};
+    let accusationActive = false;
+    let restartAfterAccusation = false;
     const reportGameError = (err) => {
       console.error(err);
       ui.printLine('A fatal error occurred - see the browser console for details.');
     };
     const runGame = () => {
-      startGame(ui, () => setFinishedMenu(true)).catch(reportGameError);
+      restartAfterAccusation = false;
+      startGame(ui, () => setFinishedMenu(true), {
+        isRestartRequested: () => {
+          const requested = restartAfterAccusation;
+          restartAfterAccusation = false;
+          return requested;
+        },
+        onAccusationChange: (active) => { accusationActive = active; },
+      }).catch(reportGameError);
     };
     const scriptUpload = document.getElementById('script-upload');
     setupScriptUpload(scriptUpload, ui);
@@ -310,6 +336,17 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
         }
       },
       () => scriptUpload?.click(),
+      {
+        isAccusing: () => accusationActive,
+        onAccusationRestart: () => {
+          ui.confirmRestart().then((confirmed) => {
+            if (!confirmed) return;
+            ui.cancelReplay();
+            restartAfterAccusation = true;
+            ui.cancelPendingReadLine();
+          }).catch(reportGameError);
+        },
+      },
     );
     pinToVisualViewport(menuButton);
 
@@ -337,22 +374,28 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
   }
 
 /**
- * Wires the menu button to its dialog. At the end screen, only Restart,
- * Download, and Cancel remain available.
+ * Wires the menu button to its dialog. At the end screen and during an
+ * accusation, only Restart, Download, and Cancel remain available.
  */
-export function setupMenu(button, dialog, ui, onFinishedCommand, onReplayScript) {
+export function setupMenu(button, dialog, ui, onFinishedCommand, onReplayScript, options = {}) {
   if (!button || !dialog) return () => {};
 
+  const { isAccusing = () => false, onAccusationRestart } = options;
   let finished = false;
   const promptOnlyOptions = [...dialog.querySelectorAll('button')]
     .filter((option) => ['help', 'recap', 'save', 'restore', 'replay'].includes(option.value));
+  const updatePromptOptions = () => {
+    promptOnlyOptions.forEach((option) => { option.hidden = finished || isAccusing(); });
+  };
   const setFinished = (value) => {
     finished = value;
-    promptOnlyOptions.forEach((option) => { option.hidden = finished; });
+    updatePromptOptions();
   };
 
   button.addEventListener('click', () => {
-    if (!finished && !ui.canSubmitQuick()) return;
+    const accusing = isAccusing();
+    if (!finished && !accusing && !ui.canSubmitQuick()) return;
+    updatePromptOptions();
     dialog.returnValue = ''; // Escape leaves the previous choice in place
     dialog.showModal();
   });
@@ -360,9 +403,16 @@ export function setupMenu(button, dialog, ui, onFinishedCommand, onReplayScript)
   dialog.addEventListener('close', () => {
     const command = dialog.returnValue;
     dialog.returnValue = '';
+    const accusing = isAccusing();
+    updatePromptOptions();
     if (!command) return;
     if (finished) {
       if (command === 'restart' || command === 'download') onFinishedCommand?.(command);
+      return;
+    }
+    if (accusing) {
+      if (command === 'restart') onAccusationRestart?.();
+      else if (command === 'download') onFinishedCommand?.('download');
       return;
     }
     if (command === 'replay') {
