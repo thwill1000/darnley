@@ -70,19 +70,27 @@ Sub state.clear_flag(token$)
   Const p% = LInStr(flags%(), needle$)
   If p% = 0 Then Exit Sub
 
-  ' before$ = everything up to and including the "|" that opens the token.
-  Const before$ = LGetStr$(flags%(), 1, p%)
-
   ' shared_pipe% is the "|" that closes the token and simultaneously opens
   ' whatever token (if any) follows - it must appear in the result exactly
-  ' once, so after$ starts immediately past it.
+  ' once, so the suffix starts immediately after it.
   Const shared_pipe% = p% + Len(needle$) - 1
-  Const after_len% = LLen(flags%()) - shared_pipe%
-  Const after$ = Choice(after_len% > 0, LGetStr$(flags%(), shared_pipe% + 1, after_len%), "")
+  Local saved%(Bound(flags%(), 1)), offset%, chunk_len%
+  LongString Copy saved%(), flags%()
 
   LongString Clear flags%()
-  LongString Append flags%(), before$
-  If after_len% > 0 Then LongString Append flags%(), after$
+  offset% = 1
+  Do While offset% <= p%
+    chunk_len% = Min(255, p% - offset% + 1)
+    LongString Append flags%(), LGetStr$(saved%(), offset%, chunk_len%)
+    Inc offset%, chunk_len%
+  Loop
+
+  offset% = shared_pipe% + 1
+  Do While offset% <= LLen(saved%())
+    chunk_len% = Min(255, LLen(saved%()) - offset% + 1)
+    LongString Append flags%(), LGetStr$(saved%(), offset%, chunk_len%)
+    Inc offset%, chunk_len%
+  Loop
 End Sub
 
 ' Adds each non-empty token in tokens$() to the flags set, skipping any

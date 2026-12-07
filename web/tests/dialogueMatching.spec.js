@@ -995,7 +995,7 @@ describe('verbSay() against the real template/suspect .msg files', () => {
     assertResponse('confirm sarah', "Don't know anything about Mrs. Darnley's evening.", true);
 
     // Once both gating flags are set, the more specific (still evasive) entry wins.
-    resetFlags('x_handkerchief', 'x_cigarettes');
+    resetFlags('x_handkerchief', 'x_cigarette_ends_gc');
     assertResponse('confirm sarah', 'Something flickers behind his flat stare.', true);
   });
 
@@ -1215,7 +1215,7 @@ describe('verbSay() against the real template/suspect .msg files', () => {
   });
 
   it('Was there something going on between Sarah and Mellors? (once handkerchief and cigarettes are found)', () => {
-    resetFlags('x_handkerchief', 'x_cigarettes');
+    resetFlags('x_handkerchief', 'x_cigarette_ends_gc');
 
     all('affair response given handkerchief and cigarettes', [
       'ask about the affair',
@@ -1412,7 +1412,7 @@ describe('verbSay() against the real template/suspect .msg files', () => {
     // The affair remains distinct when explicitly asked about.
     assertResponse('was sarah having a secret affair with the gamekeeper', 'affair response');
 
-    resetFlags('x_handkerchief', 'x_cigarettes');
+    resetFlags('x_handkerchief', 'x_cigarette_ends_gc');
     assertResponse('Tell me about the summer house', 'summer house response');
     assertResponse('ask about the affair', 'affair response given handkerchief and cigarettes');
 

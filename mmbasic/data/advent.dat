@@ -45,8 +45,8 @@ LOC018_AVENUE_OF_STATUES|inside in|LOC023_GAMEKEEPERS_COTTAGE
 LOC022_EAST_LAWN|inside in|LOC023_GAMEKEEPERS_COTTAGE
 LOC023_GAMEKEEPERS_COTTAGE|outside out|LOC018_AVENUE_OF_STATUES
 LOC009_KITCHEN|hall|LOC008_HALL|KITCHEN_TO_HALL
-LOC002_ORCHARD|door wall|LOC006_TERRACE|ORCHARD_TO_TERRACE
-LOC006_TERRACE|door wall|LOC002_ORCHARD|TERRACE_TO_ORCHARD
+LOC002_ORCHARD|door gate wall|LOC006_TERRACE|ORCHARD_TO_TERRACE
+LOC006_TERRACE|door gate wall|LOC002_ORCHARD|TERRACE_TO_ORCHARD
 
 !objects
 # id | name | pattern | location | flag | weight
@@ -91,8 +91,8 @@ OBJ228_PORT_GLASS|Port glass|port glass|LOC007_COLONELS_STUDY|1|1
 OBJ229_TANTALUS|Tantalus of port|tantalus port|LOC007_COLONELS_STUDY|1|1
 OBJ230_LETTER|Letter|letter|LOC007_COLONELS_STUDY|1|1
 OBJ231_GUN_RACK|Gun rack|gun revolver rack cabinet|LOC007_COLONELS_STUDY|0|100
-OBJ232_FRENCH_WINDOW_STUDY|French window|french window|LOC007_COLONELS_STUDY|0|100
-OBJ233_SHATTERED_GLASS|Shattered glass|shattered glass|LOC007_COLONELS_STUDY|0|100
+OBJ232_FRENCH_WINDOW_STUDY|French window|french window pane hole|LOC007_COLONELS_STUDY|0|100
+OBJ233_SHATTERED_GLASS|Shattered glass|shattered glass broken pane|LOC007_COLONELS_STUDY|0|100
 OBJ234_GRAMOPHONE|Gramophone|gramophone|LOC028_MORNING_ROOM|0|100
 OBJ235_PIANO_MORNING|Piano|piano|LOC028_MORNING_ROOM|0|100
 OBJ236_DISPLAY_CASE|Display case|display case|LOC008_HALL|0|100
@@ -124,6 +124,8 @@ OBJ263_STONE|Small stone|stone rock|LOC007_COLONELS_STUDY|1|1
 OBJ264_FOOTPRINTS_OH|Footprints|footprints bootprints shoeprints prints|LOC004_OUTHOUSES|0|100
 OBJ265_FOOTPRINTS_MZ|Footprints|footprints bootprints shoeprints prints|LOC011_MAZE|0|100
 OBJ266_PERFUME|Perfume|perfume scent bottle|LOC027_MASTER_BEDROOM|1|1
+OBJ267_GATE_ORCHARD|Gate|gate door wall|LOC002_ORCHARD|0|100
+OBJ268_GATE_TERRACE|Gate|gate door wall|LOC006_TERRACE|0|100
 
 !replacements
 affair|lovers|lover|going on between
@@ -221,7 +223,7 @@ Q_12|redvers
 Q_13|+millicent +(marriage/engagement/inheritance/money) | +(consent/permission) +(refuse/refused) +(marriage/engagement)
 
 !clues
-x_cigarettes
+x_cigarette_ends_sh
 x_handkerchief
 x_gramophone
 x_revolver
@@ -231,3 +233,4 @@ x_letter
 x_newspaper
 x_gunrack
 x_stone
+x_cigarette_ends_gc

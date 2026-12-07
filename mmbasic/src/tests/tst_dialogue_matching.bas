@@ -1261,7 +1261,7 @@ Sub test_confirm_sarah()
 
   ' Once both gating flags are set, the more specific (still evasive) entry wins
   target_suspect("mellors")
-  reset_flags("x_handkerchief", "x_cigarettes")
+  reset_flags("x_handkerchief", "x_cigarette_ends_gc")
   assert_response("confirm sarah", "[[reset:Something flickers behind his flat stare.]]", 1)
 End Sub
 
@@ -1476,7 +1476,7 @@ End Sub
 ' Once both gating flags are set, the more specific entry wins (it
 ' appears first in the file and is now eligible)
 Sub test_affair_unlocked()
-  reset_flags("x_handkerchief", "x_cigarettes")
+  reset_flags("x_handkerchief", "x_cigarette_ends_gc")
 
   assert_response("ask about the affair", "affair response given handkerchief and cigarettes")
   assert_response("was there something going on between sarah and mellors", "affair response given handkerchief and cigarettes")
@@ -1667,7 +1667,7 @@ Sub test_summer_house()
   ' The affair is still the affair, with the explicit affair words
   assert_response("was sarah having a secret affair with the gamekeeper", "affair response")
 
-  reset_flags("x_handkerchief", "x_cigarettes")
+  reset_flags("x_handkerchief", "x_cigarette_ends_gc")
   assert_response("Tell me about the summer house", "summer house response")
   assert_response("ask about the affair", "affair response given handkerchief and cigarettes")
 

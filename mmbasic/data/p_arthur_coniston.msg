@@ -474,7 +474,7 @@ make a fool of myself."
 weather for it."
 
 +affair +affair sarah mellors summerhouse
-!requires x_handkerchief x_cigarettes
+!requires x_handkerchief x_cigarette_ends_gc
 Coniston's easy manner falters, just slightly.@
 @
 "I say, that's rather a suggestion to make. I really couldn't tell

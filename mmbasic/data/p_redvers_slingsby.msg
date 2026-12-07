@@ -435,7 +435,7 @@ before you go accusing anyone."
 "Never been near it. Damned cold place to sit in this weather."
 
 +affair +affair sarah mellors summerhouse
-!requires x_handkerchief x_cigarettes
+!requires x_handkerchief x_cigarette_ends_gc
 He gives a short, humourless laugh.@
 @
 "Wouldn't surprise me in the least, if I'm honest. Told Darnley his

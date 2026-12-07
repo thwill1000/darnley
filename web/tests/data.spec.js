@@ -117,8 +117,8 @@ describe('parseAdditionalExits()', () => {
 });
 
 describe('parseObjects()', () => {
-  it('parses exactly 71 objects (including the 11 people)', () => {
-    expect(parseObjects(adventText)).toHaveLength(71);
+  it('parses exactly 73 objects (including the 11 people)', () => {
+    expect(parseObjects(adventText)).toHaveLength(73);
   });
 
   it('parses the first object, a person', () => {
@@ -211,13 +211,13 @@ describe('parseQuestions()', () => {
 });
 
 describe('parseClues()', () => {
-  it('parses exactly 10 clues', () => {
-    expect(parseClues(adventText)).toHaveLength(10);
+  it('parses exactly 11 clues', () => {
+    expect(parseClues(adventText)).toHaveLength(11);
   });
 
   it('parses the clue tokens in file order', () => {
     expect(parseClues(adventText)).toEqual([
-      'x_cigarettes',
+      'x_cigarette_ends_sh',
       'x_handkerchief',
       'x_gramophone',
       'x_revolver',
@@ -227,17 +227,18 @@ describe('parseClues()', () => {
       'x_newspaper',
       'x_gunrack',
       'x_stone',
+      'x_cigarette_ends_gc',
     ]);
   });
 });
 
 describe('parseMessages()', () => {
-  it('parses 130 unique tags, 133 entries total (a few tags have more than one entry)', () => {
+  it('parses 132 unique tags, 135 entries total (a few tags have more than one entry)', () => {
     const messages = parseMessages(messagesText);
-    expect(messages.size).toBe(130);
+    expect(messages.size).toBe(132);
     let totalEntries = 0;
     for (const entries of messages.values()) totalEntries += entries.length;
-    expect(totalEntries).toBe(133);
+    expect(totalEntries).toBe(135);
   });
 
   it('parses INTRO as a single entry with no directives', () => {

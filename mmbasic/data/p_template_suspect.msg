@@ -267,7 +267,7 @@ daimler car motor saloon garage
 "vouch for millicent response"
 
 +sarah -affair +(confirm/corroborate/vouch/alibi/with) you | +sarah -affair +where +was
-!requires x_handkerchief x_cigarettes
+!requires x_handkerchief x_cigarette_ends_gc
 "vouch for sarah given hanky + cigs response"
 
 +sarah -affair +(confirm/corroborate/vouch/alibi/with) you | +sarah -affair +where +was
@@ -381,7 +381,7 @@ clues evidence found discovered proof
 
 # Double count 'affair' for 2 points
 +affair +affair sarah mellors summerhouse
-!requires x_handkerchief x_cigarettes
+!requires x_handkerchief x_cigarette_ends_gc
 "affair response given handkerchief and cigarettes"
 
 +affair +affair sarah mellors summerhouse
