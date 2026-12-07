@@ -10,3 +10,10 @@
   - Menu button non-functional during accusations
   - Look button non-functional during accusations
   - Accusations don't use main prompt ... because of the time question (?)
+- Switch times in dialogue and messages to conventional spoken form instead of
+  digits, e.g. 7:00 => seven
+- Should location names in descriptions be in sentence case?
+- Explain lack of gamekeeper tracks in the snow
+- Add real blocked exit from hall => kitchen
+- Review WHAT_REALLY_HAPPENED
+- Shorten suspect statements
