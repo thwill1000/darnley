@@ -44,6 +44,7 @@ function fakeUI(answers) {
     printHtml: (h) => out.push(h.replace(/<[^>]*>/g, '')),
     printFail: (t) => out.push(t),
     setImage: (...args) => images.push(args),
+    scrollToElement: () => {},
     readLine: async () => queue.shift() ?? '',
   };
 }

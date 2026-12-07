@@ -730,6 +730,17 @@ describe('UI.canSubmitQuick() / UI.submitQuick()', () => {
 });
 
 describe('UI scroll anchor', () => {
+  it('scrolls a transcript line to the top of the view', () => {
+    const { ui, transcript } = makeUI();
+    const line = new FakeElement('div');
+    line.offsetTop = 120;
+    transcript.scrollHeight = 500;
+
+    ui.scrollToElement(line);
+
+    expect(transcript.scrollTop).toBe(120);
+  });
+
   it('scrolls to the bottom when there is no anchor', () => {
     const { ui, transcript } = makeUI();
     transcript.scrollHeight = 500;

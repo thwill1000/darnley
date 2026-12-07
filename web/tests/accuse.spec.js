@@ -42,8 +42,9 @@ function fakeUI(answers) {
   const prompts = [];
   const promptOptions = [];
   const images = [];
+  const scrollTargets = [];
   return {
-    out, asked, prompts, promptOptions, images,
+    out, asked, prompts, promptOptions, images, scrollTargets,
     printLine: (t = '') => out.push(t),
     printHtml: (h) => {
       const textContent = h.replace(/<[^>]*>/g, '');
@@ -58,6 +59,7 @@ function fakeUI(answers) {
       promptOptions.push(options);
       return queue.shift() ?? '';
     },
+    scrollToElement: (element) => scrollTargets.push(element),
   };
 }
 
@@ -118,6 +120,8 @@ describe('handleNewAccusation()', () => {
     expect(text).toContain('The truth.');
     expect(text).not.toContain('THE END');
     expect(ui.images).toEqual([['END_SCREEN', 'THE END']]);
+    expect(ui.scrollTargets).toHaveLength(1);
+    expect(ui.scrollTargets[0].textContent).toContain('success speech');
     expect(hasFlag(state, 'accuse_succeed')).toBe(false);
   });
 

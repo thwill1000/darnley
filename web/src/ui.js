@@ -328,6 +328,12 @@ export class UI {
     this.printHtml(`<span class="colour-red">${escapeHtml(text)}</span>`);
   }
 
+  /** Scrolls the transcript so the given line begins at the top of the view. */
+  scrollToElement(element) {
+    this.transcriptEl.scrollTop = Math.min(this.transcriptEl.scrollHeight, element.offsetTop);
+    this._updateScrollButton();
+  }
+
   /** Resolves true for YES and false for NO or dialog dismissal. */
   confirmRestart() {
     const dialog = this.restartDialogEl;
