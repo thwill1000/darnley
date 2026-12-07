@@ -128,6 +128,9 @@ account, I believe."
 +(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
 "Not been round that side, sir. I've kept to the drive."
 
++(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)
+"Couldn't say, sir - I've kept to the drive."
+
 +(body/colonel) where
 "In the study, sir, same as when it was found. Nobody's to go in or move
 anything until you say so."

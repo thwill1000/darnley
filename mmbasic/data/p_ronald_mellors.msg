@@ -329,6 +329,10 @@ do with me - I was in my cottage the whole time."
 "That gate? Stuck solid since the first frost. Nobody's had it open this
 winter - there's not a mark in the snow against it."
 
++(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)
+"Never locked, far as I've seen. I took a hare round before dinner and walked
+straight in as always."
+
 +(body/colonel) where
 "In the study, so I was told. Nothing to do with me - I keep to the grounds."
 

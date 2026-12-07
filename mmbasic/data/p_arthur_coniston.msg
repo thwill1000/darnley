@@ -435,6 +435,10 @@ were locked and no-one was answering."
 +(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
 "The gate in the orchard wall? Can't say I've ever tried it, old boy."
 
++(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)
+"Open, old boy - the bootprints led right up to it and I followed them in, in my
+slippers, as I told you."
+
 +(body/colonel) where
 "Still in the study, old boy, last I saw - on the carpet, more or less
 where he fell. Billingsgate and I found him there."

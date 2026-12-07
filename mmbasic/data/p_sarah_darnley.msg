@@ -453,6 +453,9 @@ as everyone else."
 "I believe it has been stuck since the autumn, Inspector. Nobody uses it in
 winter."
 
++(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)
+"I couldn't say, Inspector. I don't go into the kitchen."
+
 +(body/colonel/husband) where
 "In his study, I'm told - I haven't gone in there myself, and I don't
 think I could bear to."

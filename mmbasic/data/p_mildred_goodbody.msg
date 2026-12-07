@@ -394,6 +394,10 @@ about it after, same as the rest of us."
 "That old gate, dear? Rusted to the frame - hasn't opened since the autumn.
 Everyone has to go around the front."
 
++(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)
+"Open, dear - the outside doors are left open all hours, I'll not have it said
+otherwise. We live in the country."
+
 +(body/colonel) where
 "In the study, dear, so they tell me. I've not set foot in there myself,
 and don't intend to."

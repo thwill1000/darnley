@@ -331,6 +331,9 @@ daimler car motor saloon garage
 +(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
 "orchard gate response"
 
++(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)
+"kitchen door response"
+
 +(body/colonel) where
 "body location response"
 
