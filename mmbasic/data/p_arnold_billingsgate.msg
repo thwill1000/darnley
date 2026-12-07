@@ -485,7 +485,7 @@ ask. I trust you to make sense of it better than any of us could."
 I have any call to visit."
 
 +affair +affair sarah mellors summerhouse
-!requires x_handkerchief x_cigarettes
+!requires x_handkerchief x_cigarette_ends_gc
 Billingsgate's composure does not slip, but there is a long pause
 before he answers.@
 @

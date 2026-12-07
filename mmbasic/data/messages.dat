@@ -67,8 +67,7 @@ Bare apple trees stand in rows across the frozen orchard ground,
 branches black against a white sky. A park wall runs along the north boundary.
 Snow covers the ground between the trunks, unmarked but for the odd bird track.
 A path to the east leads to the [[green:Kitchen garden]]. In the south wall a
-weathered gate leads through to the [[green:Paved terrace]], though it looks
-long unused.
+weathered [[green:gate]] leads through to the [[green:Paved terrace]].
 
 LOC003_KITCHEN_GARDEN
 The kitchen garden lies frozen and barren under snow. [[green:Footprints]]
@@ -93,9 +92,9 @@ back.
 LOC006_TERRACE
 A paved terrace extends from the house westward toward an
 [[green:Ornamental pond]]. The snow shows a profusion of [[green:footprints]] -
-many feet have crossed here. To the north, beyond a shut gate in a high stone
-wall, lies the [[green:Orchard]], east a [[green:french window]] into the
-[[green:Colonel's study]], and south the [[green:Tennis court]].
+many feet have crossed here. To the north, beyond a shut [[green:gate]] in a
+high stone wall, lies the [[green:Orchard]], east a [[green:french window]] into
+the [[green:Colonel's study]], and south the [[green:Tennis court]].
 
 LOC007_COLONELS_STUDY
 The body of [[green:Colonel Darnley]] lies upon a Turkish carpet, a
@@ -585,7 +584,7 @@ Flat-footed bootprints and slipper prints are visible in the snow heading around
 the corner of the house, to and from the maze and the main drive.
 
 OBJ245_CIGARETTE_ENDS_SH
-!provides x_cigarettes new_clue
+!provides x_cigarette_ends_sh new_clue
 These cigarette ends come from a cheap, mass-produced brand. There are perhaps
 a dozen of them scattered about the summer house floor, some trodden into the
 dust.
@@ -617,6 +616,7 @@ Deep and purposeful, hobnailed bootprints can be seen in the snow going to and
 from the stables and the cottage.
 
 OBJ250_CIGARETTE_ENDS_GC
+!provides x_cigarette_ends_gc new_clue
 These cigarette ends come from a cheap, mass-produced brand. There are perhaps
 twenty of them heaped in a saucer on the table, with a few more dropped on the
 hearth.
@@ -726,6 +726,16 @@ OBJ266_PERFUME
 !provides x_perfume
 A cut-glass bottle of scent stands among the toilet things, its silver-topped
 stopper in place. The scent is floral, sweet and distinctly expensive.
+
+OBJ267_GATE_ORCHARD
+A weathered gate set into the high brick wall, leading through to the
+terrace. The iron bolt is rusted and furred with ice, and the snow banked
+against the foot of the gate lies smooth and unmarked.
+
+OBJ268_GATE_TERRACE
+A gate in the high stone wall at the northern edge of the terrace, closed
+fast. Its bolt is rusted and rimed with ice, and the snow drifted against
+the foot of the gate is smooth and unmarked.
 
 WHAT_REALLY_HAPPENED
 [[green:What really happened at Darnley Park?]]@

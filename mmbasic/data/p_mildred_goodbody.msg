@@ -432,7 +432,7 @@ sat in my soup. You get on with your job."
 tell you who goes there."
 
 +affair +affair sarah mellors summerhouse
-!requires x_handkerchief x_cigarettes
+!requires x_handkerchief x_cigarette_ends_gc
 She goes quiet for a moment, wiping her hands slowly on her apron.@
 @
 "I don't like to gossip, dear, truly I don't. But I've wondered,

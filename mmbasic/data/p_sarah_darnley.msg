@@ -483,7 +483,7 @@ almost afraid to ask. Just be sure, whatever you decide."
 "I haven't been down there since the summer, I should think."
 
 +affair +affair sarah mellors summerhouse
-!requires x_handkerchief x_cigarettes
+!requires x_handkerchief x_cigarette_ends_gc
 Her face goes very pale, then very still.@
 @
 "I don't know what you think you've found, Inspector, but you are

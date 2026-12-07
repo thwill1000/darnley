@@ -247,7 +247,7 @@ the lot."
 "Nothing to do with me. I was at home all evening."
 
 +sarah -affair +(confirm/corroborate/vouch/alibi/with) you | +sarah -affair +where +was
-!requires x_handkerchief x_cigarettes
+!requires x_handkerchief x_cigarette_ends_gc
 Something flickers behind his flat stare.@
 @
 "Can't help you there. I was on my own all evening."
@@ -357,7 +357,7 @@ got the grounds to see to."
 "This is my cottage. Door's open to anyone who's got a warrant."
 
 +affair +affair sarah mellors summerhouse
-!requires x_handkerchief x_cigarettes
+!requires x_handkerchief x_cigarette_ends_gc
 His jaw tightens and, for the first time, he looks away from you.@
 @
 "I don't know what you're getting at, and I'll thank you not to say

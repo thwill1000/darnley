@@ -39,6 +39,7 @@ add_test("test_clear_flag_gvn_empty_token")
 add_test("test_clear_flag_gvn_first")
 add_test("test_clear_flag_gvn_last")
 add_test("test_clear_flag_gvn_middle")
+add_test("test_clear_flag_long_string")
 add_test("test_clear_then_set_flag")
 add_test("test_clear_flag_no_double_pipe")
 add_test("test_add_flags_gvn_one_token")
@@ -164,6 +165,24 @@ Sub test_clear_flag_gvn_middle()
   assert_int_equals(1, state.has_flag%("FOO"))
   assert_int_equals(0, state.has_flag%("BAR"))
   assert_int_equals(1, state.has_flag%("BAZ"))
+End Sub
+
+' Clearing a flag must preserve prefix and suffix data beyond 255 characters.
+Sub test_clear_flag_long_string()
+  Local i%
+  For i% = 1 To 60
+    state.set_flag("before" + Str$(i%))
+  Next
+  state.set_flag("TARGET")
+  For i% = 1 To 60
+    state.set_flag("after" + Str$(i%))
+  Next
+
+  state.clear_flag("TARGET")
+
+  assert_int_equals(1, state.has_flag%("before" + Str$(60)))
+  assert_int_equals(0, state.has_flag%("TARGET"))
+  assert_int_equals(1, state.has_flag%("after" + Str$(60)))
 End Sub
 
 ' A token can be cleared and then set again successfully

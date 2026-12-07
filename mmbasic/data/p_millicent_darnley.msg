@@ -440,7 +440,7 @@ please be certain, whatever you conclude. It matters rather a lot."
 weather."
 
 +affair +affair (sarah/mother/stepmother) mellors summerhouse
-!requires x_handkerchief x_cigarettes
+!requires x_handkerchief x_cigarette_ends_gc
 She goes quite still, and for a moment says nothing at all.@
 @
 "I - I don't know what you're suggesting. Sarah was in the morning
