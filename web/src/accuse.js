@@ -139,7 +139,10 @@ export async function handleNewAccusation(gameData, state, ui, rng = Math.random
 
   // Win needs every answer right AND the right suspect (Q_11's pattern).
   const culprit = questions.find((q) => q.id === 'Q_11')?.pattern;
-  const win = correct === numQuestions && accused === culprit;
+  const isCulprit = culprit
+    ? findMatches(culprit, makeMatchInput([accused], replacements)) > 0
+    : false;
+  const win = correct === numQuestions && isCulprit;
   const flag = correct === numQuestions ? 'accuse_succeed' : 'accuse_fail';
 
   // Deliver the result via the SAY handler so the suspect's own .msg

@@ -7,7 +7,7 @@ const NUM_Q = 11;
 
 const questions = Array.from({ length: NUM_Q }, (_, i) => ({
   id: `Q_${i + 1}`,
-  pattern: i + 1 === 11 ? 'arthur' : `ans${i + 1}`,
+  pattern: i + 1 === 11 ? 'arthur|fiance' : `ans${i + 1}`,
 }));
 
 const msg = (body) => [{ requires: [], provides: [], body }];
