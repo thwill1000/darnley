@@ -313,6 +313,7 @@ export class UI {
    * transcript as a single block. The string must already be escaped.
    *
    * @param {string} html
+   * @returns {Element}
    */
   printHtml(html, { scrollAnchor = false } = {}) {
     const div = this.doc.createElement('div');
@@ -320,6 +321,7 @@ export class UI {
     div.innerHTML = html;
     this._append(div);
     if (scrollAnchor) this._scrollAnchor = div;
+    return div;
   }
 
   printFail(text) {
@@ -405,22 +407,22 @@ export class UI {
    * original's single blocking get_input$() call in the game loop.
    *
    * @param {string} [promptText]
-   * @param {{links?: boolean, scroll?: boolean}} [options]
+   * @param {{links?: boolean, scroll?: boolean, appendTo?: Element}} [options]
    * @returns {Promise<string>}
    */
-  readLine(promptText = '', { links = false, scroll = true } = {}) {
+  readLine(promptText = '', { links = false, scroll = true, appendTo } = {}) {
     if (this._busy) {
       throw new Error('UI.readLine() called while a previous call is still pending');
     }
     this._busy = true;
     this._scrollToBottom(scroll);
     const replaying = this._replayCommands.length > 0;
-    const promise = this._readLine(promptText, links, !replaying);
+    const promise = this._readLine(promptText, links, !replaying, appendTo);
     if (replaying) this._submitLine(this._replayCommands.shift());
     return promise;
   }
 
-  _readLine(promptText, links = false, focus = true) {
+  _readLine(promptText, links = false, focus = true, appendTo) {
     this._linksActive = links;
     this.promptEl.textContent = promptText;
     this.inputEl.disabled = false;
@@ -433,8 +435,17 @@ export class UI {
         this._busy = false;
         this._promptAnchor = null;
         this.onSubmit?.(line);
-        const fullLine = escapeHtml(promptText + line);
-        this.printHtml(`<span class="colour-yellow">${fullLine}</span>`);
+        if (appendTo) {
+          if (line) {
+            const answer = this.doc.createElement('span');
+            answer.className = 'colour-yellow';
+            answer.textContent = ` ${line}`;
+            appendTo.appendChild(answer);
+          }
+        } else {
+          const fullLine = escapeHtml(promptText + line);
+          this.printHtml(`<span class="colour-yellow">${fullLine}</span>`);
+        }
         resolve(line);
       };
     });

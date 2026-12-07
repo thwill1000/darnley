@@ -100,8 +100,10 @@ export async function handleNewAccusation(gameData, state, ui, rng = Math.random
   for (let q = 0; q < numQuestions; q++) {
     ui.printLine('');
     // Question text is yellow unless its own markup says otherwise.
-    ui.printHtml(`<span class="colour-yellow">${messageHtml(messages, questions[q].id, state)}</span>`);
-    const answer = await ui.readLine('> ');
+    const questionLine = ui.printHtml(
+      `<span class="colour-yellow">${messageHtml(messages, questions[q].id, state)}</span>`,
+    );
+    const answer = await ui.readLine('? ', { appendTo: questionLine });
     ui.printLine('');
 
     if (answer === '') {
