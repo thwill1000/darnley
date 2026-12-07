@@ -340,7 +340,10 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
         isAccusing: () => accusationActive,
         onAccusationRestart: () => {
           ui.confirmRestart().then((confirmed) => {
-            if (!confirmed) return;
+            if (!confirmed) {
+              ui.focusInput();
+              return;
+            }
             ui.cancelReplay();
             restartAfterAccusation = true;
             ui.cancelPendingReadLine();
@@ -405,17 +408,24 @@ export function setupMenu(button, dialog, ui, onFinishedCommand, onReplayScript,
     dialog.returnValue = '';
     const accusing = isAccusing();
     updatePromptOptions();
-    if (!command) return;
+    if (!command) {
+      ui.focusInput?.();
+      return;
+    }
     if (finished) {
       if (command === 'restart' || command === 'download') onFinishedCommand?.(command);
       return;
     }
     if (accusing) {
       if (command === 'restart') onAccusationRestart?.();
-      else if (command === 'download') onFinishedCommand?.('download');
+      else if (command === 'download') {
+        onFinishedCommand?.('download');
+        ui.focusInput?.();
+      }
       return;
     }
     if (command === 'replay') {
+      ui.focusInput?.();
       onReplayScript?.();
       return;
     }

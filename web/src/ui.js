@@ -517,6 +517,11 @@ export class UI {
     this._submitLine(command);
   }
 
+  /** Returns focus to the active game's input prompt. */
+  focusInput() {
+    if (this._pendingSubmit) this.inputEl.focus({ preventScroll: true });
+  }
+
   /** Resolves any pending input prompt with an empty line. */
   cancelPendingReadLine() {
     if (!this._pendingSubmit) return false;

@@ -258,7 +258,11 @@ describe('setupMenu()', () => {
       ...['help', 'recap', 'save', 'restore', 'replay', 'restart', 'download', '']
         .map((value) => ({ value, hidden: false })),
     );
-    const ui = { canSubmitQuick: vi.fn(() => canSubmit), submitQuick: vi.fn() };
+    const ui = {
+      canSubmitQuick: vi.fn(() => canSubmit),
+      submitQuick: vi.fn(),
+      focusInput: vi.fn(),
+    };
     const onFinishedCommand = vi.fn();
     const onReplayScript = vi.fn();
     const setFinished = setupMenu(button, dialog, ui, onFinishedCommand, onReplayScript);
@@ -269,6 +273,13 @@ describe('setupMenu()', () => {
     const { button, dialog } = setup();
     button.fire('click');
     expect(dialog.open).toBe(true);
+  });
+
+  it('returns focus to the input prompt when the menu is dismissed', () => {
+    const { button, dialog, ui } = setup();
+    button.fire('click');
+    dialog.dismiss();
+    expect(ui.focusInput).toHaveBeenCalledOnce();
   });
 
   it('does not open the dialog when commands cannot be submitted', () => {
@@ -284,7 +295,11 @@ describe('setupMenu()', () => {
       ...['help', 'recap', 'save', 'restore', 'replay', 'restart', 'download', '']
         .map((value) => ({ value, hidden: false })),
     );
-    const ui = { canSubmitQuick: vi.fn(() => false), submitQuick: vi.fn() };
+    const ui = {
+      canSubmitQuick: vi.fn(() => false),
+      submitQuick: vi.fn(),
+      focusInput: vi.fn(),
+    };
     const onFinishedCommand = vi.fn();
     const onAccusationRestart = vi.fn();
     setupMenu(button, dialog, ui, onFinishedCommand, vi.fn(), {
@@ -305,7 +320,11 @@ describe('setupMenu()', () => {
   it('allows transcript download during an accusation without submitting a command', () => {
     const button = fakeEl();
     const dialog = fakeEl();
-    const ui = { canSubmitQuick: vi.fn(() => false), submitQuick: vi.fn() };
+    const ui = {
+      canSubmitQuick: vi.fn(() => false),
+      submitQuick: vi.fn(),
+      focusInput: vi.fn(),
+    };
     const onFinishedCommand = vi.fn();
     setupMenu(button, dialog, ui, onFinishedCommand, vi.fn(), { isAccusing: () => true });
 
@@ -314,6 +333,7 @@ describe('setupMenu()', () => {
 
     expect(onFinishedCommand).toHaveBeenCalledExactlyOnceWith('download');
     expect(ui.submitQuick).not.toHaveBeenCalled();
+    expect(ui.focusInput).toHaveBeenCalledOnce();
   });
 
   it('allows only Restart, Download, and Cancel after the game ends', () => {
