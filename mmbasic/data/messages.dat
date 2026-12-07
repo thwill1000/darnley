@@ -742,8 +742,11 @@ WHAT_REALLY_HAPPENED
 @
 On the day of the murder Arthur Coniston, the boy-friend of
 Millicent Darnley, arrived by arrangement to ask Colonel Darnley for
-permission to marry his daughter. This conversation took place during the
-afternoon. Colonel Darnley disliked a scene and did not refuse in so many
+permission to marry his daughter. After lunch he and Millicent took a turn round
+the grounds. In the orchard she mentioned that the gate through the wall to the
+terrace had been rusted shut since the autumn, and he tried the bolt himself.
+He put the question to the Colonel later in the afternoon.
+Colonel Darnley disliked a scene and did not refuse in so many
 words: he said that he would consider the matter and give his answer in
 writing the following morning. Although he found Coniston amusing, he felt that
 his visitor was after Millicent's inheritance, and he meant to refuse. Coniston
@@ -757,18 +760,21 @@ Colonel Darnley. In the morning's papers was news of the collapse of
 these shares. Angry with his friend, Slingsby had rushed down to
 Darnley Park to ask the Colonel to lend him money to avoid ruin.@
 @
-Dinner that evening finished at 9:00. Millicent and Sarah retired
+Snow began to fall at about 3:00 pm and fell heavily until a little after
+7:00 pm, leaving the grounds under a fresh, unbroken blanket on which every
+footprint made that night would show.
+Dinner that evening finished at 9:00 pm. Millicent and Sarah retired
 to the lounge for coffee while the men drank port and played
-billiards. At 9:30 the gentlemen joined the ladies while the
+billiards. At 9:30 pm the gentlemen joined the ladies while the
 servants ate in the kitchen. The atmosphere was tense since
 Slingsby had not had opportunity to raise his problems. Millicent and Sarah,
 asked by Coniston to leave the announcement to the Colonel, said nothing of the
 engagement, and the Colonel, who knew nothing of what was being said in his own
-house, had no occasion to mention it either. At 10:00 that
+house, had no occasion to mention it either. At 10:00 pm that
 night impatience got the better of Slingsby and he drew Darnley to the
 study whilst Coniston and Millicent went to the music room to play
 duets. For half an hour Slingsby and the Colonel quarrelled (at this
-time Billingsgate was cleaning boots in the kitchen) and at 10:30
+time Billingsgate was cleaning boots in the kitchen) and at 10:30 pm
 Slingsby stormed out of the study by the hall door, slamming it
 furiously. This noise was interpreted by some as a shot. The
 slamming of the door underlined the generally tense atmosphere.
@@ -778,7 +784,7 @@ that Sarah had plans of her own.@
 @
 Sarah Darnley was unhappy with her husband and having an
 affair with Mellors, the gamekeeper. She had arranged to meet
-Mellors at the summer house at 10:45. Mellors was there, waiting and
+Mellors at the summer house at 10:45 pm. Mellors was there, waiting and
 smoking cigarettes. Sarah took steps to keep the affair secret and to
 maintain to Millicent the pretence that she was in the house, she told
 her of her intention to play on the morning room piano. In truth she
@@ -795,8 +801,9 @@ and put his plan into action. He had stolen a gun from the
 study earlier in the day. He now changed into dressing gown and slippers and
 went outside the house and around to the kitchen door which was open. Reaching
 through the door he picked up Sir Redvers Slingsby's boots. Changing into them
-he walked the long way round the house to the terrace, knowing that the gate
-through the orchard wall had been rusted shut all winter. The boots being too
+he walked the long way round the house to the terrace, knowing from his walk
+with Millicent that the gate through the orchard wall was rusted shut. The boots
+being too
 large, they left flat-footed bootprints. From the terrace Coniston looked into
 the study where the Colonel was drinking. He tapped on the window, the Colonel
 stood up and saw him, Coniston fired the gun and the Colonel fell dead. He now
@@ -945,14 +952,13 @@ through the pantry, if you don't mind."]]
 
 ORCHARD_TO_TERRACE
 A weathered gate in the old brick wall leads through to the terrace, but it
-is shut fast. Rust and a skin of ice have seized the bolt, and the snow
-banked against it has not been disturbed all winter. You will have to go
-another way round.
+is shut fast. Rust and a skin of ice have seized the bolt, and the snow banked
+against it is smooth and unmarked. You will have to go another way round.
 
 TERRACE_TO_ORCHARD
 A weathered gate in the orchard wall stands shut. Rust and a skin of ice
-have seized the bolt, and the snow drifted against it has not been
-disturbed all winter. You will have to go another way round.
+have seized the bolt, and the snow drifted against it is smooth and unmarked.
+You will have to go another way round.
 
 OBJ255_ROOK_SAY_RESPONSE
 The rook looks at you quizzically.@

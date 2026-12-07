@@ -433,7 +433,8 @@ through the pane myself. Seemed the quickest way in, given the doors
 were locked and no-one was answering."
 
 +(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
-"The gate in the orchard wall? Can't say I've ever tried it, old boy."
+"The gate in the orchard wall? Millicent took me round the grounds after lunch and we tried it -
+rusted solid, she said it had been that way since the autumn."
 
 +(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)
 "Open, old boy - the bootprints led right up to it and I followed them in, in my
@@ -500,9 +501,10 @@ a fellow discusses over billiards."
 honest. This house needs answers, and quickly, before everyone's
 nerves give out entirely."
 
-weather cold snow
-"Beastly cold, isn't it. Not that anyone's thinking much about the
-weather today, present company excepted."
++(cold/snow/snowing/snowed/snowfall/weather) yesterday (evening/last/night)
+"Beastly cold, isn't it. It started coming down just after Millicent and I got
+in from our turn round the grounds, and it had stopped again by dinner. Not that
+anyone's thinking much about the weather today, present company excepted."
 
 +(goodbye/bye/farewell/thanks/thank) very
 "Righto. Do let me know if there's anything else I can help with,

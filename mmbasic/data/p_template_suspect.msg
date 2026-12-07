@@ -397,7 +397,7 @@ clues evidence found discovered proof
 -constable +(police/scotland/yard/inspector/detective) investigation opinion here
 "investigation response"
 
-weather cold snow
++(cold/snow/snowing/snowed/snowfall/weather) yesterday (evening/last/night)
 "weather response"
 
 +(goodbye/bye/farewell/thanks/thank) very

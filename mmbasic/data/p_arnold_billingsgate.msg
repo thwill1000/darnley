@@ -508,10 +508,11 @@ a gentleman of his standing."
 household will give you whatever assistance it can - you have my
 word on that, at least."
 
-weather cold snow
-"Bitter, sir, quite bitter. The snow has been a trial for the
-outdoor staff, though I dare say it has been of some use to you in
-tracking footprints."
++(cold/snow/snowing/snowed/snowfall/weather) yesterday (evening/last/night)
+"Bitter, sir, quite bitter. It began to snow a little after 3:00 pm yesterday
+afternoon and fell heavily until shortly after 7:00 pm, and has not fallen
+since. It has been a trial for the outdoor staff, though I dare say it has been
+of some use to you in tracking footprints."
 
 +(goodbye/bye/farewell/thanks/thank) very
 "Very good, sir. I shall be about the house if you need anything

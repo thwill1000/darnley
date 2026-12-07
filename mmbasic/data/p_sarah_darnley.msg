@@ -508,9 +508,10 @@ realise it was quite so serious until now."
 perhaps. Ask whatever you must. I only hope it's over soon, for all
 our sakes."
 
-weather cold snow
-"Dreadfully cold. Though I confess the weather is the last thing on
-my mind just now, Inspector."
++(cold/snow/snowing/snowed/snowfall/weather) yesterday (evening/last/night)
+"Dreadfully cold. It snowed heavily from about the middle of the afternoon until
+shortly before dinner, and I confess the weather is the last thing on my mind
+just now, Inspector."
 
 +(goodbye/bye/farewell/thanks/thank) very
 "Goodbye, Inspector. Thank you for your discretion in all of

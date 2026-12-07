@@ -466,9 +466,10 @@ you can show otherwise."
 affairs picked over, but I'd rather have it done properly than not
 at all. Get on with it, man."
 
-weather cold snow
-"Damnable. Roads were a nightmare getting here yesterday, and it's
-only got worse since. Not that it's foremost in my mind at present."
++(cold/snow/snowing/snowed/snowfall/weather) yesterday (evening/last/night)
+"Damnable. It was coming down when I arrived and the roads from the station were
+a nightmare. It had stopped by dinner, but the cold's only got worse since. Not
+that it's foremost in my mind at present."
 
 +(goodbye/bye/farewell/thanks/thank) very
 "Yes, yes. Get on with it, then."

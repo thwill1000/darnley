@@ -224,7 +224,8 @@ go past the kitchen door up there."
 wasn't one on my rounds at 8:00. After that I was in my cottage."
 
 -dinner events yesterday murder last happened happened
-"Last night I did my last rounds at 8:00. I saw nothing suspicious. I spent the
+"Last night I did my last rounds at 8:00. I saw nothing suspicious and no tracks
+in the new snow. I spent the
 rest of the evening at home and went to bed at 10:00. I didn't hear any strange
 noises. It wasn't the weather for poachers."
 
@@ -378,9 +379,10 @@ afternoon."
 what you're asking. But get on with your job. I've nothing to hide
 from you or anyone else."
 
-weather cold snow
-"Cold. Bad for the game, snow like this - drives 'em to ground.
-Nothing else to say about it."
++(cold/snow/snowing/snowed/snowfall/weather) yesterday (evening/last/night)
+"Cold. Came on about three yesterday and kept on heavy till a bit after 7:00 pm,
+then cleared. Bad for the game, snow like this - drives 'em to ground. Nothing
+else to say about it."
 
 +(goodbye/bye/farewell/thanks/thank) very
 "Aye. Off with you, then."
