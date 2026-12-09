@@ -33,7 +33,7 @@ LOC030_WEST_GUEST_ROOM|West guest room|west guest|1|LOC025_LANDING
 
 !additional_exits
 # from_loc_id | pattern | to_loc_id | blocked_msg_id
-LOC017_DRIVE|-summer house manor inside in|LOC008_HALL
+LOC017_DRIVE|house manor inside in|LOC008_HALL
 LOC008_HALL|outside out|LOC017_DRIVE
 LOC003_KITCHEN_GARDEN|house manor inside in|LOC009_KITCHEN
 LOC009_KITCHEN|outside out|LOC003_KITCHEN_GARDEN

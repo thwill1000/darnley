@@ -93,7 +93,7 @@ describe('parseAdditionalExits()', () => {
     const exits = parseAdditionalExits(adventText);
     expect(exits[0]).toEqual({
       from: 'LOC017_DRIVE',
-      pattern: '-summer house manor inside in',
+      pattern: 'house manor inside in',
       to: 'LOC008_HALL',
     });
   });

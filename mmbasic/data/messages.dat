@@ -59,8 +59,9 @@ in the possession of the Colonel and his faithful butler.@
 LOC001_BATHROOM
 The bathroom contains an enamelled cast iron bath with claw feet
 and a toilet bearing a brass tablet calling it 'The Imperial Avenger'.
-A washstand with a marble top and a pedestal washbowl complete
-the ensemble. A heavy mahogany door leads back out to the [[green:Upstairs landing]].
+A marble-topped washstand stands beside a pedestal washbowl to complete
+the ensemble. A heavy mahogany door leads back out to the
+[[green:Upstairs landing]].
 
 LOC002_ORCHARD
 Bare apple trees stand in rows across the frozen orchard ground,
@@ -261,10 +262,11 @@ the washstand. The maid, [[green:Norah Bagsby]], is tidying this cramped space.
 Only a door to the [[green:Upstairs landing]] provides egress.
 
 LOC027_MASTER_BEDROOM
-Colonel and Mrs. Darnley's bedroom is heavily panelled with sporting prints and
-a humidor of [[green:cigars]]. A [[green:double bed]], [[green:dressing table]],
-[[green:wardrobe]], and trouser press furnish the room. A small bathroom is attached.
-Doors lead to the [[green:Morning room]] and [[green:Millicent's bedroom]].
+Colonel and Mrs. Darnley's bedroom has panelled walls hung with sporting prints.
+A [[green:double bed]], [[green:dressing table]] with a humidor of
+[[green:cigars]], [[green:wardrobe]], and trouser press furnish the room. A
+small bathroom is attached. Doors lead to the [[green:Morning room]] and
+[[green:Millicent's bedroom]].
 
 LOC028_MORNING_ROOM
 A chintz sofa and occasional table with magazines and books furnish this room.
@@ -502,7 +504,7 @@ the shot came from.
 OBJ228_PORT_GLASS
 The port glass is one of a set engraved with the words 'Floreat
 Darnley'. A crust of dried liquid is at the bottom and lip marks on the
-rim. There is no lipstick.
+rim.
 
 OBJ229_TANTALUS
 The tantalus is made of cherrywood. It holds an empty decanter
@@ -871,7 +873,7 @@ Q_10
 How did the murderer hide the bullet hole in the french window?
 
 Q_11
-Who was the letter written by Colonel Darnley for?
+Who was the letter written by Colonel Darnley addressed to?
 
 Q_12
 Who had a pressing financial motive to quarrel with Colonel Darnley?
