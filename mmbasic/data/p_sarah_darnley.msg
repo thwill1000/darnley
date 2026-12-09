@@ -27,7 +27,7 @@ Coniston smokes cigarettes."
 
 revolver
 !requires x_revolver x_gunrack
-"That will be the one from the gun cabinet then, the missing one from the pair.
+"That will be the one from the gun rack then, the missing one from the pair.
 I really can't imagine how it came to be in the pond, of all places."
 
 revolver
@@ -37,7 +37,7 @@ tell you if it's one of Sebastian's."
 
 revolver
 !requires x_gunrack
-"Sebastian kept a pair of revolvers in the study cabinet - I noticed one was
+"Sebastian kept a pair of revolvers in the study gun rack - I noticed one was
 missing when Billingsgate mentioned it. I don't know when it went, or who
 might have taken it."
 

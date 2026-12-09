@@ -41,7 +41,7 @@ revolver
 couldn't say when it went, or by whose hand."
 
 (revolver/gun) | shoot shooting
-"The master kept a cabinet of sporting guns in the study, sir - revolvers
+"The master kept a rack of sporting guns in the study, sir - revolvers
 and rifles both. Mr. Mellors keeps a pair of shotguns down at the cottage
 for his work. I'm not aware of any others in the house."
 
@@ -52,7 +52,7 @@ pond. I passed the matter on to the Colonel, who was not best pleased."
 
 +tramp (murder/murderer/suspect/done)
 !requires x_gunrack
-"The revolver was taken from the Colonel's own cabinet, sir. I cannot
+"The revolver was taken from the Colonel's own gun rack, sir. I cannot
 see how a man begging at the back door could have laid hands on it."
 
 +tramp (murder/murderer/suspect/done)
