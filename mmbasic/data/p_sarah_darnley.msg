@@ -111,11 +111,13 @@ Arthur told me that Sebastian had agreed to the marriage, and
 Redvers said that he and Sebastian had sorted out their business; so
 I'm at a loss about the letter."
 
-+(tantalus/decanters/brandy/port/drinks) study
-"Sebastian liked a glass of port when he was out of sorts. That's all I
-can tell you."
+study +(tantalus/brandy/port/drinks) glass colonel
+"Sebastian liked a glass of port when he was out of sorts. After a quarrel he
+would shut himself in the study with the decanter and not be seen again until
+morning, so I took no notice when it stayed shut last night. That's all I can
+tell you."
 
-+wine (glass/glasses) | billiards
+billiards bookcase port (glass/glasses)
 "The gentlemen went off to billiards over their port - Sebastian, Sir
 Redvers and Arthur - while Millicent and I had coffee in the lounge. I
 never went into the billiard room yesterday."

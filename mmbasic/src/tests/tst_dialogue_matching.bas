@@ -1193,30 +1193,33 @@ Sub test_records()
 End Sub
 
 Sub test_study_drinks()
+  assert_response("Did the Colonel drink?", "study drinks response")
   assert_response("tantalus", "study drinks response")
   assert_response("Tell me about the decanter", "study drinks response")
+  assert_response("Tell me about the tantalus", "study drinks response")
   assert_response("What about the decanters?", "study drinks response")
   assert_response("Whose is this port glass?", "study drinks response")
   assert_response("Who drank the brandy?", "study drinks response")
   assert_response("Who had drinks in the study?", "study drinks response")
+  assert_response("Had the Colonel been drinking?", "study drinks response")
+  assert_response("Was he drunk?", "study drinks response")
+  assert_response("Did he drink much last night?", "study drinks response")
 
   target_suspect("billingsgate")
-  assert_response("tell me about the tantalus", "The Colonel's tantalus, sir.", 1)
+  assert_response("Did the Colonel drink?", "The Colonel took a glass of port of an evening", 1)
 
   target_suspect("sarah")
-  assert_response("tell me about the port glass", "Sebastian liked a glass of port", 1)
+  assert_response("Did the Colonel drink?", "Sebastian liked a glass of port", 1)
 
   target_suspect("arthur")
-  assert_response("tell me about the decanters", "Port in the billiard room, same as everyone.", 1)
+  assert_response("Did the Colonel drink?", "Port in the billiard room, same as everyone.", 1)
 End Sub
 
 Sub test_billiard_glasses()
-  assert_response("wine glasses", "billiard room response")
-  assert_response("wine", "billiard room response")
-  assert_response("Who left the wine glasses on the bookcase?", "billiard room response")
   assert_response("billiards", "billiard room response")
   assert_response("Who played billiards after dinner?", "billiard room response")
   assert_response("What was the conversation in the billiard room?", "billiard room response")
+  assert_response("Who left the port glasses on the bookcase?", "billiard room response")
 
   target_suspect("billingsgate")
   assert_response("Who played billiards after dinner?", "I served port to the gentlemen in the billiard room", 1)

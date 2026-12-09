@@ -91,11 +91,13 @@ have been to old Slingsby. I fancy he had lost a lot of money and
 needed a loan. We had spoken in the afternoon and Darnley had agreed
 that I could marry Millicent."
 
-+(tantalus/decanters/brandy/port/drinks) study
-"Port in the billiard room, same as everyone. I never touched the
-Colonel's decanters, old boy."
+study +(tantalus/brandy/port/drinks) glass colonel
+"Port in the billiard room, same as everyone. I never touched the Colonel's
+decanters, old boy. Millicent says he'd shut himself in the study with one after
+a row, and with Slingsby storming off I took it for granted - until the door
+wouldn't answer."
 
-+wine (glass/glasses) | billiards
+billiards bookcase port (glass/glasses)
 "We had a frame or two after dinner - Darnley, Slingsby and I - before
 joining the ladies. Whose glass is whose, I couldn't say, old boy."
 

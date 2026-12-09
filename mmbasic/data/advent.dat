@@ -98,7 +98,7 @@ OBJ235_PIANO_MORNING|Piano|piano|LOC028_MORNING_ROOM|0|100
 OBJ236_DISPLAY_CASE|Display case|display case|LOC008_HALL|0|100
 OBJ237_FOOTPRINTS_WW|Footprints|footprints bootprints shoeprints prints|LOC012_TENNIS_COURT|0|100
 OBJ239_PIANO_MUSIC|Piano|piano|LOC015_MUSIC_ROOM|0|100
-OBJ240_WINE_GLASSES|Wine glasses|wine glass glasses|LOC016_BILLIARD_ROOM|0|1
+OBJ240_PORT_GLASSES|Port glasses|port glass glasses|LOC016_BILLIARD_ROOM|0|1
 OBJ241_ASHTRAY|Ashtray|ashtray|LOC016_BILLIARD_ROOM|1|1
 OBJ243_FOOTPRINTS_DRIVE|Footprints|footprints bootprints shoeprints prints|LOC017_DRIVE|0|100
 OBJ244_FOOTPRINTS_EW|Footprints|footprints bootprints shoeprints prints|LOC018_AVENUE_OF_STATUES|0|100
@@ -148,6 +148,7 @@ darnley|darnleys
 daughter|daughters
 die|died|dying|death|dead
 dismissal|dismissed|notice|fired|sacked|sack
+drinks|drink|drank|drunk|drinking
 engagement|engaged|propose|proposal
 father|fathers
 gamekeeper|gamekeepers|keeper|keepers
@@ -187,7 +188,7 @@ slippers|slipper
 smokes|smoke|smoker
 speak|spoke|spoken|talk|talked
 suit|countrysuit
-tantalus|decanter
+tantalus|decanter|decanters
 tramp|tramps|beggar|beggars|vagrant|vagrants|vagabond|hobo
 what|whats
 where|wheres

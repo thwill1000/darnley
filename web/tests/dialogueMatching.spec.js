@@ -921,32 +921,35 @@ describe('verbSay() against the real template/suspect .msg files', () => {
 
   it('Who had drinks in the study?', () => {
     all('study drinks response', [
+      'Did the Colonel drink?',
       'tantalus',
       'Tell me about the decanter',
+      'Tell me about the tantalus',
       'What about the decanters?',
       'Whose is this port glass?',
       'Who drank the brandy?',
       'Who had drinks in the study?',
+      'Had the Colonel been drinking?',
+      'Was he drunk?',
+      'Did he drink much last night?',
     ]);
 
     target('billingsgate');
-    assertResponse('tell me about the tantalus', "The Colonel's tantalus, sir.", true);
+    assertResponse('Did the Colonel drink?', "The Colonel took a glass of port of an evening", true);
 
     target('sarah');
-    assertResponse('tell me about the port glass', 'Sebastian liked a glass of port', true);
+    assertResponse('Did the Colonel drink?', 'Sebastian liked a glass of port', true);
 
     target('arthur');
-    assertResponse('tell me about the decanters', 'Port in the billiard room, same as everyone.', true);
+    assertResponse('Did the Colonel drink?', 'Port in the billiard room, same as everyone.', true);
   });
 
   it('Who played billiards after dinner?', () => {
     all('billiard room response', [
-      'wine glasses',
-      'wine',
-      'Who left the wine glasses on the bookcase?',
       'billiards',
       'Who played billiards after dinner?',
       'What was the conversation in the billiard room?',
+      'Who left the port glasses on the bookcase?',
     ]);
 
     target('billingsgate');

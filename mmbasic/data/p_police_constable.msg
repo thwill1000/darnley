@@ -16,6 +16,10 @@ the household and yourself."
 poacher
 "Nothing of the sort to report at the gate, sir. I only came on this morning."
 
+study +(tantalus/brandy/port/drinks) glass colonel
+"Couldn't say, sir. I only came on duty this morning, so whatever was drunk last
+night, I wasn't here to see it."
+
 +(die/bullet/bullets/wound/cause) | +how +murder
 "Shot through the chest, sir, so I was told when the call came in. I've
 not been in to see."

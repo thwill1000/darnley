@@ -81,10 +81,15 @@ letter
 "A letter? I don't know anything about it. Daddy didn't discuss his
 correspondence with me."
 
-+wine (glass/glasses) | billiards
+study +(tantalus/brandy/port/drinks) glass colonel
+"Daddy liked his port, and he had a habit of shutting himself in the study with
+the decanter when he was out of sorts. I wasn't with him last night, so I
+couldn't tell you how much he had."
+
+billiards bookcase port (glass/glasses)
 "The gentlemen went off to billiards after dinner - Daddy, Sir Redvers
 and Arthur - while Sarah and I had coffee in the lounge. I never went into
-the billiard room, so I couldn't tell you whose wine glasses those are."
+the billiard room, so I couldn't tell you whose port glasses those are."
 
 key
 "Daddy kept his study keys on him always - he was fussy about it. I

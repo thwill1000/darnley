@@ -93,7 +93,12 @@ letter
 "A letter, dear? That's not something that'd cross my kitchen table.
 You'd best ask Mr. B., he sees to the master's post."
 
-+wine (glass/glasses) | billiards
+study +(tantalus/brandy/port/drinks) glass colonel
+"Mr. B. sees to the decanters, dear, not me. I only know the Colonel liked his
+port of an evening, same as most gentlemen. What he got through last night I
+couldn't say."
+
+billiards bookcase port (glass/glasses)
 "Mr. B. took the port through to the billiard room for the Colonel,
 Sir Redvers and Mr. Coniston, dear. I stayed in my kitchen, so whose
 glasses got left about I couldn't tell you."
