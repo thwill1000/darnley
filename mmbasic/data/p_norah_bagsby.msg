@@ -33,8 +33,8 @@ closely."
 
 revolver
 !requires x_gunrack
-"One gone missing from the study, sir? I wouldn't know, I don't go in
-there."
+"One gone missing from the study, sir? I only do the grate and the dusting in
+there, I never look in the cabinet."
 
 (revolver/gun) | shoot shooting
 "There's guns in the master's study cabinet, sir - revolvers and rifles. I
@@ -79,7 +79,12 @@ letter
 "A letter? I wouldn't know anything about that, sir. I don't touch
 the master's correspondence, that's not my place."
 
-+wine (glass/glasses) | billiards
+study +(tantalus/brandy/port/drinks) glass colonel
+"I only go in the study to do the grate and dust, sir, and I'd laid the fire
+before dinner. I never touch the decanters - that's Mr. B. - so I couldn't say
+what the master drank."
+
+billiards bookcase port (glass/glasses)
 "The master, Sir Redvers and Mr. Coniston had their port in the billiard
 room, sir - Mr. B. took it through. I was serving the ladies' coffee, so I
 never went in, honest."

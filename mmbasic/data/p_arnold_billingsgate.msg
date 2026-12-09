@@ -96,11 +96,13 @@ Mrs. Darnley's or Miss Millicent's, I should imagine - you might ask young Norah
 letter
 "I have no knowledge of it, sir - the master's correspondence was his own affair."
 
-+(tantalus/decanters/brandy/port/drinks) study
-"The Colonel's tantalus, sir. I withdrew a little after nine and did not
-attend the study again, so I could not say what was taken from it."
+study +(tantalus/brandy/port/drinks) glass colonel
+"The Colonel took a glass of port of an evening,
+and more when he was out of sorts, though I never knew it to affect him. It is
+not my place to say more than that. I withdrew a little after 9:00 and did not
+attend the study again, so I could not say what was taken from it last night."
 
-+wine (glass/glasses) | billiards
+billiards bookcase port (glass/glasses)
 "I served port to the gentlemen in the billiard room - the Colonel, Sir
 Redvers and Mr. Coniston - and withdrew a little after 9:00. I have not been
 in there since."

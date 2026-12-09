@@ -82,6 +82,10 @@ and I wouldn't be seen in somebody else's boots."
 letter
 "Why should I know anything about some bloody letter?"
 
+study +(tantalus/brandy/port/drinks) glass colonel
+"Wasn't at the house. Everyone knew the Colonel liked his port. Beyond that, not
+my business."
+
 key
 "Only keys I carry are for my own cottage. Nothing to do with the big
 house."

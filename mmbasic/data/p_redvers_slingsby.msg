@@ -93,7 +93,12 @@ letter
 "I know nothing of any letter. If Darnley had anything to say to me
 he said it to my face - we were friends twenty years."
 
-+wine (glass/glasses) | billiards
+study +(tantalus/brandy/port/drinks) glass colonel
+"Darnley poured himself a drink while we talked - I'd had my fill of port in
+the billiard room. I left him to it at 10:30. What he did after that I couldn't
+tell you."
+
+billiards bookcase port (glass/glasses)
 "A game of billiards and some port. Darnley, young Coniston and myself,
 until 9:30 or so. Tidying up after is the servants' business."
 

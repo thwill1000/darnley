@@ -97,10 +97,10 @@ piano
 letter
 "letter response"
 
-+(tantalus/decanters/brandy/port/drinks) study
+study +(tantalus/brandy/port/drinks) glass colonel
 "study drinks response"
 
-+wine (glass/glasses) | billiards
+billiards bookcase port (glass/glasses)
 "billiard room response"
 
 +(ashtray/ashtrays) (cigar/cheroot)

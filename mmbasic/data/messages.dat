@@ -173,7 +173,7 @@ Several chairs, a music stand, and a large harp complete the room.
 LOC016_BILLIARD_ROOM
 A full-size billiard table commands the centre. A board on the wall records a
 recent game. Shelves hold magazines and novels by Conan Doyle and Buchan. Three
-[[green:wine glasses]] and an [[green:ashtray]] rest atop the bookcase.
+[[green:port glasses]] and an [[green:ashtray]] rest atop the bookcase.
 [[green:Sir Redvers Slingsby]] stands here. Doors lead to the
 [[green:Dining room]] and [[green:Music room]].
 
@@ -562,10 +562,10 @@ and from the summer house.
 OBJ239_PIANO_MUSIC
 The sheets of music on the piano are for duets.
 
-OBJ240_WINE_GLASSES
-Three wine glasses stand on top of the bookcase, set down at odd angles rather
+OBJ240_PORT_GLASSES
+Three port glasses stand on top of the bookcase, set down at odd angles rather
 than in a row. Two are empty, with a dried reddish residue at the bottom.
-The third is part-filled with dark red wine. They are fine crystal, part of a
+The third is part-filled with dark red port. They are fine crystal, part of a
 set, with delicate stems.
 
 OBJ241_ASHTRAY
