@@ -1680,8 +1680,8 @@ Sub test_master_bedroom()
   assert_response("What about your husband's bedroom?", "I don't see what my bedroom has to do with anything", 1)
 
   target_suspect("millicent")
-  assert_response("Tell me about the master bedroom", "I don't make a habit of going into Daddy's room.", 1)
-  assert_response("Tell me about your father's bedroom", "I don't make a habit of going into Daddy's room.", 1)
+  assert_response("Tell me about the master bedroom", "I don't often go into Daddy's room,", 1)
+  assert_response("Tell me about your father's bedroom", "I don't often go into Daddy's room,", 1)
 
   target_suspect("bagsby")
   assert_response("Tell me about the master bedroom", "Only one side of the bed had been slept in", 1)

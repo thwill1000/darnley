@@ -366,8 +366,8 @@ does not come up to the house after dark unless sent for."
 - a fever. It was a sad time for the house."
 
 -thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +sleep +you
-"I was with Mrs. Goodbody and young Norah, in the kitchen at 9:30 and
-in my pantry at 10:30."
+"I was with Mrs. Goodbody and young Norah, in the kitchen from 9:30 until the
+bang at 10:30, and in my pantry shortly after."
 
 -thanks alone (confirm/confirmed) corroborate witness anyone time
 "We three were together from 9:30, sir - in the kitchen, and then in my

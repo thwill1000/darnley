@@ -496,7 +496,7 @@ gamekeeper. I don't see what he has to do with anything."
 
 +redvers +(money/mining/business/much) ask troubles (colonel/husband)
 !requires x_newspaper
-"Sebastian did mention Sir Redvers needed to talk business
+"Sebastian did mention Sir Redvers wanted to talk business
 urgently. I assumed it was the usual sort of thing - I didn't
 realise it was quite so serious until now."
 

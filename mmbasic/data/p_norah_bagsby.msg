@@ -316,7 +316,7 @@ Miss Millicent only little."
 
 -thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +sleep +you
 "I'm not good where times are concerned. I s'pose I was with Mr. B.
-and Mrs. G. in Mr. B.'s room."
+and Mrs. G. in the kitchen till the bang, and then in Mr. B.'s room."
 
 -thanks alone (confirm/confirmed) corroborate witness anyone time
 "I s'pose Mrs. G. and Mr. B. could say the same as me, sir, but

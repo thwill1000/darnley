@@ -78,9 +78,8 @@ no-one there, just a gramophone playing."
 
 +newspaper read
 !requires x_newspaper
-"I heard that old Slingsby had plunged into mining shares and needed
-money urgently. Colonel Darnley mentioned it to me during our
-conversation."
+"I heard that old Slingsby had plunged into mining shares. Colonel Darnley
+mentioned it to me during our conversation."
 
 +newspaper read
 "Can't say I get much further than the sporting pages myself, old
@@ -219,8 +218,8 @@ even if I did know, old boy - a fellow's letters are his own
 business."
 
 +(cheroot/cigar) +pond
-"I suppose it could be mine. I fancy I was smoking when Billingsgate
-and I went outside. Maybe I did throw it in the pond. Does it
+"I suppose it could be mine - I often smoke cheroots after dinner, same
+as the Colonel. I couldn't tell you how one came to be in the pond, though. Does it
 matter?"
 
 +suit servant

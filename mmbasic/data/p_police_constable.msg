@@ -63,8 +63,9 @@ catch her name."
 had cause to speak to him."
 
 +(cat/chester/ginger) opinion
-"Seen him about the stables, sir. Big ginger fellow. No trouble to
-anyone that I've noticed."
+"Haven't seen him myself, sir - the cook mentioned him when she brought my tea.
+Big ginger fellow, lives at the stables, she said. No trouble to anyone, I'm
+told."
 
 +(officer/policeman/police) opinion | yourself | order | orders | posted | duty
 "Me, sir? Not much to tell - come up from the station this morning when the
