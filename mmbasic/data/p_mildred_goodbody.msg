@@ -43,7 +43,7 @@ revolver
 there."
 
 (revolver/gun) | shoot shooting
-"Guns, dear? There's the master's cabinet in the study, and Mr. Mellors
+"Guns, dear? There's the gun rack in the master's study, and Mr. Mellors
 keeps his shotguns down at the cottage for the vermin. Nothing in my
 kitchen, I can promise you that."
 

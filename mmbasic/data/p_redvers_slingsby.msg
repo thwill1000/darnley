@@ -30,7 +30,7 @@ room."
 
 revolver
 !requires x_revolver x_gunrack
-"The missing one from Darnley's own cabinet, is it? Damned odd place to find
+"The missing one from Darnley's own gun rack, is it? Damned odd place to find
 it. Still never seen the thing before in my life."
 
 revolver
@@ -43,7 +43,7 @@ revolver
 business what a man keeps in his own study."
 
 (revolver/gun) | shoot shooting
-"Darnley kept a small arsenal in that study cabinet of his - revolvers,
+"Darnley kept a small arsenal on a rack in his study - revolvers,
 rifles, the usual thing for a man of his sort. I keep my own guns at home,
 nothing here belongs to me."
 

@@ -26,7 +26,7 @@ cigarette cigar cheroot smoking smoked smokes
 revolver
 !requires x_revolver x_gunrack
 "So that's where it went. I did wonder, when I heard one of Daddy's revolvers
-was missing from the cabinet. Fished out of the pond, of all things."
+was missing from the gun rack. Fished out of the pond, of all things."
 
 revolver
 !requires x_revolver
@@ -34,11 +34,11 @@ revolver
 
 revolver
 !requires x_gunrack
-"One of Daddy's revolvers is missing from the study cabinet? I hadn't noticed,
-though I don't make a habit of looking in there."
+"One of Daddy's revolvers is missing from the gun rack in the study? I hadn't
+noticed, though I don't make a habit of looking in there."
 
 (revolver/gun) | shoot shooting
-"Daddy has a gun cabinet in the study - revolvers and rifles, that sort
+"Daddy has a gun rack in the study - revolvers and rifles, that sort
 of thing. And Mellors keeps a pair of shotguns down at his cottage, for the
 vermin. I don't know that anyone else in the house keeps a gun."
 

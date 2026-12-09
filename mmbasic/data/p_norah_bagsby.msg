@@ -34,10 +34,10 @@ closely."
 revolver
 !requires x_gunrack
 "One gone missing from the study, sir? I only do the grate and the dusting in
-there, I never look in the cabinet."
+there, I never look in the gun rack."
 
 (revolver/gun) | shoot shooting
-"There's guns in the master's study cabinet, sir - revolvers and rifles. I
+"There's guns in the rack in the master's study, sir - revolvers and rifles. I
 believe Mr. Mellors keeps shotguns too, down at his cottage. I don't go
 near any of them, honest I don't."
 
