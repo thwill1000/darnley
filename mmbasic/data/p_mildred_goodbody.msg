@@ -330,10 +330,10 @@ evening, same as always. I couldn't vouch for him one way or another."
 told. Poor mite."
 
 -thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +sleep +you
-"We was all three together, me, Norah and Mr. B. - in the kitchen at
-9:30 and in Mr. B.'s pantry at 10:30. Of course we was asleep at 11:30
-so I suppose any of us could have slipped out without the others
-noticing."
+"We was all three together, me, Norah and Mr. B. - in the kitchen from
+9:30 until the bang at 10:30, and in Mr. B.'s pantry soon after. Of
+course we was asleep at 11:30 so I suppose any of us could have slipped out
+without the others noticing."
 
 -thanks alone (confirm/confirmed) corroborate witness anyone time
 "Well, there was the three of us together that evening, dear - the

@@ -1427,8 +1427,8 @@ describe('verbSay() against the real template/suspect .msg files', () => {
     assertResponse("What about your husband's bedroom?", "I don't see what my bedroom has to do with anything", true);
 
     target('millicent');
-    assertResponse('Tell me about the master bedroom', "I don't make a habit of going into Daddy's room.", true);
-    assertResponse("Tell me about your father's bedroom", "I don't make a habit of going into Daddy's room.", true);
+    assertResponse('Tell me about the master bedroom', "I don't often go into Daddy's room,", true);
+    assertResponse("Tell me about your father's bedroom", "I don't often go into Daddy's room,", true);
 
     target('bagsby');
     assertResponse('Tell me about the master bedroom', 'Only one side of the bed had been slept in', true);

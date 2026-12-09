@@ -380,9 +380,9 @@ you're driving at."
 and I'll say it again now he's gone. She never suited him."
 
 +(engagement/marriage) millicent arthur when | +arthur +colonel +(yes/agree/agreed/consent/permission/blessing)
-"News to me until last night. I gather the Colonel only agreed to
-it yesterday. Can't say I know the fellow well enough to judge the
-match."
+"News to me. I only heard of it this morning, from the servants - I gather the
+Colonel only agreed to it yesterday. Can't say I know the young fellow well
+enough to judge the match."
 
 +who +(accuse/murder/murderer/suspect) him | +who +did +(it/this) | +who +shot
 "Damned if I know. If you want my honest opinion, servants notice a

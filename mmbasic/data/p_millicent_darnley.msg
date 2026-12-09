@@ -98,12 +98,12 @@ house yesterday. Is it important?"
 
 perfume
 !requires x_handkerchief x_perfume
-"I couldn't swear that a handkerchief smelt of anything in particular. Half the
-women I know wear something like it."
+"I couldn't swear that a handkerchief smelt of anything in particular. I'd
+assume the bottle is Sarah's, but half the women I know wear something like it."
 
 perfume
-"I don't go into that room, so I couldn't tell you which bottle is whose. Sarah
-wears scent, though - one generally knows when she has come into a room."
+"I don't go into that room often, but any scent on that dressing table would be
+Sarah's, I assume. One generally knows when she has come into a room."
 
 +(colonel/father) +argue
 "Not that I heard, but I was in the music room with Arthur most of
@@ -251,8 +251,9 @@ daimler car motor saloon garage
 at it when I pass the window."
 
 +(master/colonel/father) +bedroom | dressing
-"I don't make a habit of going into Daddy's room. I couldn't tell you
-what's in it."
+"I don't often go into Daddy's room, but one notices things. Sporting prints,
+his cigars, Sarah's things on the dressing table - nothing I'd call unusual,
+even last night."
 
 +were +you +in -with +(room/study/lounge/hall/kitchen/pantry)
 "Which room do you mean? After dinner I was in the lounge with Sarah, and
@@ -454,8 +455,8 @@ and I'm not sure I want to."
 
 +redvers +(money/mining/business/much) ask troubles (colonel/father)
 !requires x_newspaper
-"Oh - is that what it was about? Daddy did mention something about
-Sir Redvers wanting money. I didn't think much of it at the time -
+"Oh - is that what it was about? Daddy did mention that Sir Redvers had turned
+up wanting to talk about business. I didn't think much of it at the time -
 gentlemen are always fussing over investments."
 
 +(money/mining/business/much) ask troubles redvers (colonel/father)
