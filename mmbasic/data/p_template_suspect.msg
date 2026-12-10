@@ -72,11 +72,14 @@ poacher
 schubert
 "schubert response"
 
-gramophone
+gramophone | (record/records)
 "gramophone response"
 
 piano
 "piano response"
+
+chopin
+"chopin response"
 
 +womens shoes
 "ladys shoes response"
@@ -285,7 +288,7 @@ daimler car motor saloon garage
 +mother +millicent (natural/real/birth/die) when | +wife +(first/previous) +colonel
 "millicent's mother response"
 
--thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +sleep +you
+-thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +(bed/retire/retired/sleep) +you
 "alibi response"
 
 -thanks alone (confirm/confirmed) corroborate witness anyone time

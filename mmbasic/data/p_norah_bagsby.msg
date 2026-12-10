@@ -55,12 +55,16 @@ poachers. I don't know anything about them, honest I don't."
 (statue/statues)
 "I don't go near them, sir - they give me the shivers."
 
-gramophone
+gramophone | (record/records)
 "There is a gramophone in the morning room."
 
 piano
 "There are two pianos, one in the music room and the other in the
 morning room."
+
+chopin
+"I never heard any music, sir, honest. We were all down in Mr. B.'s
+pantry and I was asleep before long."
 
 +womens shoes
 "These are Mrs. Sarah's shoes. I don't know when they were last worn."
@@ -319,7 +323,7 @@ doesn't come up to the house after dark unless he's sent for."
 "She died long before I came, sir. Mrs. G. says it was a fever, and
 Miss Millicent only little."
 
--thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +sleep +you
+-thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +(bed/retire/retired/sleep) +you
 "I'm not good where times are concerned. I s'pose I was with Mr. B.
 and Mrs. G. in the kitchen till the bang, and then in Mr. B.'s room."
 

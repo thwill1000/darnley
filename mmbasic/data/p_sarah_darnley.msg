@@ -381,10 +381,11 @@ I'm sure I couldn't tell you."
 "Sebastian's first wife died of a fever when Millicent was a little
 girl, long before I knew the family. I never met her."
 
--thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +sleep +you
+-thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +(bed/retire/retired/sleep) +you
 "At 10:30 I was reading and drinking coffee in the lounge - on my
 own, I'm afraid. At 11:30 I was playing the piano in the morning
-room - also alone, alas! I don't suppose it looks too good?"
+room - also alone, alas! Soon after that I started getting ready for
+bed. I don't suppose it looks too good?"
 
 -thanks alone (confirm/confirmed) corroborate witness anyone time
 "No - I was quite alone in the morning room the entire time. I

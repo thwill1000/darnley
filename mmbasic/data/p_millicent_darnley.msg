@@ -55,7 +55,7 @@ him. I never heard whether he did."
 "Someone - I forget who - told me that a beggar had pushed it into
 the pond. Out of spite I suppose."
 
-gramophone
+gramophone | (record/records)
 "We have a gramophone in the morning room."
 
 piano | duets | chopin
@@ -347,7 +347,7 @@ keeps to himself down at the cottage."
 that. If you mean Sarah, she's my stepmother; Daddy married her two years
 ago. I scarcely remember my mother, to be honest."
 
--thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +sleep +you
+-thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +(bed/retire/retired/sleep) +you
 "I was with Arthur in the music room at 10:30 and, naturally, I was
 alone in bed at 11:30."
 

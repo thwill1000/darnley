@@ -79,7 +79,7 @@ no-one there, just a gramophone playing."
 +newspaper read
 !requires x_newspaper
 "I heard that old Slingsby had plunged into mining shares. Colonel Darnley
-mentioned it to me during our conversation."
+mentioned it to me over billiards."
 
 +newspaper read
 "Can't say I get much further than the sporting pages myself, old
@@ -87,9 +87,9 @@ boy."
 
 letter
 "I have no idea who old Darnley was writing to. I suppose it could
-have been to old Slingsby. I fancy he had lost a lot of money and
-needed a loan. We had spoken in the afternoon and Darnley had agreed
-that I could marry Millicent."
+have been to old Slingsby - the two of them had business to discuss.
+We had spoken in the afternoon and Darnley had agreed that I could
+marry Millicent."
 
 study +(tantalus/brandy/port/drinks) glass colonel
 "Port in the billiard room, same as everyone. I never touched the Colonel's
@@ -268,7 +268,7 @@ though, given the circumstances."
 two, then the lounge with the ladies, then the music room with Millicent
 from about 10:00. She went up at 10:30 and I stayed on there with a cigar
 until 11:00. After that my own room, until I came down to the lounge at
-about 11:30."
+about 11:35."
 
 (dinner/supper/coffee)
 "Dinner with the family, and Slingsby. Pheasant, and a rather good apple
@@ -346,8 +346,8 @@ playing duets. I'd stake my life on that much."
 on my way up and didn't linger to watch her play."
 
 +redvers +(confirm/corroborate/vouch/alibi/with) you | +redvers +where +was
-"Haven't the foggiest, old boy. Last I saw of him he was storming out
-of the study - after that he's a closed book to me."
+"Haven't the foggest, old boy. Last I saw of him he was heading into
+the study with Darnley - after that he's a closed book to me."
 
 +servant +(confirm/corroborate/vouch/alibi/with) you | +servant +where +was
 "No idea, old boy. Not the sort of thing I'd have any occasion to
@@ -361,8 +361,9 @@ you a thing about his evening."
 "Died when Millicent was quite small, I gather. Sad business, but
 ancient history, old boy."
 
--thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +sleep +you
-"Millicent and I were together in the music room at 10:30. I don't
+-thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +(bed/retire/retired/sleep) +you
+"Millicent and I were together in the music room at 10:30, and I
+turned in at about 11:00. I don't
 know how anyone can be expected to have an alibi for 11:30.
 Certainly a single gentleman could never admit to one, if you follow
 my meaning."
@@ -417,7 +418,7 @@ last night. But don't quote me, old boy."
 but it did the job. Can't think it matters where it ended up."
 
 +(arthur/you) +study (ask/asked/open/door/window/key/keys/knock/knocked/broken/find/found/go/went/when)
-"About 11:30, old boy - I came down for a cigar and noticed a light
+"About 11:35, old boy - I came down for a cigar and noticed a light
 under the study door. Knocked, no answer, and the keyhole was blocked
 with the key on the inside. Billingsgate offered his own keys, but
 there was no point, so we went round to the french window."
