@@ -60,11 +60,15 @@ ago. I caught him lurking about and found the statue in the pond."
 (statue/statues)
 "Four of 'em round the pond, marble. I found one in it."
 
-gramophone
+gramophone | (record/records)
 "I don't know anything about any gramophone."
 
 piano
 "I don't know anything about any bloody piano."
+
+chopin
+"Never heard it, and I'd not know it from a hymn if I did. I was at
+my cottage - you can't hear the big house from there."
 
 +womens shoes
 "Do I look like I wear lady's shoes?"
@@ -173,7 +177,8 @@ nothing on their own."
 
 pond
 "Pond's out past the terrace. Freezes over every winter same as it
-always has. Nothing to do with me."
+always has. I found a statue in it two days back, but that's all I
+can tell you."
 
 pipe
 "Don't smoke a pipe. Don't know whose it is and don't much care.
@@ -276,8 +281,9 @@ alone, same as always."
 "Dead long since, before my time here. Fever, I heard. Nothing to do
 with me."
 
--thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +sleep +you
-"I was in my cottage alone all evening and I don't give a tinker's
+-thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +(bed/retire/retired/sleep) +you
+"I was in my cottage alone all evening, and in bed by 10:00, and I
+don't give a tinker's
 curse if you believe me or not. If you look for my tracks to the big
 house, you won't find them."
 

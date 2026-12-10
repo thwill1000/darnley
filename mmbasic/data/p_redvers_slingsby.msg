@@ -59,12 +59,16 @@ business, not mine."
 "No idea whatsoever. Something about a tramp, so I'm told - servants'
 gossip, not really my concern."
 
-gramophone
+gramophone | (record/records)
 "The Darnleys have a gramophone in the morning room."
 
 piano
 "The Darnleys have two pianos, one in the music room and one in the
 morning room."
+
+chopin
+"Chopin? I'm no judge of music, old man, and I heard none last night.
+I was asleep by 11:00."
 
 +womens shoes
 "Don't ask me, old man. I couldn't tell one woman's shoe from another
@@ -353,7 +357,7 @@ cottage is, come to that."
 "Died of a fever years ago, when the girl was a child. Darnley took it
 hard. That's all there is to it."
 
--thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +sleep +you
+-thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +(bed/retire/retired/sleep) +you
 "I left Darnley alive at 10:30 and it's damn nonsense to suggest I
 shot him with all the house awake and then waited to see what would
 happen. At 11:30 I was asleep like a good Christian, and the Devil

@@ -69,12 +69,16 @@ unheard of in the country, I'm told. Mr. Mellors is the one to ask."
 "Mr. B. told me a tramp threw it into the pond. There was a smelly
 old villain came by a couple of days ago."
 
-gramophone
+gramophone | (record/records)
 "There is a gramophone in the morning room."
 
 piano
 "There are two pianos, one in the music room and the other in the
 morning room."
+
+chopin
+"Music, dear? We were down in the kitchen and then asleep in Mr. B.'s
+pantry, and not a note reached us there."
 
 +womens shoes
 "I'm not sure. They may be Mrs. Sarah's or Miss Millicent's."
@@ -274,7 +278,7 @@ supper at 9:30."
 
 (suspicious/suspiciously/unusual/strange/peculiar/ordinary/odd)
 "Nothing, dear. I was asleep till a shot woke me at 11:20 by my clock,
-and I took it for poachers. Mr. Coniston turned up a few minutes later
+and I took it for poachers. Mr. Coniston turned up a while later
 in his dressing gown and slippers to wake Mr. B."
 
 -dinner events yesterday murder last happened happened
@@ -284,8 +288,8 @@ Norah behind the curtain and Mr. B. on the other side. We had to muck in with
 Mr. B. because Sir Redvers had turned up unexpectedly and taken our room.@
 @
 I was woken up by a shot at 11:20 (according to my clock); the others
-were still asleep. I didn't bother 'cos I thought it was poachers. A few
-minutes later Mr. Coniston turned up in his dressing gown and slippers
+were still asleep. I didn't bother 'cos I thought it was poachers.
+A while later Mr. Coniston turned up in his dressing gown and slippers
 and woke up Mr. B., but I couldn't hear what it was about."
 
 +(bang/bangs/shot/shots) (time/what/when) (hear/heard)
@@ -302,7 +306,7 @@ which door."
 
 -you +(when/time) +(die/murder)
 "I couldn't tell you, dear. A bang woke me at 11:20 by my clock and I
-thought it was poachers. Mr. Coniston turned up a few minutes later."
+thought it was poachers. Mr. Coniston turned up a while later."
 
 +arthur +(confirm/corroborate/vouch/alibi/with) you | +arthur +where +was
 "Couldn't say, dear. Once we'd cleared away I didn't see hide nor hair
@@ -334,7 +338,7 @@ evening, same as always. I couldn't vouch for him one way or another."
 "Before my time, dear. A fever when Miss Millicent was little, so I'm
 told. Poor mite."
 
--thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +sleep +you
+-thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +(bed/retire/retired/sleep) +you
 "We was all three together, me, Norah and Mr. B. - in the kitchen from
 9:30 until the bang at 10:30, and in Mr. B.'s pantry soon after. Of
 course we was asleep at 11:30 so I suppose any of us could have slipped out
@@ -381,8 +385,8 @@ what you will."
 study window. I wasn't there, mind. I was asleep behind the curtain."
 
 +arthur +study (ask/asked/open/door/window/key/keys/knock/knocked/broken/find/found/go/went/when)
-"I couldn't tell you, dear. A bang woke me at 11:20 by my clock, and a few
-minutes later Mr. Coniston came to wake Mr. B. in his dressing gown and
+"I couldn't tell you, dear. A bang woke me at 11:20 by my clock, and a
+while later Mr. Coniston came to wake Mr. B. in his dressing gown and
 slippers. I couldn't hear what it was about."
 
 +study -drinks (locked/sealed) door

@@ -73,12 +73,17 @@ accept it."
 "The Four Seasons, sir - Italian marble, standing about the ornamental
 pond. I understand one is missing, as Mr. Mellors informed me."
 
-gramophone
+gramophone | (record/records)
 "There is a gramophone in the morning room."
 
 piano
 "There are two pianos, one in the music room and the other in the
 morning room."
+
+chopin
+"I heard no music last night, sir. I was in the kitchen and then my
+pantry, both on the ground floor. I could not say who in the household
+favours Chopin."
 
 +womens shoes
 "I really couldn't say, sir. A lady's shoe is not something I make a study of.
@@ -91,7 +96,8 @@ Mrs. Darnley's or Miss Millicent's, I should imagine - you might ask young Norah
 "Nines, sir, in plain black shoes kept polished as the position requires."
 
 +newspaper read
-"I'm afraid I don't recognise it."
+"I read the newspaper only when the family have finished with it, sir,
+and I have had no occasion to this morning."
 
 letter
 "I have no knowledge of it, sir - the master's correspondence was his own affair."
@@ -281,7 +287,7 @@ matters."
 +were +you +in -with +(room/study/lounge/hall/kitchen/pantry)
 "The dining room and the billiard room, sir, until a little after 9:00.
 Then the kitchen for my own supper and the boots, and my pantry from
-shortly after 10:30 until Mr. Coniston woke me at 11:30."
+shortly after 10:30 until Mr. Coniston woke me at 11:40."
 
 (dinner/supper/coffee)
 "I waited on the family, Sir Redvers and Mr. Coniston, sir - soup,
@@ -304,7 +310,7 @@ I was disturbed by a loud bang at 10:30 - a door slamming, I assumed,
 given the tempers that evening - and did nothing about it. Shortly
 afterwards I went to bed in the butler's pantry.@
 @
-I was woken by Mr. Coniston at 11:30. He said that he had not been able
+I was woken by Mr. Coniston at 11:40. He said that he had not been able
 to sleep and had gone to the lounge to smoke. He saw a light under the
 study doors and was concerned because the doors were locked and Colonel
 Darnley would not answer. I offered to get my own keys but Mr. Coniston
@@ -325,7 +331,7 @@ of the two doors."
 "I was disturbed by a bang at about 10:30, sir - a door slamming, I
 assumed, given the tempers on display that evening - and thought no
 more of it. I heard nothing further myself; I was woken directly by
-Mr. Coniston at 11:30 with word of the locked study. If there was a
+Mr. Coniston at 11:40 with word of the locked study. If there was a
 second sound before then, I'm afraid I slept through it."
 
 +door +(slam/slammed/slamming/slams)
@@ -333,11 +339,11 @@ second sound before then, I'm afraid I slept through it."
 that evening. I did not see which door."
 
 -you +(when/time) +(die/murder)
-"I couldn't say, sir. Mr. Coniston woke me at 11:30 and we found the
+"I couldn't say, sir. Mr. Coniston woke me at 11:40 and we found the
 Colonel then. I heard a bang at about 10:30, but I took it for a door."
 
 +arthur +(confirm/corroborate/vouch/alibi/with) you | +arthur +where +was
-"I did not see Mr. Coniston again until he woke me at 11:30, sir.
+"I did not see Mr. Coniston again until he woke me at 11:40, sir.
 I cannot vouch for his whereabouts in between."
 
 +millicent +(confirm/corroborate/vouch/alibi/with) you | +millicent +where +was
@@ -367,7 +373,7 @@ does not come up to the house after dark unless sent for."
 "The late Mrs. Darnley passed away when Miss Millicent was a child, sir
 - a fever. It was a sad time for the house."
 
--thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +sleep +you
+-thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +(bed/retire/retired/sleep) +you
 "I was with Mrs. Goodbody and young Norah, in the kitchen from 9:30 until the
 bang at 10:30, and in my pantry shortly after."
 
@@ -418,7 +424,7 @@ afterwards to try the catch. Beyond that I couldn't tell you anything - I never
 saw where it came from, nor where it landed."
 
 +arthur +study (ask/asked/open/door/window/key/keys/knock/knocked/broken/find/found/go/went/when)
-"Mr. Coniston woke me at about 11:30, sir. He had seen a light under
+"Mr. Coniston woke me at about 11:40, sir. He had seen a light under
 the study door and could get no answer. I offered to fetch my keys,
 but he said the keyhole was blocked by the Colonel's key on the inside,
 so they would have been of no use. We went round to the french window

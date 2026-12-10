@@ -364,8 +364,8 @@ OBJ201_POND
 !provides x_pond
 Near the empty pedestal the ice is thinner, as if it had frozen again after
 having been broken. A stout [[green:broken branch]] lies discarded on the ice
-nearby. Beneath the ice you can see the [[green:sunken statue]] and a
-[[green:revolver]].
+nearby. Peering down through the thin, rough ice at that spot, you can make
+out the [[green:sunken statue]] and, lying beside it, a [[green:revolver]].
 
 OBJ202_SUNKEN_STATUE
 !requires x_pond
@@ -943,6 +943,11 @@ Mrs. Goodbody stops you.@
 [[speech:"Now don't go that way, dear - that door leads through to the hall, but
 the other side is blocked with furniture from the west guest room. Go round
 through the pantry, if you don't mind."]]
+
+HALL_TO_KITCHEN
+The door that would lead through to the kitchen passage is blocked by
+the stacked furniture from the west guest room. You will have to go
+round through the dining room and the butler's pantry.
 
 ORCHARD_TO_TERRACE
 A weathered gate in the old stone wall leads through to the terrace, but it

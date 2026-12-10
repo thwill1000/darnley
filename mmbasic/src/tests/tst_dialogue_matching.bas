@@ -175,6 +175,7 @@ add_test("Billingsgate knows where everyone is", "test_where_is_butler_knows")
 add_test("Did Arthur ask you to open the study door?", "test_arthur_study")
 add_test("Tell me about the orchard gate", "test_orchard_gate")
 add_test("Was the kitchen door open or locked?", "test_kitchen_door")
+add_test("What time did you go to bed?", "test_bedtime")
 add_test("I accuse you! (but don't have all the clues)", "test_premature_accusation")
 add_test("I accuse you! (the first time)", "test_first_accusation")
 add_test("I accuse you! (subsequent times)", "test_subsequent_accusation")
@@ -395,6 +396,7 @@ Sub test_alibi()
   assert_response("Did you sleep well?", "alibi response")
   assert_response("Where were you last night?", "alibi response")
   assert_response("Where were you yesterday evening?", "alibi response")
+  assert_response("When did you go to bed?", "alibi response")
 
   target_suspect("billingsgate")
   assert_response("Where were you at 10:30?", "I was with Mrs. Goodbody and young Norah, in the kitchen", 1)
@@ -1164,32 +1166,51 @@ Sub test_piano_duets()
 End Sub
 
 Sub test_piano_chopin()
-  assert_response("Chopin", "wildcard response")
+  assert_response("Chopin", "chopin response")
+  assert_response("nocturne", "chopin response")
+  assert_response("Who likes Chopin?", "chopin response")
   assert_response("Who played Chopin on the piano?", "piano response")
 
   target_suspect("sarah")
   assert_response("Chopin", "If you mean the morning room piano", 1)
+  assert_response("nocturne", "If you mean the morning room piano", 1)
 
   target_suspect("millicent")
   assert_response("Chopin", "Which piano?", 1)
 
   target_suspect("arthur")
   assert_response("Chopin", "When I went to bed", 1)
+
+  target_suspect("redvers")
+  assert_response("Chopin", "Chopin? I'm no judge of music", 1)
+  target_suspect("billingsgate")
+  assert_response("Chopin", "I heard no music last night, sir", 1)
+  target_suspect("goodbody")
+  assert_response("Chopin", "Music, dear?", 1)
+  target_suspect("bagsby")
+  assert_response("Chopin", "I never heard any music, sir", 1)
+  target_suspect("mellors")
+  assert_response("Chopin", "Never heard it", 1)
+  target_suspect("chester")
+  assert_response("Chopin", "[[reset:The cat's ears twitch at the word", 1)
 End Sub
 
 Sub test_records()
-  assert_response("record", "wildcard response")
-  assert_response("records", "wildcard response")
-  assert_response("Who played records in the morning room?", "unhandled question response")
+  assert_response("record", "gramophone response")
+  assert_response("records", "gramophone response")
+  assert_response("Who played records in the morning room?", "gramophone response")
 
   target_suspect("sarah")
   assert_response("records", "The gramophone?", 1)
 
   target_suspect("millicent")
-  assert_response("records", "I don't follow you, Inspector. Was that a question?", 1)
+  assert_response("records", "We have a gramophone in the morning room.", 1)
 
   target_suspect("arthur")
   assert_response("records", "When I went to bed at 11:00", 1)
+
+  target_suspect("redvers")
+  assert_response("records", "The Darnleys have a gramophone", 1)
 End Sub
 
 Sub test_study_drinks()
@@ -1676,7 +1697,6 @@ Sub test_master_bedroom()
   assert_response("bed", "wildcard response")
   assert_response("Tell me about the bed", "wildcard response")
   assert_response("wardrobe", "wildcard response")
-  assert_response("When did you go to bed?", "unhandled question response")
 
   target_suspect("sarah")
   assert_response("Tell me about the master bedroom", "I don't see what my bedroom has to do with anything", 1)
@@ -1963,10 +1983,10 @@ Sub test_arthur_study()
   assert_response("What time did Arthur go to the study?", "arthur study response")
 
   target_suspect("billingsgate")
-  assert_response("Did Arthur ask you to open the study door?", "Mr. Coniston woke me at about 11:30, sir.", 1)
+  assert_response("Did Arthur ask you to open the study door?", "Mr. Coniston woke me at about 11:40, sir.", 1)
 
   target_suspect("arthur")
-  assert_response("What time did you go to the study?", "About 11:30, old boy", 1)
+  assert_response("What time did you go to the study?", "About 11:35, old boy", 1)
 End Sub
 
 Sub test_orchard_gate()
@@ -2040,6 +2060,23 @@ Sub test_kitchen_door()
   assert_response("Was the kitchen door open or locked?", "No idea. I haven't set foot in the kitchen", 1)
   target_suspect("constable")
   assert_response("Was the kitchen door open or locked?", "Couldn't say, sir - I've kept to the drive.", 1)
+End Sub
+
+Sub test_bedtime()
+  assert_response("What time did you go to bed?", "alibi response")
+  assert_response("When did you go to bed?", "alibi response")
+  assert_response("Did you go to bed early?", "alibi response")
+  assert_response("What time did you retire?", "alibi response")
+
+  ' Without "you" the bed is still just the wildcard object topic.
+  assert_response("Tell me about the bed", "wildcard response")
+
+  target_suspect("arthur")
+  assert_response("What time did you go to bed?", "Millicent and I were together in the music room at 10:30, and I turned in", 1)
+  target_suspect("sarah")
+  assert_response("What time did you go to bed?", "At 10:30 I was reading", 1)
+  target_suspect("mellors")
+  assert_response("What time did you go to bed?", "I was in my cottage alone all evening, and in bed by 10:00", 1)
 End Sub
 
 Sub test_premature_accusation()

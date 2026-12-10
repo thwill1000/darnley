@@ -56,7 +56,7 @@ kind.@
 @
 "Mrrp."
 
-gramophone
+gramophone | (record/records)
 Distant and faint from the house, a record is audible; his ears
 swivel toward it once, then he loses interest entirely.@
 @
@@ -67,6 +67,12 @@ He cannot hear the piano from here and could not care less if he
 could.@
 @
 "Mrf."
+
+chopin
+The cat's ears twitch at the word, then flatten. Music is not among
+his interests, and nothing of it carries to the stables.@
+@
+"Mrp."
 
 +newspaper read
 The cat has never once shown interest in the newspaper, largely
@@ -231,7 +237,7 @@ The cat knows nothing of the late Mrs. Darnley, and cares less.@
 @
 "Mrow."
 
--thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +sleep +you
+-thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +(bed/retire/retired/sleep) +you
 The cat blinks at you slowly, which you choose to interpret as either
 total innocence or total guilt. It is impossible to tell.@
 @

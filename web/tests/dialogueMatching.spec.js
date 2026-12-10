@@ -216,7 +216,8 @@ describe('verbSay() against the real template/suspect .msg files', () => {
       'Where were you at 10:30?',
       'Did you sleep well?',
       "Where were you last night?",
-      "Where were you yesterday evening?"
+      "Where were you yesterday evening?",
+      "When did you go to bed?",
     ]);
 
     target('billingsgate');
@@ -891,32 +892,44 @@ describe('verbSay() against the real template/suspect .msg files', () => {
   });
 
   it('Who played Chopin on the piano?', () => {
-    assertResponse('Chopin', 'wildcard response');
+    assertResponse('Chopin', 'chopin response');
+    assertResponse('nocturne', 'chopin response');
+    assertResponse('Who likes Chopin?', 'chopin response');
     assertResponse('Who played Chopin on the piano?', 'piano response');
 
     target('sarah');
     assertResponse('Chopin', 'If you mean the morning room piano', true);
-
+    assertResponse('nocturne', 'If you mean the morning room piano', true);
     target('millicent');
     assertResponse('Chopin', 'Which piano?', true);
-
     target('arthur');
     assertResponse('Chopin', 'When I went to bed', true);
+
+    const cases = [
+      ['redvers', "Chopin? I'm no judge of music"],
+      ['billingsgate', 'I heard no music last night, sir'],
+      ['goodbody', 'Music, dear?'],
+      ['bagsby', 'I never heard any music, sir'],
+      ['mellors', 'Never heard it'],
+      ['chester', "The cat's ears twitch at the word"],
+    ];
+    for (const [key, expected] of cases) {
+      target(key);
+      assertResponse('Chopin', expected, true);
+    }
   });
 
   it('Who played records in the morning room?', () => {
-    assertResponse('record', 'wildcard response');
-    assertResponse('records', 'wildcard response');
-    assertResponse('Who played records in the morning room?', 'unhandled question response');
+    all('gramophone response', ['record', 'records', 'Who played records in the morning room?']);
 
     target('sarah');
     assertResponse('records', 'The gramophone?', true);
-
     target('millicent');
-    assertResponse('records', "I don't follow you, Inspector. Was that a question?", true);
-
+    assertResponse('records', 'We have a gramophone in the morning room.', true);
     target('arthur');
     assertResponse('records', 'When I went to bed at 11:00', true);
+    target('redvers');
+    assertResponse('records', 'The Darnleys have a gramophone', true);
   });
 
   it('Who had drinks in the study?', () => {
@@ -1423,8 +1436,6 @@ describe('verbSay() against the real template/suspect .msg files', () => {
 
     all('wildcard response', ['bed', 'Tell me about the bed', 'wardrobe']);
 
-    assertResponse('When did you go to bed?', 'unhandled question response');
-
     target('sarah');
     assertResponse('Tell me about the master bedroom', "I don't see what my bedroom has to do with anything", true);
     assertResponse("What about your husband's bedroom?", "I don't see what my bedroom has to do with anything", true);
@@ -1733,10 +1744,10 @@ describe('verbSay() against the real template/suspect .msg files', () => {
     assertResponse('What time did Arthur go to the study?', 'arthur study response');
 
     target('billingsgate');
-    assertResponse('Did Arthur ask you to open the study door?', 'Mr. Coniston woke me at about 11:30, sir.', true);
+    assertResponse('Did Arthur ask you to open the study door?', 'Mr. Coniston woke me at about 11:40, sir.', true);
 
     target('arthur');
-    assertResponse('What time did you go to the study?', 'About 11:30, old boy', true);
+    assertResponse('What time did you go to the study?', 'About 11:35, old boy', true);
   });
 
   it('Tell me about the orchard gate', () => {
@@ -1811,6 +1822,25 @@ describe('verbSay() against the real template/suspect .msg files', () => {
       target(key);
       assertResponse('Was the kitchen door open or locked?', expected, true);
     }
+  });
+
+  it('What time did you go to bed?', () => {
+    all('alibi response', [
+      'What time did you go to bed?',
+      'When did you go to bed?',
+      'Did you go to bed early?',
+      'What time did you retire?',
+    ]);
+    assertResponse('Tell me about the bed', 'wildcard response');
+
+    target('arthur');
+    assertResponse('What time did you go to bed?',
+      'Millicent and I were together in the music room at 10:30, and I turned in', true);
+    target('sarah');
+    assertResponse('What time did you go to bed?', 'At 10:30 I was reading', true);
+    target('mellors');
+    assertResponse('What time did you go to bed?',
+      'I was in my cottage alone all evening, and in bed by 10:00', true);
   });
 
   const accusations = [
