@@ -384,6 +384,11 @@ commotion started."
 "It's never locked, sir - Mrs. G. says there's no sense, with Mr. Mellors and
 the tradesmen in and out."
 
++pantry +(through/past/pass/passed/passing/walk/walked/cross/crossed/anyone/anybody/someone/somebody)
+"I was asleep, sir, so I couldn't say. Mrs. G. said afterwards nobody could have
+got through without treading on one of us. Only Mr. Coniston came in, to wake
+Mr. B."
+
 +(body/colonel) where
 "In the study, sir. I haven't been in - I don't think I could look, if
 I'm honest."

@@ -1843,6 +1843,36 @@ describe('verbSay() against the real template/suspect .msg files', () => {
       'I was in my cottage alone all evening, and in bed by 10:00', true);
   });
 
+  it('Did anyone come through the pantry?', () => {
+    all('pantry passage response', [
+      'Did anyone come through the pantry?',
+      'Did anyone pass through the pantry?',
+      'Did anybody walk through the pantry?',
+      'Could someone have crossed the pantry?',
+    ]);
+
+    // Place-name questions keep their existing answers.
+    assertResponse("where is the butler's pantry", "arnold response");
+    assertResponse("Tell me about the pantry", "wildcard response");
+
+    target('goodbody');
+    assertResponse('Did anyone come through the pantry?', 'Nobody, dear. The shot woke me at 11:20', true);
+
+    target('bagsby');
+    assertResponse('Did anyone come through the pantry?', "I was asleep, sir, so I couldn't say.", true);
+
+    target('billingsgate');
+    assertResponse('Did anyone come through the pantry?', 'I was asleep until Mr. Coniston woke me, sir.', true);
+
+    target('arthur');
+    assertResponse('Did anyone come through the pantry?', 'I went in to wake Billingsgate', true);
+
+    // Suspects with no vantage point on the pantry fall back to their closest
+    // entry, or wildcard.
+    target('sarah');
+    assertResponse('Did anyone come through the pantry', 'No - I was quite alone in the morning room the entire time.', true);
+  });
+
   const accusations = [
     'accuse',
     'guilty',

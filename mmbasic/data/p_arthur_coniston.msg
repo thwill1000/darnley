@@ -442,6 +442,10 @@ rusted solid, she said it had been that way since the autumn."
 "Open, old boy - the bootprints led right up to it and I followed them in, in my
 slippers, as I told you."
 
++pantry +(through/past/pass/passed/passing/walk/walked/cross/crossed/anyone/anybody/someone/somebody)
+"I went in to wake Billingsgate, old boy. Cramped little place, three of them in
+it. Beyond that I couldn't say who else might have."
+
 +(body/colonel) where
 "Still in the study, old boy, last I saw - on the carpet, more or less
 where he fell. Billingsgate and I found him there."
