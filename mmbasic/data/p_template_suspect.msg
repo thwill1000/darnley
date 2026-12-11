@@ -337,6 +337,9 @@ daimler car motor saloon garage
 +(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)
 "kitchen door response"
 
++pantry +(through/past/pass/passed/passing/walk/walked/cross/crossed/anyone/anybody/someone/somebody)
+"pantry passage response"
+
 +(body/colonel) where
 "body location response"
 

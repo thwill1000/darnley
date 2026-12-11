@@ -175,6 +175,7 @@ add_test("Billingsgate knows where everyone is", "test_where_is_butler_knows")
 add_test("Did Arthur ask you to open the study door?", "test_arthur_study")
 add_test("Tell me about the orchard gate", "test_orchard_gate")
 add_test("Was the kitchen door open or locked?", "test_kitchen_door")
+add_test("Did anyone come through the pantry?", "test_pantry_passage")
 add_test("What time did you go to bed?", "test_bedtime")
 add_test("I accuse you! (but don't have all the clues)", "test_premature_accusation")
 add_test("I accuse you! (the first time)", "test_first_accusation")
@@ -2077,6 +2078,34 @@ Sub test_bedtime()
   assert_response("What time did you go to bed?", "At 10:30 I was reading", 1)
   target_suspect("mellors")
   assert_response("What time did you go to bed?", "I was in my cottage alone all evening, and in bed by 10:00", 1)
+End Sub
+
+Sub test_pantry_passage()
+  assert_response("Did anyone come through the pantry?", "pantry passage response")
+  assert_response("Did anyone pass through the pantry?", "pantry passage response")
+  assert_response("Did anybody walk through the pantry?", "pantry passage response")
+  assert_response("Could someone have crossed the pantry?", "pantry passage response")
+
+  ' Place-name questions keep their existing answers.
+  assert_response("where is the butler's pantry", "arnold response")
+  assert_response("Tell me about the pantry", "wildcard response")
+
+  target_suspect("goodbody")
+  assert_response("Did anyone come through the pantry?", "Nobody, dear. The shot woke me at 11:20", 1)
+
+  target_suspect("bagsby")
+  assert_response("Did anyone come through the pantry?", "I was asleep, sir, so I couldn't say.", 1)
+
+  target_suspect("billingsgate")
+  assert_response("Did anyone come through the pantry?", "I was asleep until Mr. Coniston woke me, sir.", 1)
+
+  target_suspect("arthur")
+  assert_response("Did anyone come through the pantry?", "I went in to wake Billingsgate", 1)
+
+  ' Suspects with no vantage point on the pantry fall back to their closest
+  ' entry, or wildcard.
+  target_suspect("sarah")
+  assert_response("Did anyone come through the pantry", "No - I was quite alone in the morning room the entire time.", 1)
 End Sub
 
 Sub test_premature_accusation()

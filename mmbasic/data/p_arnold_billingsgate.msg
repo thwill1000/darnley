@@ -449,6 +449,12 @@ The bolt is rusted. We have to go the long way around."
 "Unlocked, sir, by long custom. I was cleaning boots in that kitchen until 10:30
 and it was not locked then."
 
++pantry +(through/past/pass/passed/passing/walk/walked/cross/crossed/anyone/anybody/someone/somebody)
+"I was asleep until Mr. Coniston woke me, sir. The pantry is a narrow room with
+three of us in it, and I do not see how anyone could have crossed it without
+disturbing one of us. Mrs. Goodbody tells me the shot had her awake and she
+heard nobody."
+
 +(body/colonel) where
 "In the study, sir, upon the rug - just as Mr. Coniston and I found him.
 I understand nothing has been moved since."

@@ -407,6 +407,11 @@ Everyone has to go around the front."
 "Open, dear - the outside doors are left open all hours, I'll not have it said
 otherwise. We live in the country."
 
++pantry +(through/past/pass/passed/passing/walk/walked/cross/crossed/anyone/anybody/someone/somebody)
+"Nobody, dear. The shot woke me at 11:20 by my clock and I lay listening a good
+while after. With three of us sleeping in that room I'd have heard anyone
+crossing it. The only one who came in was Mr. Coniston, later on, to wake Mr. B."
+
 +(body/colonel) where
 "In the study, dear, so they tell me. I've not set foot in there myself,
 and don't intend to."
