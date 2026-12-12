@@ -177,6 +177,7 @@ add_test("Tell me about the orchard gate", "test_orchard_gate")
 add_test("Was the kitchen door open or locked?", "test_kitchen_door")
 add_test("Did anyone come through the pantry?", "test_pantry_passage")
 add_test("What time did you go to bed?", "test_bedtime")
+add_test("Who found the body?", "test_who_found_body")
 add_test("I accuse you! (but don't have all the clues)", "test_premature_accusation")
 add_test("I accuse you! (the first time)", "test_first_accusation")
 add_test("I accuse you! (subsequent times)", "test_subsequent_accusation")
@@ -2118,6 +2119,53 @@ Sub test_pantry_passage()
   ' entry, or wildcard.
   target_suspect("sarah")
   assert_response("Did anyone come through the pantry", "No - I was quite alone in the morning room the entire time.", 1)
+End Sub
+
+Sub test_who_found_body()
+  assert_response("Who found the body?", "who found the body response")
+  assert_response("Who discovered the body?", "who found the body response")
+  assert_response("Who found the Colonel?", "who found the body response")
+  assert_response("Who found him?", "who found the body response")
+  assert_response("Who found the victim?", "who found the body response")
+  assert_response("Who was it that first found the body?", "who found the body response")
+
+  ' Neighbouring topics keep their own answers.
+  assert_response("Where did you find the body?", "body location response")
+  assert_response("Where was the colonel found?", "body location response")
+  assert_response("When was he found dead?", "time of death response")
+  assert_response("What have you found so far?", "evidence response")
+  assert_response("Who discovered", "evidence response")
+
+  target_suspect("arthur")
+  assert_response("Who found the body?", "Billingsgate and I, old boy.", 1)
+
+  target_suspect("billingsgate")
+  assert_response("Who found the body?", "Mr. Coniston and myself, sir.", 1)
+
+  target_suspect("millicent")
+  assert_response("Who found your father?", "Arthur and Billingsgate, I'm told.", 1)
+
+  target_suspect("sarah")
+  assert_response("Who found your husband?", "Arthur and Billingsgate, I understand.", 1)
+
+  target_suspect("redvers")
+  assert_response("Who found the body?", "The young pup and the butler, so I'm told.", 1)
+
+  target_suspect("goodbody")
+  assert_response("Who found the body?", "Mr. Coniston and Mr. B., dear.", 1)
+
+  target_suspect("bagsby")
+  assert_response("Who found the body?", "Mr. Coniston and Mr. B., sir.", 1)
+
+  target_suspect("mellors")
+  assert_response("Who found the body?", "The young gentleman and the butler, so I was told.", 1)
+
+  target_suspect("constable")
+  assert_response("Who found the body?", "The young gentleman and the butler, sir", 1)
+
+  ' Chester has no dedicated entry and uses the question wildcard.
+  target_suspect("chester")
+  assert_response("Who found the body?", "The cat regards the question with total indifference.", 1, 1)
 End Sub
 
 Sub test_premature_accusation()

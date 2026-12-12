@@ -416,6 +416,10 @@ crossing it. The only one who came in was Mr. Coniston, later on, to wake Mr. B.
 "In the study, dear, so they tell me. I've not set foot in there myself,
 and don't intend to."
 
++who +(found/find/discovered/discover) +(body/colonel/him)
+"Mr. Coniston and Mr. B., dear. I only know because Mr. B. told us after. I
+stayed in the pantry."
+
 +where +(billingsgate/butler) -pantry
 "Mr. B.? In his pantry, dear, through that door."
 

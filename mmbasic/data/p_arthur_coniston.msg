@@ -450,6 +450,10 @@ it. Beyond that I couldn't say who else might have."
 "Still in the study, old boy, last I saw - on the carpet, more or less
 where he fell. Billingsgate and I found him there."
 
++who +(found/find/discovered/discover) +(body/colonel/him)
+"Billingsgate and I, old boy. The study door wouldn't answer, so we went
+round to the french window. We found him on the rug."
+
 +where +sarah -(bedroom/room)
 "Sarah? Resting in the morning room, I should think, old boy. Poor girl looked done in."
 

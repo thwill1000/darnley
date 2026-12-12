@@ -420,6 +420,10 @@ Goodbody."
 "In the study, on that dreadful rug. I haven't seen it - I don't want
 to, if I can help it."
 
++who +(found/find/discovered/discover) +(body/colonel/him/father)
+"Arthur and Billingsgate, I'm told. I was upstairs when the racket started,
+and I haven't been in to see."
+
 +where +(sarah/mother/stepmother) -(bedroom/room)
 "Upstairs in the morning room, I believe. I haven't seen her since this morning."
 

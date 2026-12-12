@@ -1889,6 +1889,55 @@ describe('verbSay() against the real template/suspect .msg files', () => {
     assertResponse('Did anyone come through the pantry', 'No - I was quite alone in the morning room the entire time.', true);
   });
 
+  it('Who found the body?', () => {
+    all('who found the body response', [
+      'Who found the body?',
+      'Who discovered the body?',
+      'Who found the Colonel?',
+      'Who found him?',
+      'Who found the victim?',
+      'Who was it that first found the body?',
+    ]);
+
+    // Neighbouring topics keep their own answers.
+    assertResponse('Where did you find the body?', 'body location response');
+    assertResponse('Where was the colonel found?', 'body location response');
+    assertResponse('When was he found dead?', 'time of death response');
+    assertResponse('What have you found so far?', 'evidence response');
+    assertResponse('Who discovered', 'evidence response');
+
+    target('arthur');
+    assertResponse('Who found the body?', 'Billingsgate and I, old boy.', true);
+
+    target('billingsgate');
+    assertResponse('Who found the body?', 'Mr. Coniston and myself, sir.', true);
+
+    target('millicent');
+    assertResponse('Who found your father?', "Arthur and Billingsgate, I'm told.", true);
+
+    target('sarah');
+    assertResponse('Who found your husband?', 'Arthur and Billingsgate, I understand.', true);
+
+    target('redvers');
+    assertResponse('Who found the body?', "The young pup and the butler, so I'm told.", true);
+
+    target('goodbody');
+    assertResponse('Who found the body?', 'Mr. Coniston and Mr. B., dear.', true);
+
+    target('bagsby');
+    assertResponse('Who found the body?', 'Mr. Coniston and Mr. B., sir.', true);
+
+    target('mellors');
+    assertResponse('Who found the body?', 'The young gentleman and the butler, so I was told.', true);
+
+    target('constable');
+    assertResponse('Who found the body?', 'The young gentleman and the butler, sir', true);
+
+    // Chester has no dedicated entry and uses the question wildcard.
+    target('chester');
+    assertResponse('Who found the body?', 'The cat regards the question with total indifference.', 1, 1)
+  });
+
   const accusations = [
     'accuse',
     'guilty',

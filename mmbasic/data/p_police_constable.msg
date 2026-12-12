@@ -140,6 +140,10 @@ account, I believe."
 "In the study, sir, same as when it was found. Nobody's to go in or move
 anything until you say so."
 
++who +(found/find/discovered/discover) +(body/colonel/him)
+"The young gentleman and the butler, sir, so I was told when I came on duty.
+I wasn't here at the time."
+
 +where +(officer/policeman)
 "Here at the gate, sir, where I was posted. I've not left it."
 

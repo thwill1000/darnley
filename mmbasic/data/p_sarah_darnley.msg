@@ -461,6 +461,10 @@ winter."
 "In his study, I'm told - I haven't gone in there myself, and I don't
 think I could bear to."
 
++who +(found/find/discovered/discover) +(body/colonel/him/husband)
+"Arthur and Billingsgate, I understand. I was upstairs changing when
+Billingsgate hurried up to wake Sir Redvers. I haven't been in."
+
 +where +(sarah/you) -(bedroom/room)
 "I am standing right here, Inspector. Where else would I be?"
 
