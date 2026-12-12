@@ -52,8 +52,8 @@ pond. I passed the matter on to the Colonel, who was not best pleased."
 
 +tramp (murder/murderer/suspect/done)
 !requires x_gunrack
-"The revolver was taken from the Colonel's own gun rack, sir. I cannot
-see how a man begging at the back door could have laid hands on it."
+"A revolver is missing from the Colonel's own gun rack, sir. I cannot see how a
+man begging at the back door could have laid hands on it."
 
 +tramp (murder/murderer/suspect/done)
 "I should be very surprised, sir. A tramp has no business in the house,
@@ -389,16 +389,14 @@ loved, if I am honest, but I know of no one with cause enough to
 do... this."
 
 (inheritance/inherit) will estate money (left/leave)
-"There is a will, sir, drawn up through the family's solicitors in the
-usual way. Since you ask, I don't suppose there is any great harm in
-telling you its shape. Mrs. Darnley has the use of the house and an
-income for as long as she remains a widow. On her death or remarriage
-the estate - the house and the bulk of the capital - passes to Miss
-Millicent outright. That is as much as I understand of it, sir, and I
-would ask you not to trouble the family with questions about the
-particulars."
+"There is a will, sir, drawn up through the family's solicitors. I don't
+suppose there is any great harm in telling you its shape. The estate - the
+house and the bulk of the capital - passes to Miss Millicent outright. Mrs.
+Darnley is provided for, with an income for life and a home here for as long
+as she wishes it. That is as much as I understand of it, sir, and I would ask
+you not to trouble the family with questions about the particulars."
 
-+mellors dismissal warning letter job position colonel
++mellors +(dismissal/warning/letter/job/position) colonel
 "The Colonel did mention, sir, that he had cause to write to Mellors
 about his conduct - I believe it concerned some poaching he suspected
 close to home, if you take my meaning. I couldn't say whether the

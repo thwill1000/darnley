@@ -37,7 +37,7 @@ down here."
 
 (revolver/gun) | shoot shooting
 "I keep a pair of shotguns for the vermin, same as any gamekeeper would.
-I believe there's revolvers and rifles up at the house too, in the Colonel's
+I've heard there's revolvers and rifles up at the house too, in the Colonel's
 study, but that's nothing to do with me."
 
 tramp
@@ -156,7 +156,8 @@ same as the horses - he earns his keep, unlike some."
 he keeps to the drive."
 
 +(flatfooted/flat/odd) (bootprints/footprints/prints)
-"Clear off! I'm not showing anyone my boots."
+"Flat-footed? Not mine - also mine are hobnailed, as you can see. Couldn't tell
+you whose."
 
 +hobnailed +(bootprints/prints) boots
 "Hobnailed's what half the boots on this estate look like, mine included.
@@ -210,8 +211,7 @@ upstairs. Couldn't tell you the first thing about it."
 grounds."
 
 horse | +bay +hunter
-"That's my horse to worry about, not yours. He's no complaints, which is more
-than I can say for some."
+"I see to him, so he's no complaints - which is more than I can say for some."
 
 daimler car motor saloon garage
 "Daimler's under its sheet where it always is. Hasn't moved in weeks - dust an
@@ -301,7 +301,7 @@ speculate further."
 "Not my business what he's left or to who. I keep the game, not the
 accounts."
 
-+mellors dismissal warning letter job position colonel | +(your/yourself) +(dismissal/warning/letter/job/position) colonel
++(mellors/your/yourself) +(dismissal/warning/letter/job/position) colonel
 "Who told you that? ... Aye, there was a letter. Doesn't mean I did anything
 about it besides read it and put it in the fire, same as I'd do with any
 other man's threats. Seven years' good work doesn't end because

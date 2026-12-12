@@ -61,7 +61,7 @@ P_ARNOLD_BILLINGSGATE|Arnold Billingsgate|billingsgate butler|LOC010_BUTLERS_PAN
 P_MILDRED_GOODBODY|Mildred Goodbody|goodbody cook|LOC009_KITCHEN|2|100
 P_NORAH_BAGSBY|Norah Bagsby|bagsby maid|LOC026_SERVANTS_QUARTERS|2|100
 P_RONALD_MELLORS|Ronald Mellors|mellors gamekeeper|LOC023_GAMEKEEPERS_COTTAGE|2|100
-P_CHESTER_CAT|Cat|cat ginger chester|LOC021_STABLES|2|100
+P_CHESTER_CAT|Ginger cat|cat ginger chester|LOC021_STABLES|2|100
 P_THE_BODY|Colonel Darnley's body|colonel darnley body|LOC007_COLONELS_STUDY|2|100
 P_POLICE_CONSTABLE|Police constable|officer police policeman|LOC017_DRIVE|2|100
 OBJ201_POND|Pond|pond ice frozen|LOC005_ORNAMENTAL_POND|0|100
@@ -149,7 +149,7 @@ colonel|colonels|sebastian|sebastians|deceased|victim
 darnley|darnleys
 daughter|daughters
 die|died|dying|death|dead
-dismissal|dismissed|notice|fired|sacked|sack
+dismissal|dismissed|fired|sacked|sack|given notice
 drinks|drink|drank|drunk|drinking
 engagement|engaged|propose|proposal
 father|fathers
@@ -157,7 +157,8 @@ gamekeeper|gamekeepers|keeper|keepers
 goodbody servant|goodbody|goodbodys|mildred|mildreds
 gramophone|gramaphone
 gun|guns|shotgun|shotguns|rifle|rifles
-handkerchief|handkerchiefs|hankerchief|hankerchiefs|hanky|hankys
+handkerchief|handkerchiefs|hankerchief|hankerchiefs|hanky|hankys|hankies
+inheritance|inherit|inherits|inherited|heiress
 how|hows
 husband|husbands
 key|keys
@@ -179,6 +180,7 @@ poacher|poachers|poaching|poached
 policeman|constable|bobby|pegg
 prints|marks|tracks
 redvers|redverss|slingsby|slingsbys
+refuse|refused|refusing|refusal|reject|rejected
 revolver|revolvers|pistol|pistols
 sarah|sara|sarahs|saras
 see|saw|seen
@@ -208,6 +210,7 @@ stepmother|step-mother|step mother
 footprints|footprint|foot prints|foot print
 shoeprints|shoeprint|shoes prints|shoes print
 bootprints|bootprint|boots prints|boots print
+mellors dismissal|give mellors notice
 
 !questions
 # id | result matches...
@@ -223,7 +226,7 @@ Q_9|terrace|+outside +window
 Q_10|stone|rock
 Q_11|arthur|fiance
 Q_12|redvers
-Q_13|+millicent +(marriage/engagement/inheritance/money) | +(consent/permission) +(refuse/refused) +(marriage/engagement)
+Q_13|+(millicent/her/daughter) +(marriage/engagement/inheritance/money/fortune) | +refuse +(marriage/engagement)
 
 !clues
 x_cigarette_ends_sh

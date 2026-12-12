@@ -21,9 +21,9 @@ knife
 "Haven't the foggiest - kitchen's not somewhere I go poking about."
 
 cigarette cigar cheroot smoking smoked smokes
-"I smoke expensive cigarettes made by Fribourg & Treyer in London. I enjoy those
-and cigars after dinner, or cheroots, the same as old Darnley. I would never
-smoke cheap cigarettes."
+"I smoke expensive cigarettes made by Fribourg & Treyer in London. I enjoy
+those, and cigars or cheroots after dinner, the same as old Darnley. I would
+never smoke cheap cigarettes."
 
 revolver
 !requires x_revolver x_gunrack
@@ -383,7 +383,7 @@ them. Money's always worth a look, though - isn't it always?"
 fond of her, not for whatever the old boy's left behind. Couldn't tell
 you the first thing about his will, and frankly I'd rather not guess."
 
-+mellors dismissal warning letter job position colonel
++mellors +(dismissal/warning/letter/job/position) colonel
 "First I've heard of it, old boy. Darnley never mentioned the
 gamekeeper to me at all, warning letter or otherwise. Can't say I'm
 surprised, mind - fellow's got a face like a wet Sunday."

@@ -378,11 +378,10 @@ some fellows take that sort of thing badly."
 discussed his testamentary arrangements with me, and I never asked -
 a gentleman doesn't."
 
-+mellors dismissal warning letter job position colonel
++mellors +(dismissal/warning/letter/job/position) colonel
 "News to me. Darnley and I had rather more pressing matters to
-discuss than the conduct of his gamekeeper. Can't say the fellow
-struck me as the sort to take a dismissal quietly, if that's what
-you're driving at."
+discuss than the conduct of his gamekeeper. Never met the man, so I
+couldn't tell you how he'd take it."
 
 -again marriage (colonel/husband) (sarah/wife) happy get jealous
 "I told Darnley he was a damned fool to marry a woman half his age,

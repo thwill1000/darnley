@@ -165,8 +165,8 @@ describe('parseObjects()', () => {
 });
 
 describe('parseReplacements()', () => {
-  it('parses all 79 replacement lines from the game data', () => {
-    expect(parseReplacements(adventText)).toHaveLength(79);
+  it('parses all 82 replacement lines from the game data', () => {
+    expect(parseReplacements(adventText)).toHaveLength(82);
   });
 
   it('preserves file order and keeps repeated canonicals as separate entries', () => {
@@ -205,7 +205,7 @@ describe('parseQuestions()', () => {
     const questions = parseQuestions(adventText);
     expect(questions.at(-1)).toEqual({
       id: 'Q_13',
-      pattern: '+millicent +(marriage/engagement/inheritance/money) | +(consent/permission) +(refuse/refused) +(marriage/engagement)',
+      pattern: '+(millicent/her/daughter) +(marriage/engagement/inheritance/money/fortune) | +refuse +(marriage/engagement)',
     });
   });
 });

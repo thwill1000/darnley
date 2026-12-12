@@ -98,8 +98,9 @@ high stone wall, lies the [[green:Orchard]], east a [[green:french window]] into
 the [[green:Colonel's study]], and south the [[green:Tennis court]].
 
 LOC007_COLONELS_STUDY
-The body of [[green:Colonel Darnley]] lies upon a Turkish carpet, a
-[[green:port glass]] beside it. A [[green:tantalus]] of decanters stands on the
+The body of [[green:Colonel Darnley]] lies upon an Afghan rug, a
+[[green:port glass]] spilt over beside it. A [[green:tantalus]] of decanters
+stands on the
 table, and a [[green:letter]] rests upon the writing desk. Mounted on the wall
 there is a [[green:gun rack]] displaying sporting rifles and revolvers.
 A [[green:french window]] in the west wall bears a jagged hole;
@@ -213,8 +214,8 @@ house.
 
 LOC021_STABLES
 The stable block is a handsome structure going gently to seed: loose
-slates on the roof, paint flaking from the doors, but the horses
-inside well-tended enough. One box houses Colonel Darnley's [[green:bay
+slates on the roof, paint flaking from the doors, but the animal
+inside is well enough tended. One box houses Colonel Darnley's [[green:bay
 hunter]], its breath steaming in the cold air. The other half of the building
 has been converted into a garage to hold a large [[green:Daimler]] partially
 covered by a tarpaulin. Tucked into a sheltered doorway, a large
@@ -526,7 +527,7 @@ backing, showing exactly where it once rested.
 
 OBJ232_FRENCH_WINDOW_STUDY
 The french window has a jagged hole where one pane has been broken.
-The glass lies sprinkled across the carpet and the sill. The hole is
+The glass lies sprinkled across the floor and the sill. The hole is
 roughly hand-sized, and the catch is on the inside of the frame. The
 frame is solid mahogany and bears no marks of forcing beyond the
 broken pane.
@@ -683,8 +684,8 @@ stranger visitors than you at this hour.
 OBJ260_DAIMLER
 A large Daimler stands beneath a worn tarpaulin, its wheels and running
 boards just visible where the covering has slipped. A generous layer of dust
-coats what can be seen of the coachwork. Small dark oil stains mark the
-snow beside it.
+coats what can be seen of the coachwork. Old oil drips have darkened the ground
+beside it and bled through the snow.
 
 OBJ261_POLICE_CAR
 A black police saloon with round brass headlamps, wide running boards,
@@ -701,7 +702,7 @@ OBJ263_STONE
 !requires x_shattered_glass
 !provides x_stone new_clue
 A rough lump of grey stone about the size of a golf ball.
-It lies on the carpet among the shards of window glass.
+It lies on the floor among the shards of window glass.
 
 OBJ264_FOOTPRINTS_OH
 The yard between the laundry, the coal store and the pigeon-coop has been

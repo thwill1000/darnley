@@ -182,8 +182,8 @@ truth be told."
 out there in this cold, someone had to."
 
 +(flatfooted/flat/odd) (bootprints/footprints/prints)
-"I remember my nephew playing about in his father's boots when he was small.
-They made flat-footed prints because the boots were too big for him."
+"I remember my nephew stomping about in his father's boots. Flat as pancakes
+the prints were, and a good deal bigger than him."
 
 +hobnailed +(bootprints/prints) boots
 "I don't know whose these are, dear - not something I make a study of."
@@ -360,8 +360,8 @@ of anyone threatening him."
 servants, dear, nor would I expect him to. I couldn't tell you a thing
 about it."
 
-+mellors dismissal warning letter job position colonel
-"Aye, I heard talk of it, dear. The Colonel wasn't a man to give a
++mellors +(dismissal/warning/letter/job/position) colonel
+"Yes, I heard talk of it, dear. The Colonel wasn't a man to give a
 second warning where he'd already given a first, if you follow me.
 Mr. Mellors wouldn't have taken kindly to losing his cottage along
 with his position."

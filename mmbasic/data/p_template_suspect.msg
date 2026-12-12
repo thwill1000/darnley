@@ -297,10 +297,10 @@ daimler car motor saloon garage
 +(motive/reason/would) why murder
 "motive response"
 
-(inheritance/inherit) will estate money (left/leave)
+inheritance will estate money (left/leave)
 "inheritance response"
 
-+mellors dismissal warning letter job position colonel
++mellors +(dismissal/warning/letter/job/position) colonel
 "mellors' dismissal response"
 
 -again marriage (colonel/husband) (sarah/wife) happy get jealous
