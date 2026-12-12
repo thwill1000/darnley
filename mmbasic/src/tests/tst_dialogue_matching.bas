@@ -572,8 +572,17 @@ Sub test_tramp_suspect()
   assert_response("was the tramp the killer", "tramp suspect response")
   assert_response("is the tramp a suspect", "tramp suspect response")
   assert_response("what did the tramp do to the statue", "tramp response")
+
   reset_flags("x_gunrack")
   assert_response("could the tramp have murdered him", "tramp suspect response given gun rack")
+
+  target_suspect("billingsgate")
+  reset_flags("x_gunrack")
+  assert_response("could the tramp have murdered him", "A revolver is missing from the Colonel's own gun rack, sir.", 1)
+
+  ' Without the gun rack clue the ungated answer is used.
+  reset_flags("")
+  assert_response("could the tramp have murdered him", "I should be very surprised, sir.", 1)
 End Sub
 
 Sub test_poacher()
@@ -1370,6 +1379,9 @@ Sub test_inheritance()
   assert_response("What did he leave in his will?", "inheritance response")
   assert_response("Tell me about the will?", "inheritance response")
   assert_response("Who gets his money?", "inheritance response")
+
+  target_suspect("billingsgate")
+  assert_response("who stands to inherit", "There is a will, sir, drawn up through the family's solicitors.", 1)
 End Sub
 
 Sub test_dismissal()

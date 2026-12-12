@@ -134,9 +134,28 @@ describe('answerMatches() against the real accusation questions', () => {
       'millicent inheritance',
       'he wanted millicents money',
       'refused consent to marry millicent',
-      'The Colonel was going to refuse permission to marry'
+      'The Colonel was going to refuse permission to marry',
+      'to marry her for her money',
+      "he'd inherit through Millicent",
+      'he wanted her fortune',
+      'the Colonel would have refused consent to the marriage',
+      'the colonel refusing permission for the engagement',
+      "he would have rejected Millicent's engagement without approval",
+      'So that Millicent inherited',
+      "So that he could get access to Millicent's inheritance",
+      'So that Millicent would be an heiress',
+      'rejected the marriage',
     ]);
-    wrong(13, ['marriage', 'millicent', 'money', 'inheritance', 'consent']);
+
+    wrong(13, [
+      'marriage',
+      'millicent',
+      'money',
+      'inheritance',
+      'consent',
+      'refused',
+      'he disliked the Colonel',
+    ]);
   });
 
   it('an empty answer is wrong for every question', () => {

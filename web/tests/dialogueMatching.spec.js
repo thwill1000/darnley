@@ -384,6 +384,14 @@ describe('verbSay() against the real template/suspect .msg files', () => {
       'Was the tramp the killer',
       'Is the tramp a suspect?',
     ]);
+
+    target('billingsgate');
+    resetFlags('x_gunrack');
+    assertResponse('could the tramp have murdered him', "A revolver is missing from the Colonel's own gun rack, sir.", true);
+
+    // Without the gun rack clue the ungated answer is used.
+    resetFlags('')
+    assertResponse('could the tramp have murdered him', 'I should be very surprised, sir.', true);
   });
 
   it('Were there poachers about?', () => {
@@ -1097,9 +1105,17 @@ describe('verbSay() against the real template/suspect .msg files', () => {
 
   it('Who stands to inherit?', () => {
     all('inheritance response', [
-      'inheritance', 'Who stands to inherit?', 'What happens to the inheritance?', 'Who inherits the estate?',
-      'What did he leave in his will?', 'Tell me about the will?', 'Who gets his money?',
+      'inheritance',
+      'Who stands to inherit?',
+      'What happens to the inheritance?',
+      'Who inherits the estate?',
+      'What did he leave in his will?',
+      'Tell me about the will?',
+      'Who gets his money?',
     ]);
+
+    target('billingsgate');
+    assertResponse("who stands to inherit", "There is a will, sir, drawn up through the family's solicitors.", true);
   });
 
   it('Was Mellors about to be dismissed?', () => {

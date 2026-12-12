@@ -77,17 +77,17 @@ call came in, and I've been minding the gate since. I'll do my duty here as
 long as you need me to."
 
 +(footprints/shoeprints/bootprints/prints) foot boots shoes
-"A proper tangle of them, sir, criss-crossing all directions. I've
-kept everyone off the drive since I arrived, for whatever good that
-will do you now."
+"A proper tangle of them, sir, criss-crossing all directions. I've kept folk
+to the edges of the drive since I arrived, for whatever good that will do you
+now."
 
 horse | +bay +hunter
-"Fine-looking animal, sir. Kept well, from what I can see - not that horses are
-much in my line."
+"I haven't seen the animal, sir - the stables are round the side and I've not
+left the gate."
 
 daimler car motor saloon garage
-"The family's Daimler, sir, under its cover the whole time I've been here -
-hasn't stirred an inch."
+"The Daimler, sir? That'll be round at the stables, I'm told - I've not left
+the gate, so I couldn't say what state it's in."
 
 +police +(car/saloon)
 "That's yours, sir, isn't it? I came up from the village on my bicycle -

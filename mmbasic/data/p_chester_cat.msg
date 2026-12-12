@@ -57,8 +57,8 @@ kind.@
 "Mrrp."
 
 gramophone | (record/records)
-Distant and faint from the house, a record is audible; his ears
-swivel toward it once, then he loses interest entirely.@
+He cannot hear the gramophone from here; his ears swivel at the word, then he
+loses interest entirely.@
 @
 "..."
 

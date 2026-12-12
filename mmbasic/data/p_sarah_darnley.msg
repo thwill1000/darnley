@@ -114,7 +114,7 @@ I'm at a loss about the letter."
 study +(tantalus/brandy/port/drinks) glass colonel
 "Sebastian liked a glass of port when he was out of sorts. After a quarrel he
 would shut himself in the study with the decanter and not be seen again until
-morning, so I took no notice when it stayed shut last night. That's all I can
+morning, so I took no notice when I didn't see him last night. That's all I can
 tell you."
 
 billiards bookcase port (glass/glasses)
@@ -403,7 +403,7 @@ discussed his affairs with me in any detail - I assume I'm provided
 for, as any husband would provide for his wife, but I couldn't tell
 you the terms of it."
 
-+mellors dismissal warning letter job position (colonel/husband)
++mellors +(dismissal/warning/letter/job/position) colonel
 "I heard nothing of any letter. Sebastian didn't discuss the running
 of the estate with me, and Mellors has always struck me as
 perfectly loyal - I can't think what would have prompted it."
@@ -415,8 +415,6 @@ happy enough, in our own way. He was strict, and older than me. I loved him,
 whatever anyone supposes."
 
 +(remarriage/remarry/remarrying/marriage) again
-Her expression cools noticeably.@
-@
 "I can't imagine why you would ask me that, today of all days. I
 haven't the smallest intention of discussing my future, Inspector -
 not while my husband isn't yet in the ground."

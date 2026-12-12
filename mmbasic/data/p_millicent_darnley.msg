@@ -362,12 +362,12 @@ usually why people do dreadful things. Daddy could be difficult
 about money."
 
 (inheritance/inherit) will estate money (left/leave)
-"Must we talk about that? It seems rather ghoulish, with Daddy barely
-- well. I suppose I'll be provided for, as his daughter. I've never
-troubled myself with the particulars and I don't much want to start
-now."
+"Must we talk about that? It seems rather ghoulish, with Daddy barely...
+well. I suppose it comes to me, as his daughter, and I expect Sarah is
+looked after. I've never troubled myself with the particulars and I don't
+much want to start now."
 
-+mellors dismissal warning letter job position (colonel/father)
++mellors +(dismissal/warning/letter/job/position) colonel
 "I only know I told Daddy to get rid of him - I don't know anything
 about a letter. If Daddy did write to him, he never mentioned it to
 me. But I shouldn't be surprised."

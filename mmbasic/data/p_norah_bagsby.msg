@@ -34,12 +34,13 @@ closely."
 revolver
 !requires x_gunrack
 "One gone missing from the study, sir? I only do the grate and the dusting in
-there, I never look in the gun rack."
+there - I never go near the rack, so I couldn't say what's missing."
 
 (revolver/gun) | shoot shooting
-"There's guns in the rack in the master's study, sir - revolvers and rifles. I
-believe Mr. Mellors keeps shotguns too, down at his cottage. I don't go
-near any of them, honest I don't."
+"There's a rack of guns in the master's study, sir - I can't help seeing it
+when I do the grate - revolvers and rifles. I believe Mr. Mellors keeps
+shotguns too, down at his cottage. I don't go near any of them, honest I
+don't."
 
 tramp
 "I never saw no tramp, sir, honest. Mrs. G. sees to the kitchen door
@@ -339,7 +340,7 @@ people. Maybe someone had a grudge, but I couldn't tell you who."
 "Oh, I wouldn't know anything about that, sir. That's solicitor's
 business, not mine."
 
-+mellors dismissal warning letter job position colonel
++mellors +(dismissal/warning/letter/job/position) colonel
 "I did hear something once, sir - Mrs. G. said the Colonel had words
 with him, about poaching or some such. I don't know any more than
 that, honest I don't."
