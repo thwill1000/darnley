@@ -394,6 +394,10 @@ Mr. B."
 "In the study, sir. I haven't been in - I don't think I could look, if
 I'm honest."
 
++who +(found/find/discovered/discover) +(body/colonel/him)
+"Mr. Coniston and Mr. B., sir. Mr. B. told us afterwards. I didn't see it,
+honest."
+
 +where +sarah -(bedroom/room)
 "Mrs. Sarah's in the morning room, sir. I took her a tray earlier."
 

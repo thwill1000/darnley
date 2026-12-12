@@ -347,6 +347,9 @@ straight in as always."
 +(body/colonel) where
 "In the study, so I was told. Nothing to do with me - I keep to the grounds."
 
++who +(found/find/discovered/discover) +(body/colonel/him)
+"The young gentleman and the butler, so I was told. I wasn't there."
+
 +where +(mellors/gamekeeper/you) -cottage
 "Where d'you think? My cottage. Look around you."
 

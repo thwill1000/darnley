@@ -425,6 +425,10 @@ there myself, so you'll have to ask him or the butler for the details."
 "In the study, so I'm told. I haven't been in to look, and I can't say
 I've any wish to."
 
++who +(found/find/discovered/discover) +(body/colonel/him)
+"The young pup and the butler, so I'm told. Billingsgate woke me at midnight
+with the news. I haven't been in to look."
+
 +where +arthur
 "The young pup? In the music room, last I looked, smoking those damned expensive cigarettes."
 

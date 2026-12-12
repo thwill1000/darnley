@@ -343,6 +343,9 @@ inheritance will estate money (left/leave)
 +(body/colonel) where
 "body location response"
 
++who +(found/find/discovered/discover) +(body/colonel/him)
+"who found the body response"
+
 +where +sarah -(bedroom/room)
 "where is sarah response"
 

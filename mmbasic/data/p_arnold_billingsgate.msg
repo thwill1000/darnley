@@ -457,6 +457,11 @@ heard nobody."
 "In the study, sir, upon the rug - just as Mr. Coniston and I found him.
 I understand nothing has been moved since."
 
++who +(found/find/discovered/discover) +(body/colonel/him)
+"Mr. Coniston and myself, sir. He had seen a light under the study door and
+could get no answer, so we went round to the french window. We found the
+Colonel upon the rug."
+
 +where +sarah -(bedroom/room)
 "Mrs. Darnley is in the morning room, sir."
 
