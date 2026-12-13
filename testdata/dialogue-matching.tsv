@@ -1,0 +1,1330 @@
+# Case rows: id, speaker, flags ("<no flags>" or comma-separated), command, mode, expected (tab-separated)
+Good morning.
+greeting-hello	template	<no flags>	hello	exact	greeting response
+greeting-hi	template	<no flags>	hi there	exact	greeting response
+greeting-good-morning	template	<no flags>	good morning	exact	greeting response
+greeting-afternoon	template	<no flags>	afternoon	exact	greeting response
+greeting-evening	template	<no flags>	evening	exact	greeting response
+greeting-warm-greetings	template	<no flags>	warm greetings	exact	greeting response
+time-word-morning	template	<no flags>	Did you see anything this morning?	exact	unhandled question response
+time-word-afternoon	template	<no flags>	Did you see anything this afternoon?	exact	unhandled question response
+time-word-evening	template	<no flags>	Did you see anything this evening?	exact	unhandled question response
+
+Who are you? / What's your name?
+who-are-you	template	<no flags>	who are you	exact	who are you response
+who-are-you-question	template	<no flags>	Who are you?	exact	who are you response
+your-name	template	<no flags>	what's your name	exact	who are you response
+what-is-your-name	template	<no flags>	what is your name	exact	who are you response
+what-are-you-called	template	<no flags>	what are you called	exact	who are you response
+what-do-they-call-you	template	<no flags>	what do they call you	exact	who are you response
+arthur-who-are-you	arthur	<no flags>	who are you	prefix	Arthur Coniston, old boy
+arthur-your-name	arthur	<no flags>	what's your name	prefix	Arthur Coniston, old boy
+
+Who am I? / What's my name?
+who-am-i	template	<no flags>	who am I	exact	who am i response
+who-am-i-question	template	<no flags>	Who am I?	exact	who am i response
+do-you-know-who-i-am	template	<no flags>	do you know who I am	exact	who am i response
+my-name	template	<no flags>	what's my name	exact	who am i response
+what-is-my-name	template	<no flags>	what is my name	exact	who am i response
+do-you-know-my-name	template	<no flags>	do you know my name	exact	who am i response
+arthur-who-am-i	arthur	<no flags>	who am I	prefix	The chap they sent to sort this out
+arthur-my-name	arthur	<no flags>	what's my name	prefix	The chap they sent to sort this out
+
+Bit cold isn't it?
+weather-when-snow	template	<no flags>	When did it snow?	exact	weather response
+weather-snow-start	template	<no flags>	When did the snow start?	exact	weather response
+weather-snow-end	template	<no flags>	When did the snow end?	exact	weather response
+weather-snow-begin	template	<no flags>	When did the snow begin?	exact	weather response
+weather-snow-finish	template	<no flags>	When did the snow finish?	exact	weather response
+weather-start-snowing	template	<no flags>	When did it start snowing?	exact	weather response
+weather-stop-snowing	template	<no flags>	When did it stop snowing?	exact	weather response
+weather-time-snow	template	<no flags>	What time did it snow?	exact	weather response
+weather-time-start	template	<no flags>	What time did the snow start?	exact	weather response
+weather-yesterday	template	<no flags>	Did it snow yesterday?	exact	weather response
+weather-last-night	template	<no flags>	Did it snow last night?	exact	weather response
+weather-yesterday-evening	template	<no flags>	Did it snow yesterday evening?	exact	weather response
+weather-yesterday-afternoon	template	<no flags>	Did it snow yesterday afternoon?	exact	weather response
+weather-suspicious-snow	template	<no flags>	Did you see anything suspicious in the snow last night?	exact	weather response
+weather-cold-today	template	<no flags>	it's cold today	exact	weather response
+weather-bit-cold	template	<no flags>	bit cold isn't it	exact	weather response
+weather-dreadful	template	<no flags>	what dreadful weather	exact	weather response
+weather-all-snow	template	<no flags>	all this snow	exact	weather response
+weather-freezing	template	<no flags>	freezing cold out there	exact	weather response
+weather-some-weather	template	<no flags>	some weather we're having	exact	weather response
+weather-arthur	arthur	<no flags>	When did it snow?	prefix	Beastly cold, isn't it. It started coming down
+weather-sarah	sarah	<no flags>	When did it snow?	prefix	Dreadfully cold. It snowed heavily from about the middle of the afternoon
+weather-millicent	millicent	<no flags>	When did it snow?	prefix	Isn't it awful? It began snowing soon after Arthur and I came in
+weather-redvers	redvers	<no flags>	When did it snow?	prefix	Damnable. It was coming down when I arrived
+weather-billingsgate	billingsgate	<no flags>	When did it snow?	prefix	Bitter, sir, quite bitter. It began to snow a little after 3:00 pm
+weather-goodbody	goodbody	<no flags>	W;hen did it snow?	prefix	Cold enough to freeze the milk, dear. It came down thick
+weather-bagsby	bagsby	<no flags>	When did it snow?	prefix	Ever so cold, sir. It snowed ever so hard
+weather-mellors	mellors	<no flags>	When did it snow?	prefix	Cold. Came on about three yesterday
+weather-constable	constable	<no flags>	When did it snow?	prefix	Bitter, sir. It was lying thick
+
+What happened last night?
+events-last-night	template	<no flags>	tell me about last night	exact	events response
+events-happened-last-night	template	<no flags>	what happened last night	exact	events response
+events-yesterday	template	<no flags>	describe what happened yesterday	exact	events response
+events-walk-through	template	<no flags>	walk me through the events of that night	exact	events response
+events-murder	template	<no flags>	run me through the events of the murder	exact	events response
+events-see-anything	template	<no flags>	Did you see anything last night?	exact	events response
+events-redvers	template	<no flags>	Redvers what happened	exact	events response
+
+Why are you here?
+why-here	template	<no flags>	why are you here	exact	why here response
+why-visiting	template	<no flags>	why are you visiting	exact	why here response
+what-brings-you-here	template	<no flags>	what brings you here	exact	why here response
+why-here-arthur	arthur	<no flags>	why are you here	prefix	I was down for the weekend to ask the old boy
+why-here-redvers	redvers	<no flags>	why are you here	prefix	Business. Damned inconvenient business
+why-here-redvers-newspaper	redvers	x_newspaper	why are you here	prefix	Business. Damned inconvenient business
+
+What were you doing at the time of the murder?
+alibi	template	<no flags>	alibi	exact	alibi response
+alibi-whats-your-alibi	template	<no flags>	What's your alibi?	exact	alibi response
+alibi-give-me	template	<no flags>	Give me your alibi	exact	alibi response
+alibi-do-you-have	template	<no flags>	Do you have an alibi?	exact	alibi response
+alibi-what-can-you-give	template	<no flags>	What alibi can you give me?	exact	alibi response
+alibi-what-were-you-doing	template	<no flags>	What were you doing at the time of the murder?	exact	alibi response
+alibi-where-were-you	template	<no flags>	Where were you at the time of the murder?	exact	alibi response
+alibi-yesterday-evening	template	<no flags>	What did you do yesterday evening?	exact	alibi response
+alibi-1030	template	<no flags>	Where were you at 10:30?	exact	alibi response
+alibi-sleep-well	template	<no flags>	Did you sleep well?	exact	alibi response
+alibi-last-night	template	<no flags>	Where were you last night?	exact	alibi response
+alibi-yesterday-evening-where	template	<no flags>	Where were you yesterday evening?	exact	alibi response
+alibi-bedtime	template	<no flags>	When did you go to bed?	exact	alibi response
+alibi-billingsgate	billingsgate	<no flags>	Where were you at 10:30?	prefix	I was with Mrs. Goodbody and young Norah, in the kitchen
+alibi-goodbody	goodbody	<no flags>	Where were you at the time of the murder?	prefix	We was all three together
+
+Can anyone confirm your alibi?
+alibi-confirm	template	<no flags>	Can anyone confirm your alibi?	exact	alibi confirm response
+alibi-witness-time	template	<no flags>	Did anyone see you at 11:30?	exact	alibi confirm response
+alibi-corroborate	template	<no flags>	Can anyone corroborate that?	exact	alibi confirm response
+alibi-witness	template	<no flags>	Is there a witness to confirm it?	exact	alibi confirm response
+alibi-alone	template	<no flags>	Were you alone the whole time?	exact	alibi confirm response
+
+Where did Redvers sleep?
+redvers-sleep	template	<no flags>	Where did Redvers sleep?	exact	redvers sleeping response
+redvers-staying	template	<no flags>	Where is Slingsby staying?	exact	redvers sleeping response
+redvers-sleep-well	template	<no flags>	Did Redvers sleep well?	exact	redvers sleeping response
+redvers-sleep-redvers	redvers	<no flags>	Where did Redvers sleep?	prefix	The servants' quarters, damn it.
+redvers-sleep-billingsgate	billingsgate	<no flags>	Where did Redvers sleep?	prefix	In the servants' quarters, sir
+redvers-sleep-goodbody	goodbody	<no flags>	Where did Redvers sleep?	prefix	In our room, dear
+redvers-sleep-bagsby	bagsby	<no flags>	Where did Redvers sleep?	prefix	In our room, sir.
+redvers-sleep-sarah	sarah	<no flags>	Where did Redvers sleep?	prefix	In the servants' quarters, I'm afraid.
+redvers-sleep-millicent	millicent	<no flags>	Where did Redvers sleep?	prefix	The servants' quarters, I think
+redvers-sleep-arthur	arthur	<no flags>	Where did Redvers sleep?	prefix	The servants' quarters, poor chap.
+
+Where did Arthur sleep?
+arthur-sleep	template	<no flags>	Where did Arthur sleep?	exact	arthur sleeping response
+arthur-staying	template	<no flags>	Where is Coniston staying?	exact	arthur sleeping response
+arthur-sleep-arthur	arthur	<no flags>	Where did Arthur sleep?	prefix	The east guest room, old boy.
+arthur-sleep-redvers	redvers	<no flags>	Where did Arthur sleep?	prefix	The young pup has the east guest room.
+arthur-sleep-billingsgate	billingsgate	<no flags>	Where did Arthur sleep?	prefix	Mr. Coniston has the east guest room, sir.
+arthur-sleep-goodbody	goodbody	<no flags>	Where did Arthur sleep?	prefix	In the east guest room, dear
+arthur-sleep-bagsby	bagsby	<no flags>	Where did Arthur sleep?	prefix	In the east guest room, sir.
+arthur-sleep-sarah	sarah	<no flags>	Where did Arthur sleep?	prefix	In the east guest room, I believe.
+arthur-sleep-millicent	millicent	<no flags>	Where did Arthur sleep?	prefix	In the east guest room - the blue one.
+where-did-you-sleep	template	<no flags>	Where did you sleep?	exact	alibi response
+arthur-music-room	template	<no flags>	Was Arthur in the music room?	exact	arthur response
+
+Tell me about these slippers.
+slippers-ask	template	<no flags>	ask about slippers	exact	slippers response
+slippers-whose	template	<no flags>	whose slippers are these	exact	slippers response
+slippers-tell	template	<no flags>	tell me about the slippers	exact	slippers response
+slippers-know	template	<no flags>	what do you know about the slippers	exact	slippers response
+
+Whose boots are these?
+boots-ask	template	<no flags>	ask about the boots	exact	boots response
+boots-belong	template	<no flags>	who do these boots belong to	exact	boots response
+boots-muddy	template	<no flags>	tell me about the muddy boots	exact	boots response
+boots-whose	template	<no flags>	whose boots are these	exact	boots response
+boots-who-owns	template	<no flags>	Who owns the muddy boots?	exact	boots response
+
+Whose boots are these?
+boots-size	template	<no flags>	What size are the muddy boots?	exact	boots size response
+
+Whose knife is this?
+knife-ask	template	<no flags>	ask about the knife	exact	knife response
+knife-kitchen	template	<no flags>	what about the kitchen knife	exact	knife response
+knife-bloody	template	<no flags>	tell me about the bloody knife	exact	knife response
+knife-whose	template	<no flags>	whose knife is this	exact	knife response
+
+Who smokes cigarettes?
+smoking-cheroot	template	<no flags>	cheroot	exact	smoking response
+smoking-cigar	template	<no flags>	cigar	exact	smoking response
+smoking-cigarette	template	<no flags>	cigarette	exact	smoking response
+smoking-smoking	template	<no flags>	smoking	exact	smoking response
+smoking-smokes	template	<no flags>	smokes	exact	smoking response
+smoking-do-you	template	<no flags>	Do you smoke cigarettes?	exact	smoking response
+smoking-see	template	<no flags>	Did you see anyone smoking by the pond?	exact	smoking response
+smoking-who-cigar	template	<no flags>	Who smokes a cigar?	exact	smoking response
+smoking-who-cheroots	template	<no flags>	Who smokes cheroots?	exact	smoking response
+smoking-family	template	<no flags>	Who in the family smoked?	exact	smoking response
+smoking-do-you-smoke	template	<no flags>	Do you smoke?	exact	smoking response
+smoking-does-he	template	<no flags>	Does he smoke?	exact	smoking response
+
+What guns are there in the house?
+guns-revolver	template	<no flags>	revolver	exact	guns in the house response
+guns-pistol	template	<no flags>	pistol	exact	guns in the house response
+guns-about-revolver	template	<no flags>	Tell me about the revolver	exact	guns in the house response
+guns-whose-revolver	template	<no flags>	Whose revolver is this?	exact	guns in the house response
+guns-recognise	template	<no flags>	Do you recognise this revolver?	exact	guns in the house response
+guns-what-guns	template	<no flags>	What guns are there in the house?	exact	guns in the house response
+guns-shotgun	template	<no flags>	Does anyone own a shotgun?	exact	guns in the house response
+guns-rifles	template	<no flags>	Are there any rifles here?	exact	guns in the house response
+guns-shoot	template	<no flags>	Do you shoot?	exact	guns in the house response
+
+What do you know about this revolver I found in the pond?
+pond-revolver	template	x_revolver	revolver	exact	revolver response given pond revolver
+pond-revolver-full	template	x_revolver	What do you know about this revolver I found in the pond?	exact	revolver response given pond revolver
+pond-guns	template	x_revolver	What guns are there in the house?	exact	guns in the house response
+
+What do you know about the missing revolver?
+gunrack-revolver	template	x_gunrack	revolver	exact	revolver response given gun rack
+gunrack-missing	template	x_gunrack	What do you know about the missing revolver?	exact	revolver response given gun rack
+gunrack-guns	template	x_gunrack	What guns are there in the house?	exact	guns in the house response
+
+What do you know about the revolver? (after revolver and gun rack examined)
+both-revolver	template	x_revolver,x_gunrack	revolver	exact	revolver response given pond revolver and gun rack
+both-pond-revolver	template	x_revolver,x_gunrack	What do you know about this revolver I found in the pond?	exact	revolver response given pond revolver and gun rack
+both-missing-revolver	template	x_revolver,x_gunrack	What do you know about the missing revolver?	exact	revolver response given pond revolver and gun rack
+both-guns	template	x_revolver,x_gunrack	What guns are there in the house?	exact	guns in the house response
+
+Who was the tramp?
+tramp-who	template	<no flags>	Who was the tramp?	exact	tramp response
+tramp-beggar	template	<no flags>	Tell me about the beggar	exact	tramp response
+tramp-vagrant	template	<no flags>	Was there a vagrant here?	exact	tramp response
+tramp-statue	template	<no flags>	What did the tramp do to the statue?	exact	tramp response
+tramp-statue-gunrack	template	x_gunrack	What did the tramp do to the statue?	exact	tramp response
+
+Could the tramp have murdered him?
+tramp-suspect	template	<no flags>	Could the tramp have murdered him?	exact	tramp suspect response
+tramp-killer	template	<no flags>	Was the tramp the killer	exact	tramp suspect response
+tramp-a-suspect	template	<no flags>	Is the tramp a suspect?	exact	tramp suspect response
+tramp-suspect-gunrack	template	x_gunrack	Could the tramp have murdered him?	exact	tramp suspect response given gun rack
+tramp-killer-gunrack	template	x_gunrack	Was the tramp the killer	exact	tramp suspect response given gun rack
+tramp-a-suspect-gunrack	template	x_gunrack	Is the tramp a suspect?	exact	tramp suspect response given gun rack
+tramp-billingsgate-gunrack	billingsgate	x_gunrack	could the tramp have murdered him	prefix	A revolver is missing from the Colonel's own gun rack, sir.
+tramp-billingsgate-no-gunrack	billingsgate	<no flags>	could the tramp have murdered him	prefix	I should be very surprised, sir.
+
+Were there poachers about?
+poachers-noun	template	<no flags>	poachers	exact	poachers response
+poachers-poaching	template	<no flags>	poaching	exact	poachers response
+poachers-singular	template	<no flags>	Was it a poacher?	exact	poachers response
+poachers-question	template	<no flags>	Were there poachers about?	exact	poachers response
+poachers-mellors	mellors	<no flags>	Were there poachers about?	prefix	Not this weather
+poachers-millicent	millicent	<no flags>	Were there poachers about?	prefix	I assumed the first bang was a poacher
+
+What happened to the missing statue?
+missing-statue-ask	template	<no flags>	ask about the missing statue	exact	missing statue response
+missing-statue-what	template	<no flags>	what happened to the missing statue	exact	missing statue response
+missing-statue-gone	template	<no flags>	tell me about the statue that's gone	exact	missing statue response
+missing-statue-fourth	template	<no flags>	where's the fourth statue	exact	missing statue response
+
+Tell me about the marble statues
+statues-plural	template	<no flags>	statues	exact	statues response
+statues-singular	template	<no flags>	statue	exact	statues response
+statues-tell	template	<no flags>	Tell me about the marble statues	exact	statues response
+statues-maker	template	<no flags>	Who made the statues round the pond?	exact	statues response
+statues-billingsgate	billingsgate	<no flags>	tell me about the statues	prefix	The Four Seasons, sir - Italian marble
+statues-sarah	sarah	<no flags>	tell me about the statues	prefix	Italian marble - the Four Seasons
+statues-mellors	mellors	<no flags>	tell me about the statues	prefix	Four of 'em round the pond
+statues-bagsby	bagsby	<no flags>	tell me about the statues	prefix	I don't go near them, sir
+
+Was anyone playing the gramophone?
+gramophone-ask	template	<no flags>	ask about the gramophone	exact	gramophone response
+gramophone-what	template	<no flags>	what about the gramophone	exact	gramophone response
+gramophone-tell	template	<no flags>	tell me about the gramophone	exact	gramophone response
+gramophone-playing	template	<no flags>	was anyone playing the gramophone	exact	gramophone response
+gramophone-morning-room	template	<no flags>	Tell me about the gramophone in the morning room	exact	gramophone response
+gramophone-misspelled	template	<no flags>	tell me about the gramaphone	exact	gramophone response
+gramophone-misspelled-short	template	<no flags>	gramaphone	exact	gramophone response
+gramophone-misspelled-record	template	<no flags>	that gramaphone record	exact	gramophone response
+
+Was the piano being played last night?
+piano-ask	template	<no flags>	ask about the piano	exact	piano response
+piano-who	template	<no flags>	who was playing the piano	exact	piano response
+piano-tell	template	<no flags>	tell me about the piano	exact	piano response
+piano-last-night	template	<no flags>	was the piano being played last night	exact	piano response
+
+Who owns these lady's shoes?
+ladys-shoes-ask	template	<no flags>	ask about the ladys shoes	exact	ladys shoes response
+ladys-shoes-womens	template	<no flags>	whose womens shoes are these	exact	ladys shoes response
+ladys-shoes-woman	template	<no flags>	tell me about the woman's shoes	exact	ladys shoes response
+ladys-shoes-owns	template	<no flags>	who owns these lady's shoes	exact	ladys shoes response
+
+Did you read the newspaper? (before the newspaper is found)
+newspaper-ask	template	<no flags>	ask about the newspaper	exact	newspaper response
+newspaper-what	template	<no flags>	what about the newspaper	exact	newspaper response
+newspaper-tell	template	<no flags>	tell me about the newspaper	exact	newspaper response
+newspaper-read	template	<no flags>	did you read the newspaper	exact	newspaper response
+newspaper-redvers	redvers	<no flags>	did you read the newspaper	prefix	Can't say I've had much leisure for reading
+newspaper-arthur	arthur	<no flags>	did you read the newspaper	prefix	Can't say I get much further than the sporting pages
+newspaper-sarah	sarah	<no flags>	did you read the newspaper	prefix	I really couldn't say - Sebastian read the paper over breakfast, not I.
+
+Did you read the newspaper? (after the newspaper is found)
+newspaper-found-ask	template	x_newspaper	ask about the newspaper	exact	newspaper response given newspaper found
+newspaper-found-what	template	x_newspaper	what about the newspaper	exact	newspaper response given newspaper found
+newspaper-found-tell	template	x_newspaper	tell me about the newspaper	exact	newspaper response given newspaper found
+newspaper-found-read	template	x_newspaper	did you read the newspaper	exact	newspaper response given newspaper found
+newspaper-found-redvers	redvers	x_newspaper	did you read the newspaper	prefix	He stiffens slightly
+newspaper-found-arthur	arthur	x_newspaper	did you read the newspaper	prefix	I heard that old Slingsby had plunged into mining shares
+newspaper-found-sarah	sarah	x_newspaper	did you read the newspaper	prefix	She hesitates, choosing her words
+
+What do you know about the letter on the Colonel's desk?
+letter-ask	template	<no flags>	ask about the letter	exact	letter response
+letter-unfinished	template	<no flags>	what about the unfinished letter	exact	letter response
+letter-desk	template	<no flags>	tell me about the letter on the desk	exact	letter response
+letter-addressed	template	<no flags>	who was the letter addressed to	exact	letter response
+
+Who had the keys to the study?
+keys-short	template	<no flags>	keys	exact	key response
+keys-who	template	<no flags>	who had the keys to the study	exact	key response
+keys-billingsgate	template	<no flags>	did billingsgate have keys	exact	key response
+keys-lock	template	<no flags>	whose key was in the lock	exact	key response
+keys-study-locked	template	<no flags>	how was the study locked	exact	locked study response
+keys-billingsgate-answer	billingsgate	<no flags>	tell me about the keys	prefix	The Colonel kept the study keys on his person, sir
+keys-arthur-answer	arthur	<no flags>	tell me about the keys	prefix	Billingsgate has a set of his own
+
+Who dropped this handkerchief?
+handkerchief-ask	template	<no flags>	ask about the handkerchief	exact	handkerchief response
+handkerchief-whose	template	<no flags>	whose handkerchief is this	exact	handkerchief response
+handkerchief-tell	template	<no flags>	tell me about the handkerchief	exact	handkerchief response
+handkerchief-dropped	template	<no flags>	who dropped this handkerchief	exact	handkerchief response
+handkerchief-hankerchief	template	<no flags>	who dropped this hankerchief	exact	handkerchief response
+handkerchief-hanky	template	<no flags>	who dropped this hanky	exact	handkerchief response
+handkerchief-plural	template	<no flags>	who dropped these handkerchiefs	exact	handkerchief response
+handkerchief-hankerchiefs	template	<no flags>	who dropped these hankerchiefs	exact	handkerchief response
+handkerchief-hankys	template	<no flags>	who dropped these hankys	exact	handkerchief response
+handkerchief-only-hankie	template	x_handkerchief	whose handkerchief is this	exact	handkerchief response
+handkerchief-only-perfume	template	x_perfume	whose handkerchief is this	exact	handkerchief response
+handkerchief-both	template	x_handkerchief,x_perfume	whose handkerchief is this	exact	handkerchief response given handkerchief and perfume
+handkerchief-sarah-none	sarah	<no flags>	whose handkerchief is this	prefix	You found it in the summer house?
+handkerchief-sarah-hankie	sarah	x_handkerchief	whose handkerchief is this	prefix	You found it in the summer house?
+handkerchief-sarah-perfume	sarah	x_perfume	whose handkerchief is this	prefix	You found it in the summer house?
+handkerchief-sarah-both	sarah	x_handkerchief,x_perfume	whose handkerchief is this	prefix	She does not answer at once
+
+Tell me about the perfume.
+perfume-template	template	<no flags>	perfume	exact	perfume response
+perfume-scent	template	<no flags>	scent	exact	perfume response
+perfume-tell	template	<no flags>	Tell me about the perfume	exact	perfume response
+perfume-whose-scent	template	<no flags>	Whose scent is this?	exact	perfume response
+perfume-bottle	template	<no flags>	What about the perfume bottle on the dressing table?	exact	perfume response
+perfume-only-hankie	template	x_handkerchief	Tell me about the perfume	exact	perfume response
+perfume-only-perfume	template	x_perfume	Tell me about the perfume	exact	perfume response
+perfume-sarah	sarah	<no flags>	tell me about the perfume	prefix	That is mine, Inspector.
+perfume-millicent	millicent	<no flags>	tell me about the perfume	prefix	I don't go into that room
+perfume-bagsby	bagsby	<no flags>	tell me about the perfume	prefix	I dust that table, sir
+perfume-goodbody	goodbody	<no flags>	tell me about the perfume	prefix	Upstairs business, dear.
+perfume-billingsgate	billingsgate	<no flags>	tell me about the perfume	prefix	The ladies' toilet articles
+perfume-arthur	arthur	<no flags>	tell me about the perfume	prefix	Scent, old boy?
+perfume-redvers	redvers	<no flags>	tell me about the perfume	prefix	Scent? I've no use for it
+perfume-mellors	mellors	<no flags>	tell me about the perfume	prefix	Do I look like I'd know anything about scent?
+perfume-chester	chester	<no flags>	tell me about the perfume	prefix	The cat sniffs the air
+perfume-constable	constable	<no flags>	tell me about the perfume	prefix	Not much I can say to that
+
+Tell me about the perfume. (once the perfume and handkerchief are found)
+perfume-found	template	x_handkerchief,x_perfume	perfume	exact	perfume response given handkerchief and perfume
+perfume-found-scent	template	x_handkerchief,x_perfume	scent	exact	perfume response given handkerchief and perfume
+perfume-found-whose-scent	template	x_handkerchief,x_perfume	Whose scent is this?	exact	perfume response given handkerchief and perfume
+perfume-found-sarah	sarah	x_handkerchief,x_perfume	tell me about the perfume	prefix	It is my scent, yes.
+perfume-found-millicent	millicent	x_handkerchief,x_perfume	tell me about the perfume	prefix	I couldn't swear that a handkerchief smelt
+perfume-found-bagsby	bagsby	x_handkerchief,x_perfume	tell me about the perfume	prefix	It's Mrs. Sarah's, sir
+perfume-found-goodbody	goodbody	x_handkerchief,x_perfume	tell me about the perfume	prefix	Scent, dear?
+perfume-found-billingsgate	billingsgate	x_handkerchief,x_perfume	tell me about the perfume	prefix	It is not my place to comment on the ladies' toilet articles
+perfume-found-arthur	arthur	x_handkerchief,x_perfume	tell me about the perfume	prefix	Same scent, you say?
+perfume-found-redvers	redvers	x_handkerchief,x_perfume	tell me about the perfume	prefix	Same scent? Damned if I could tell you.
+perfume-found-mellors	mellors	x_handkerchief,x_perfume	tell me about the perfume	prefix	Don't know anything about scent
+
+What did you think of Colonel Darnley?
+opinion-colonel-short	template	<no flags>	colonel	exact	colonel darnley opinion response
+opinion-sebastian	template	<no flags>	sebastian	exact	colonel darnley opinion response
+opinion-mr-darnley	template	<no flags>	Mr. Darnley	exact	colonel darnley opinion response
+opinion-darnley	template	<no flags>	darnley	exact	colonel darnley opinion response
+opinion-colonel-question	template	<no flags>	What did you think of Colonel Darnley?	exact	colonel darnley opinion response
+opinion-colonel-like	template	<no flags>	What was the Colonel like	exact	colonel darnley opinion response
+opinion-colonel-tell	template	<no flags>	Tell me about Colonel Darnley	exact	colonel darnley opinion response
+opinion-sebastian-make	template	<no flags>	What did you make of Sebastian Darnley	exact	colonel darnley opinion response
+opinion-victim	template	<no flags>	What was the victim like?	exact	colonel darnley opinion response
+opinion-father	millicent	<no flags>	What did you think of your father?	prefix	Daddy was a tyrant
+opinion-husband	sarah	<no flags>	What did you think of your husband?	prefix	He was somewhat strict
+
+What do you think of Sarah Darnley?
+sarah-name	template	<no flags>	sarah	exact	sarah response
+sarah-full-name	template	<no flags>	sarah darnley	exact	sarah response
+sarah-mrs	template	<no flags>	Mrs. Darnley	exact	sarah response
+sarah-think	template	<no flags>	what do you think of sarah	exact	sarah response
+sarah-make	template	<no flags>	what do you make of sarah	exact	sarah response
+sarah-tell	template	<no flags>	tell me about sarah	exact	sarah response
+sarah-like	template	<no flags>	what's sarah like	exact	sarah response
+sarah-impression	template	<no flags>	your impression of sarah	exact	sarah response
+sarah-get-on	template	<no flags>	how do you get on with sarah	exact	sarah response
+sarah-question	template	<no flags>	What do you think of Sarah Darnley?	exact	sarah response
+sarah-mother	millicent	<no flags>	What do you think of your mother?	prefix	We got on well enough
+
+What do you think of Millicent Darnley?
+millicent-name	template	<no flags>	millicent	exact	millicent response
+millicent-full-name	template	<no flags>	millicent darnley	exact	millicent response
+millicent-miss	template	<no flags>	Miss Darnley	exact	millicent response
+millicent-think	template	<no flags>	what do you think of millicent	exact	millicent response
+millicent-make	template	<no flags>	what do you make of millicent	exact	millicent response
+millicent-tell	template	<no flags>	tell me about millicent	exact	millicent response
+millicent-like	template	<no flags>	what's millicent like	exact	millicent response
+millicent-impression	template	<no flags>	your impression of millicent	exact	millicent response
+millicent-get-on	template	<no flags>	how do you get on with millicent	exact	millicent response
+millicent-question	template	<no flags>	What do you think of Millicent Darnley?	exact	millicent response
+millicent-daughter	sarah	<no flags>	What do you think of your daughter?	prefix	Her father spoiled her
+
+What do you think of Arthur Coniston?
+arthur-opinion-think	template	<no flags>	what do you think of arthur coniston	exact	arthur response
+arthur-opinion-make	template	<no flags>	what do you make of arthur coniston	exact	arthur response
+arthur-opinion-tell	template	<no flags>	tell me about arthur coniston	exact	arthur response
+arthur-opinion-like	template	<no flags>	what's arthur coniston like	exact	arthur response
+arthur-opinion-impression	template	<no flags>	your impression of arthur coniston	exact	arthur response
+arthur-opinion-get-on	template	<no flags>	how do you get on with arthur coniston	exact	arthur response
+
+What do you think of Sir Redvers Slingsby?
+redvers-opinion-think	template	<no flags>	what do you think of redvers slingsby	exact	redvers response
+redvers-opinion-make	template	<no flags>	what do you make of redvers slingsby	exact	redvers response
+redvers-opinion-tell	template	<no flags>	tell me about redvers slingsby	exact	redvers response
+redvers-opinion-like	template	<no flags>	what's redvers slingsby like	exact	redvers response
+redvers-opinion-impression	template	<no flags>	your impression of redvers slingsby	exact	redvers response
+redvers-opinion-get-on	template	<no flags>	how do you get on with redvers slingsby	exact	redvers response
+millicent-opinion-redvers	millicent	<no flags>	Millicent, what do you think about sir redvers?	exact	I didn't know him before last night.
+
+What do you think of Arnold Billingsgate?
+billingsgate-opinion-think	template	<no flags>	what do you think of arnold billingsgate	exact	arnold response
+billingsgate-opinion-make	template	<no flags>	what do you make of arnold billingsgate	exact	arnold response
+billingsgate-opinion-tell	template	<no flags>	tell me about arnold billingsgate	exact	arnold response
+billingsgate-opinion-like	template	<no flags>	what's arnold billingsgate like	exact	arnold response
+billingsgate-opinion-impression	template	<no flags>	your impression of arnold billingsgate	exact	arnold response
+billingsgate-opinion-get-on	template	<no flags>	how do you get on with arnold billingsgate	exact	arnold response
+
+What do you think of Mildred Goodbody?
+goodbody-opinion-think	template	<no flags>	what do you think of mildred goodbody	exact	mildred response
+goodbody-opinion-make	template	<no flags>	what do you make of mildred goodbody	exact	mildred response
+goodbody-opinion-tell	template	<no flags>	tell me about mildred goodbody	exact	mildred response
+goodbody-opinion-like	template	<no flags>	what's mildred goodbody like	exact	mildred response
+goodbody-opinion-impression	template	<no flags>	your impression of mildred goodbody	exact	mildred response
+goodbody-opinion-get-on	template	<no flags>	how do you get on with mildred goodbody	exact	mildred response
+
+What do you think of Norah Bagsby?
+bagsby-opinion-think	template	<no flags>	what do you think of norah bagsby	exact	norah response
+bagsby-opinion-make	template	<no flags>	what do you make of norah bagsby	exact	norah response
+bagsby-opinion-tell	template	<no flags>	tell me about norah bagsby	exact	norah response
+bagsby-opinion-like	template	<no flags>	what's norah bagsby like	exact	norah response
+bagsby-opinion-impression	template	<no flags>	your impression of norah bagsby	exact	norah response
+bagsby-opinion-get-on	template	<no flags>	how do you get on with norah bagsby	exact	norah response
+
+What do you think of Ronald Mellors?
+mellors-opinion-think	template	<no flags>	what do you think of ronald mellors	exact	mellors response
+mellors-opinion-make	template	<no flags>	what do you make of ronald mellors	exact	mellors response
+mellors-opinion-tell	template	<no flags>	tell me about ronald mellors	exact	mellors response
+mellors-opinion-like	template	<no flags>	what's ronald mellors like	exact	mellors response
+mellors-opinion-impression	template	<no flags>	your impression of ronald mellors	exact	mellors response
+mellors-opinion-get-on	template	<no flags>	how do you get on with ronald mellors	exact	mellors response
+
+What did the Colonel think of Arthur?
+colonel-arthur-opinion	template	<no flags>	What did the Colonel think of Arthur?	exact	colonel opinion of arthur response
+colonel-arthur-like	template	<no flags>	Did Mr Darnley like Arthur?	exact	colonel opinion of arthur response
+colonel-arthur-opinion-coniston	template	<no flags>	What was the Colonel's opinion of Arthur Coniston?	exact	colonel opinion of arthur response
+colonel-arthur-approve	template	<no flags>	Did Sebastian approve of Arthur?	exact	colonel opinion of arthur response
+colonel-arthur-impression	template	<no flags>	What was Darnley's impression of Arthur?	exact	colonel opinion of arthur response
+colonel-arthur-trust	template	<no flags>	Did the deceased trust Arthur?	exact	colonel opinion of arthur response
+colonel-arthur-marry	template	<no flags>	Did the Colonel approve of Arthur marrying Millicent?	exact	colonel opinion of arthur response
+colonel-arthur-get-along	template	<no flags>	Did the Colonel and Arthur get along?	exact	colonel opinion of arthur response
+colonel-arthur-friends	template	<no flags>	Were the Colonel and Arthur friends?	exact	colonel opinion of arthur response
+colonel-arthur-friendly	template	<no flags>	Were the Colonel and Arthur friendly?	exact	colonel opinion of arthur response
+colonel-arthur-sarah	sarah	<no flags>	What did the Colonel think of Arthur?	prefix	I couldn't tell you what Sebastian thought of him
+colonel-arthur-millicent	millicent	<no flags>	What did the Colonel think of Arthur?	prefix	He must have thought well enough of him
+colonel-arthur-redvers	redvers	<no flags>	What did the Colonel think of Arthur?	prefix	No idea. Darnley never mentioned the fellow
+colonel-arthur-billingsgate	billingsgate	<no flags>	What did the Colonel think of Arthur?	prefix	It is not my place to say what the master thought
+colonel-arthur-goodbody	goodbody	<no flags>	What did the Colonel think of Arthur?	prefix	He can't have thought badly of him, dear
+colonel-arthur-bagsby	bagsby	<no flags>	What did the Colonel think of Arthur?	prefix	He must've liked him, sir
+colonel-arthur-mellors	mellors	<no flags>	What did the Colonel think of Arthur?	prefix	Never saw the two of them together.
+colonel-arthur-constable	constable	<no flags>	What did the Colonel think of Arthur?	prefix	Never met the Colonel, sir
+colonel-arthur-chester	chester	<no flags>	What did the Colonel think of Arthur?	prefix	The cat's ears flick at the question
+colonel-arthur-arthur	arthur	<no flags>	What did the Colonel think of Arthur?	prefix	Decent old buffer.
+colonel-arthur-you	arthur	<no flags>	What did the Colonel think of you?	prefix	Decent old buffer.
+
+Tell me about the ginger cat.
+ginger-cat	template	<no flags>	cat	exact	chester cat response
+ginger-cat-tell	template	<no flags>	Tell me about the ginger cat	exact	chester cat response
+
+What do you think of the Police Constable?
+police-constable-think	template	<no flags>	What do you think of the police constable?	exact	police constable response
+police-constable-make	template	<no flags>	What do you make of the officer at the gate?	exact	police constable response
+police-constable-pegg	template	<no flags>	What do you think of Pegg?	exact	police constable response
+police-constable-tell	template	<no flags>	Tell me about the constable.	exact	police constable response
+police-constable-policeman	template	<no flags>	What's the policeman like?	exact	police constable response
+police-constable-impression	template	<no flags>	Your impression of the officer.	exact	police constable response
+police-constable-get-on	template	<no flags>	How do you get on with the constable?	exact	police constable response
+police-self-make	constable	<no flags>	What do you make of yourself, constable?	prefix	Me, sir? Not much to tell
+police-self-duty	constable	<no flags>	How long have you been on duty here?	prefix	Me, sir? Not much to tell
+police-self-posted	constable	<no flags>	Were you posted here at the gate?	prefix	Me, sir? Not much to tell
+police-self-orders	constable	<no flags>	What are your orders at the drive?	prefix	Me, sir? Not much to tell
+
+What do you know about the horse?
+horse-short	template	<no flags>	horse	exact	horse response
+horse-bay-hunter	template	<no flags>	bay hunter	exact	horse response
+horse-tell	template	<no flags>	Tell me about the horse	exact	horse response
+horse-question	template	<no flags>	What do you know about the horse?	exact	horse response
+horse-colonel	template	<no flags>	Ask about the Colonel's bay hunter	exact	horse response
+
+Tell me about the Daimler.
+daimler-short	template	<no flags>	daimler	exact	daimler response
+daimler-motor-car	template	<no flags>	motor car	exact	daimler response
+daimler-tell	template	<no flags>	Tell me about the daimler	exact	daimler response
+daimler-family-car	template	<no flags>	What do you know about the family car?	exact	daimler response
+daimler-saloon	template	<no flags>	What about the saloon in the garage?	exact	daimler response
+
+Tell me about the police car.
+police-car-short	template	<no flags>	police car	exact	police car response
+police-car-tell	template	<no flags>	Tell me about the police car	exact	police car response
+police-car-saloon	template	<no flags>	What is that police saloon doing on the drive?	exact	police car response
+police-car-whose	template	<no flags>	Whose police car is that?	exact	police car response
+police-car-constable	constable	<no flags>	Is this your police car?	prefix	That's yours, sir
+
+Was there something going on between Sarah and Mellors? (once handkerchief and cigarettes are found)
+redvers-affair-unlocked	redvers	x_handkerchief,x_cigarette_ends_gc	ask about the affair	contains	Wouldn't surprise me in the least, if I'm honest.
+
+What do you know about the flat-footed bootprints?
+flat-footed-ask	template	<no flags>	ask about flatfooted bootprints	exact	flatfooted bootprints response
+flat-footed-hyphen	template	<no flags>	tell me about the flat-footed marks	exact	flatfooted bootprints response
+flat-footed-separated	template	<no flags>	tell me about the flat footed prints	exact	flatfooted bootprints response
+flat-footed-odd	template	<no flags>	what about those odd bootprints	exact	flatfooted bootprints response
+
+What do you know about the hobnailed bootprints?
+hobnailed-ask	template	<no flags>	Ask about hobnailed bootprints	exact	hobnailed bootprints response
+hobnailed-marks	template	<no flags>	What about the hobnailed marks?	exact	hobnailed bootprints response
+hobnailed-tracks	template	<no flags>	Tell me about the hobnailed boot tracks	exact	hobnailed bootprints response
+hobnailed-hyphens	template	<no flags>	Tell me about the hob-nailed boot-prints	exact	hobnailed bootprints response
+
+What do you know about the slipper prints?
+slipper-prints-ask	template	<no flags>	ask about slipper prints	exact	slipper prints response
+slipper-prints-tracks	template	<no flags>	what about the slipper tracks	exact	slipper prints response
+slipper-prints-marks	template	<no flags>	tell me about those slipper marks	exact	slipper prints response
+
+What do you know about the men's shoe prints?
+mens-shoeprints-ask	template	<no flags>	ask about mens shoe prints	exact	mens shoeprints response
+mens-shoeprints-tracks	template	<no flags>	what about the men's shoe tracks	exact	mens shoeprints response
+mens-shoeprints-whose	template	<no flags>	whose men's shoe prints are these	exact	mens shoeprints response
+
+What do you know about the women's shoe prints?
+womens-shoeprints-ask	template	<no flags>	ask about womens shoe prints	exact	womens shoeprints response
+womens-shoeprints-tracks	template	<no flags>	what about the women's shoe tracks	exact	womens shoeprints response
+womens-shoeprints-whose	template	<no flags>	whose women's footprints are these	exact	womens shoeprints response
+
+Tell me about the footprints.
+footprints-tell	template	<no flags>	Tell me about the footprints	exact	footprints response
+footprints-separated	template	<no flags>	Tell me about the foot prints	exact	footprints response
+footprints-hyphen	template	<no flags>	Tell me about the foot-prints	exact	footprints response
+footprints-snow	template	<no flags>	Tell me about the footprints in the snow	exact	footprints response
+footprints-spaced-snow	template	<no flags>	Tell me about the foot prints in the snow	exact	footprints response
+footprints-prints	template	<no flags>	Tell me about the prints	exact	footprints response
+footprints-prints-snow	template	<no flags>	Tell me about the prints in the snow	exact	footprints response
+footprints-bootprints	template	<no flags>	Tell me about the bootprints	exact	footprints response
+footprints-bootprints-question	template	<no flags>	What about the bootprints?	exact	footprints response
+footprints-boot-hyphens	template	<no flags>	What about the boot-prints?	exact	footprints response
+footprints-boot-tracks	template	<no flags>	What about the boot tracks?	exact	footprints response
+footprints-shoeprints	template	<no flags>	Tell me about the shoeprints	exact	footprints response
+footprints-shoe-separated	template	<no flags>	Tell me about the shoe prints	exact	footprints response
+footprints-shoeprints-question	template	<no flags>	What about the shoeprints?	exact	footprints response
+footprints-shoe-hyphen	template	<no flags>	What about the shoe-prints?	exact	footprints response
+footprints-shoe-tracks	template	<no flags>	What about the shoe tracks?	exact	footprints response
+footprints-footprint	template	<no flags>	footprint	exact	footprints response
+footprints-bootprint	template	<no flags>	bootprint	exact	footprints response
+footprints-shoeprint	template	<no flags>	shoeprint	exact	footprints response
+footprints-foot-spaced	template	<no flags>	foot print	exact	footprints response
+footprints-boot-spaced	template	<no flags>	boot print	exact	footprints response
+footprints-shoe-spaced	template	<no flags>	shoe print	exact	footprints response
+footprints-foot-hyphen	template	<no flags>	foot-print	exact	footprints response
+footprints-boot-hyphen	template	<no flags>	boot-print	exact	footprints response
+footprints-shoe-singular-hyphen	template	<no flags>	shoe-print	exact	footprints response
+
+What do you know about the pond?
+pond-short	template	<no flags>	pond	exact	pond response
+pond-ornamental	template	<no flags>	Tell me about the ornamental pond	exact	pond response
+pond-question	template	<no flags>	What about the pond?	exact	pond response
+
+Tell me about the pipe in the servants' quarters.
+pipe-short	template	<no flags>	pipe	exact	pipe response
+pipe-ask	template	<no flags>	ask about the pipe	exact	pipe response
+pipe-whose	template	<no flags>	whose pipe is this	exact	pipe response
+pipe-servants	template	<no flags>	tell me about the pipe in the servants' quarters	exact	pipe response
+
+Whose books are these?
+bookshelf-short	template	<no flags>	bookshelf	exact	bookshelf response
+bookshelf-books	template	<no flags>	books	exact	bookshelf response
+bookshelf-tell	template	<no flags>	Tell me about the bookshelf	exact	bookshelf response
+bookshelf-whose	template	<no flags>	Whose books are these?	exact	bookshelf response
+
+Tell me about the correspondence and photographs.
+correspondence-short	template	<no flags>	correspondence	exact	correspondence response
+correspondence-photographs	template	<no flags>	photographs	exact	correspondence response
+correspondence-tell	template	<no flags>	Tell me about the correspondence and photographs	exact	correspondence response
+correspondence-letters	template	<no flags>	Whose letters are these that I found in the servants' quarters?	exact	correspondence response
+
+What do you know about about the cheroot butt found in the pond?
+cheroot-pond-ask	template	<no flags>	ask about the cheroot in the pond	exact	cheroot in the pond response
+cheroot-pond-cigar	template	<no flags>	what about the cigar end found in the pond	exact	cheroot in the pond response
+cheroot-pond-tell	template	<no flags>	tell me about the cheroot found in the pond	exact	cheroot in the pond response
+
+Tell me about the suit found in the servants' quarters.
+suit-short	template	<no flags>	suit	exact	suit response
+suit-hyphenated	template	<no flags>	country-suit	exact	suit response
+suit-unhyphenated	template	<no flags>	countrysuit	exact	suit response
+suit-servants-ask	template	<no flags>	Ask about the suit in the servants' quarters	exact	suit response
+suit-found-what	template	<no flags>	What about the suit I found in the servants' quarters	exact	suit response
+suit-found-tell	template	<no flags>	Tell me about the suit found in the servants' quarters	exact	suit response
+
+Why is their furniture stacked in the hall?
+stacked-furniture-short	template	<no flags>	stacked furniture	exact	stacked furniture response
+stacked-furniture-misspelled	template	<no flags>	Tell me about the stacked furtniture in the hall	exact	stacked furniture response
+stacked-furniture-question	template	<no flags>	Why is their furniture stacked in the hall?	exact	stacked furniture response
+
+Why is the kitchen passage blocked?
+kitchen-passage-short	template	<no flags>	kitchen passage	exact	kitchen passage response
+kitchen-passage-door	template	<no flags>	blocked door	exact	kitchen passage response
+kitchen-passage-question	template	<no flags>	Why is the kitchen passage blocked?	exact	kitchen passage response
+
+Why is Sir Redvers not staying in the west guest room?
+west-guest-room-short	template	<no flags>	west guest room	exact	west guest room response
+west-guest-room-spare	template	<no flags>	spare room	exact	west guest room response
+west-guest-room-question	template	<no flags>	Why is Sir Redvers not staying in the west guest room?	exact	west guest room response
+
+What about the Schubert sheet music on the upstairs piano?
+schubert-short	template	<no flags>	schubert	exact	schubert response
+schubert-sheet-music	template	<no flags>	What about the Schubert sheet music on the upstairs piano?	exact	schubert response
+schubert-on-piano	template	<no flags>	What is the schubert on the piano?	exact	schubert response
+schubert-sarah	sarah	<no flags>	What about the Schubert sheet music on the upstairs piano?	prefix	Schubert? I played Chopin, Inspector
+
+Who played duets on the piano?
+duets	template	<no flags>	duets	exact	wildcard response
+duets-who	template	<no flags>	Who played duets on the piano?	exact	piano response
+duets-sarah	sarah	<no flags>	duets	prefix	I'm not sure what you'd have me say to that
+duets-millicent	millicent	<no flags>	duets	prefix	Which piano?
+duets-arthur	arthur	<no flags>	duets	prefix	After dinner Millicent and I played duets on the piano
+
+Who played Chopin on the piano?
+chopin	template	<no flags>	Chopin	exact	chopin response
+chopin-nocturne	template	<no flags>	nocturne	exact	chopin response
+chopin-likes	template	<no flags>	Who likes Chopin?	exact	chopin response
+chopin-piano	template	<no flags>	Who played Chopin on the piano?	exact	piano response
+chopin-sarah	sarah	<no flags>	Chopin	prefix	If you mean the morning room piano
+nocturne-sarah	sarah	<no flags>	nocturne	prefix	If you mean the morning room piano
+chopin-millicent	millicent	<no flags>	Chopin	prefix	Which piano?
+chopin-arthur	arthur	<no flags>	Chopin	prefix	When I went to bed
+chopin-redvers	redvers	<no flags>	Chopin	prefix	Chopin? I'm no judge of music
+chopin-billingsgate	billingsgate	<no flags>	Chopin	prefix	I heard no music last night, sir
+chopin-goodbody	goodbody	<no flags>	Chopin	prefix	Music, dear?
+chopin-bagsby	bagsby	<no flags>	Chopin	prefix	I never heard any music, sir
+chopin-mellors	mellors	<no flags>	Chopin	prefix	Never heard it
+chopin-chester	chester	<no flags>	Chopin	prefix	The cat's ears twitch at the word
+
+Who played records in the morning room?
+records-template-record	template	<no flags>	record	exact	gramophone response
+records-template-records	template	<no flags>	records	exact	gramophone response
+records-template-question	template	<no flags>	Who played records in the morning room?	exact	gramophone response
+records-sarah	sarah	<no flags>	records	prefix	The gramophone?
+records-millicent	millicent	<no flags>	records	prefix	We have a gramophone in the morning room.
+records-arthur	arthur	<no flags>	records	prefix	When I went to bed at 11:00
+records-redvers	redvers	<no flags>	records	prefix	The Darnleys have a gramophone
+
+Who had drinks in the study?
+study-drinks-colonel	template	<no flags>	Did the Colonel drink?	exact	study drinks response
+study-drinks-tantalus	template	<no flags>	tantalus	exact	study drinks response
+study-drinks-decanter	template	<no flags>	Tell me about the decanter	exact	study drinks response
+study-drinks-tantalus-tell	template	<no flags>	Tell me about the tantalus	exact	study drinks response
+study-drinks-decanters	template	<no flags>	What about the decanters?	exact	study drinks response
+study-drinks-port-glass	template	<no flags>	Whose is this port glass?	exact	study drinks response
+study-drinks-brandy	template	<no flags>	Who drank the brandy?	exact	study drinks response
+study-drinks-question	template	<no flags>	Who had drinks in the study?	exact	study drinks response
+study-drinks-had-been-drinking	template	<no flags>	Had the Colonel been drinking?	exact	study drinks response
+study-drinks-drunk	template	<no flags>	Was he drunk?	exact	study drinks response
+study-drinks-last-night	template	<no flags>	Did he drink much last night?	exact	study drinks response
+study-drinks-billingsgate	billingsgate	<no flags>	Did the Colonel drink?	prefix	The Colonel took a glass of port of an evening
+study-drinks-sarah	sarah	<no flags>	Did the Colonel drink?	prefix	Sebastian liked a glass of port
+study-drinks-arthur	arthur	<no flags>	Did the Colonel drink?	prefix	Port in the billiard room, same as everyone.
+
+Who played billiards after dinner?
+billiards-short	template	<no flags>	billiards	exact	billiard room response
+billiards-question	template	<no flags>	Who played billiards after dinner?	exact	billiard room response
+billiards-conversation	template	<no flags>	What was the conversation in the billiard room?	exact	billiard room response
+billiards-port-glasses	template	<no flags>	Who left the port glasses on the bookcase?	exact	billiard room response
+billiards-billingsgate	billingsgate	<no flags>	Who played billiards after dinner?	prefix	I served port to the gentlemen in the billiard room
+billiards-millicent	millicent	<no flags>	Who played billiards after dinner?	prefix	The gentlemen went off to billiards after dinner
+billiards-sarah	sarah	<no flags>	Who played billiards after dinner?	prefix	The gentlemen went off to billiards over their port
+billiards-arthur	arthur	<no flags>	Who played billiards after dinner?	prefix	We had a frame or two after dinner
+billiards-redvers	redvers	<no flags>	Who played billiards after dinner?	prefix	A game of billiards and some port.
+billiards-goodbody	goodbody	<no flags>	Who played billiards after dinner?	prefix	Mr. B. took the port through to the billiard room
+billiards-bagsby	bagsby	<no flags>	Who played billiards after dinner?	prefix	The master, Sir Redvers and Mr. Coniston had their port
+
+Whose is the stub in the ashtray?
+ashtray-short	template	<no flags>	ashtray	exact	ashtray response
+ashtray-brass	template	<no flags>	brass ashtray	exact	ashtray response
+ashtray-tell	template	<no flags>	Tell me about the ashtray	exact	ashtray response
+ashtray-cigar-stub	template	<no flags>	Tell me about the cigar stub in the ashtray	exact	ashtray response
+ashtray-cheroot-stub	template	<no flags>	Tell me about the cheroot stub in the ashtray	exact	ashtray response
+ashtray-whose	template	<no flags>	Whose is the stub in the ashtray?	exact	ashtray response
+ashtray-arthur	arthur	<no flags>	Whose is the stub in the ashtray?	prefix	The brass one in the music room?
+ashtray-redvers	redvers	<no flags>	Whose is the stub in the ashtray?	prefix	I smoke my pipe and the occasional Havana.
+
+Can you corroborate Arthur's alibi?
+vouch-arthur-short	template	<no flags>	confirm arthur	exact	vouch for arthur response
+vouch-arthur-question	template	<no flags>	Can you corroborate Arthur's alibi?	exact	vouch for arthur response
+vouch-arthur-was	template	<no flags>	Was Arthur with you?	exact	vouch for arthur response
+vouch-arthur-coniston	template	<no flags>	Can you vouch for Coniston?	exact	vouch for arthur response
+vouch-arthur-yesterday	template	<no flags>	Where was Arthur yesterday evening?	exact	vouch for arthur response
+vouch-arthur-last-night	template	<no flags>	Where was Arthur last night?	exact	vouch for arthur response
+
+Can you corroborate Millicent's alibi?
+vouch-millicent-short	template	<no flags>	confirm millicent	exact	vouch for millicent response
+vouch-millicent-question	template	<no flags>	Can you corroborate Millicent's alibi?	exact	vouch for millicent response
+vouch-millicent-was	template	<no flags>	Was Millicent with you?	exact	vouch for millicent response
+vouch-millicent-vouch	template	<no flags>	Can you vouch for Millicent?	exact	vouch for millicent response
+vouch-millicent-yesterday	template	<no flags>	Where was Millicent yesterday evening?	exact	vouch for millicent response
+vouch-millicent-last-night	template	<no flags>	Where was Millicent last night?	exact	vouch for millicent response
+vouch-millicent-mother	sarah	<no flags>	Can you vouch for your daughter?	prefix	I saw Millicent only briefly
+
+Can you corroborate Sarah's alibi?
+vouch-sarah-short	template	<no flags>	confirm sarah	exact	vouch for sarah response
+vouch-sarah-question	template	<no flags>	Can you corroborate Sarah's alibi?	exact	vouch for sarah response
+vouch-sarah-was	template	<no flags>	Was Sarah with you?	exact	vouch for sarah response
+vouch-sarah-vouch	template	<no flags>	Can you vouch for Sarah?	exact	vouch for sarah response
+vouch-sarah-morning-room	template	<no flags>	Who was Sarah with in the Morning Room?	exact	vouch for sarah response
+vouch-sarah-yesterday	template	<no flags>	Where was Sarah yesterday evening?	exact	vouch for sarah response
+vouch-sarah-last-night	template	<no flags>	Where was Sarah last night?	exact	vouch for sarah response
+vouch-sarah-millicent	millicent	<no flags>	Can you vouch for your mother?	prefix	I fell asleep listening to her playing
+vouch-sarah-mellors	mellors	<no flags>	confirm sarah	prefix	Don't know anything about Mrs. Darnley's evening.
+vouch-sarah-mellors-clues	mellors	x_handkerchief,x_cigarette_ends_gc	confirm sarah	prefix	Something flickers behind his flat stare.
+
+Can you corroborate Redvers' alibi?
+vouch-redvers-short	template	<no flags>	confirm redvers	exact	vouch for redvers response
+vouch-redvers-question	template	<no flags>	Can you corroborate Redvers' alibi?	exact	vouch for redvers response
+vouch-redvers-was	template	<no flags>	Was Redvers with you?	exact	vouch for redvers response
+vouch-redvers-slingsby	template	<no flags>	Can you vouch for Slingsby?	exact	vouch for redvers response
+vouch-redvers-yesterday	template	<no flags>	Where was Sir Redvers yesterday evening?	exact	vouch for redvers response
+vouch-redvers-last-night	template	<no flags>	Where was Slingsby last night?	exact	vouch for redvers response
+
+Can you corroborate the Servants' alibi?
+vouch-servants-short	template	<no flags>	confirm servants	exact	vouch for servants response
+vouch-servants-question	template	<no flags>	Can you corroborate the Servants' alibi?	exact	vouch for servants response
+vouch-servants-billingsgate	template	<no flags>	Was Billingsgate with you?	exact	vouch for servants response
+vouch-servants-bagsby	template	<no flags>	Can you vouch for Norah?	exact	vouch for servants response
+vouch-servants-cook	template	<no flags>	Where was the cook yesterday evening?	exact	vouch for servants response
+vouch-servants-butler	template	<no flags>	Where was the butler last night?	exact	vouch for servants response
+vouch-servants-maid	template	<no flags>	Where was the maid last night?	exact	vouch for servants response
+
+Can you corroborate Mellors' alibi?
+vouch-mellors-short	template	<no flags>	confirm mellors	exact	vouch for mellors response
+vouch-mellors-question	template	<no flags>	Can you corroborate Mellors' alibi?	exact	vouch for mellors response
+vouch-mellors-was	template	<no flags>	Was Ronald with you?	exact	vouch for mellors response
+vouch-mellors-gamekeeper	template	<no flags>	Can you vouch for the Gamekeeper?	exact	vouch for mellors response
+vouch-mellors-spaced	template	<no flags>	Can you vouch for the Game keeper?	exact	vouch for mellors response
+vouch-mellors-hyphenated	template	<no flags>	Can you vouch for the Game-keeper?	exact	vouch for mellors response
+vouch-mellors-yesterday	template	<no flags>	Where was Mellors yesterday evening?	exact	vouch for mellors response
+vouch-mellors-last-night	template	<no flags>	Where was Mellors last night?	exact	vouch for mellors response
+
+Who had a motive?
+motive-short	template	<no flags>	motive	exact	motive response
+motive-question	template	<no flags>	Who had a motive?	exact	motive response
+motive-why	template	<no flags>	why would someone murder him	exact	motive response
+motive-want-dead	template	<no flags>	why would anyone want him dead	exact	motive response
+motive-reason	template	<no flags>	what reason would someone have	exact	motive response
+motive-what	template	<no flags>	what would be the motive	exact	motive response
+
+Who stands to inherit?
+inheritance-short	template	<no flags>	inheritance	exact	inheritance response
+inheritance-who	template	<no flags>	Who stands to inherit?	exact	inheritance response
+inheritance-what	template	<no flags>	What happens to the inheritance?	exact	inheritance response
+inheritance-estate	template	<no flags>	Who inherits the estate?	exact	inheritance response
+inheritance-will	template	<no flags>	What did he leave in his will?	exact	inheritance response
+inheritance-tell	template	<no flags>	Tell me about the will?	exact	inheritance response
+inheritance-money	template	<no flags>	Who gets his money?	exact	inheritance response
+inheritance-billingsgate	billingsgate	<no flags>	who stands to inherit	prefix	There is a will, sir, drawn up through the family's solicitors.
+
+Was Mellors about to be dismissed?
+mellors-dismissal-question	template	<no flags>	Was Mellors about to be dismissed?	exact	mellors' dismissal response
+mellors-warning	template	<no flags>	Tell me about Mellors warning letter	exact	mellors' dismissal response
+mellors-notice	template	<no flags>	Was Mellors given notice	exact	mellors' dismissal response
+mellors-fired	template	<no flags>	Was Mellors going to be fired	exact	mellors' dismissal response
+mellors-sacked	template	<no flags>	Was Mellors going to be sacked	exact	mellors' dismissal response
+mellors-job	template	<no flags>	Was Mellors job in danger	exact	mellors' dismissal response
+mellors-position	template	<no flags>	Was Mellors position at risk	exact	mellors' dismissal response
+mellors-colonel-notice	template	<no flags>	Did the colonel give Mellors notice?	exact	mellors' dismissal response
+mellors-self-threat	mellors	<no flags>	Mellors, did the Colonel threaten your position?	prefix	Who told you that? ...
+mellors-sarah-letter	sarah	<no flags>	Did your husband give Mellors notice?	prefix	I heard nothing of any letter.
+mellors-millicent-letter	millicent	<no flags>	Did your father give Mellors notice?	prefix	I only know I told Daddy to get rid of him
+
+Who do you think is the murderer?
+murderer-who	template	<no flags>	Who do you think did it?	exact	who did it response
+murderer-murderer	template	<no flags>	Who is the murderer?	exact	who did it response
+murderer-killer	template	<no flags>	Who is the killer?	exact	who did it response
+murderer-accuse	template	<no flags>	Who would you accuse?	exact	who did it response
+murderer-colonel	template	<no flags>	Who do you think murdered colonel darnley?	exact	who did it response
+murderer-killed-him	template	<no flags>	Who killed him	exact	who did it response
+murderer-suspect	template	<no flags>	Who do you suspect	exact	who did it response
+murderer-idea	template	<no flags>	Any idea who did this	exact	who did it response
+murderer-want-kill	template	<no flags>	Who would want to kill him	exact	who did it response
+murderer-shot	template	<no flags>	Who do you think shot Mr Darnley?	exact	who did it response
+
+Were the Colonel and Sarah happy?
+marriage-happy	template	<no flags>	Were the colonel and Sarah happy?	exact	colonel's marriage response
+marriage-couple	template	<no flags>	Were they a happy couple?	exact	colonel's marriage response
+marriage-how	template	<no flags>	How was the marriage?	exact	colonel's marriage response
+marriage-get-on	template	<no flags>	Did Sarah and the colonel get on?	exact	colonel's marriage response
+marriage-friend	template	<no flags>	Who was the Colonel's friend?	exact	colonel's marriage response
+marriage-jealous	template	<no flags>	Was Mr Darnley a jealous man	exact	colonel's marriage response
+marriage-sarah	sarah	<no flags>	Was your husband a jealous man?	prefix	We married two years ago
+marriage-millicent	millicent	<no flags>	Was your father a jealous man?	prefix	Daddy was thirty years older than Sarah
+marriage-millicent-typo	millicent	<no flags>	Dod your mother and father get on?	prefix	Daddy was thirty years older than Sarah
+
+Have you considered remarrying?
+remarriage	template	<no flags>	remarriage	exact	sarah's remarriage response
+remarry	template	<no flags>	remarry	exact	sarah's remarriage response
+remarrying	template	<no flags>	remarrying	exact	sarah's remarriage response
+marry-again	template	<no flags>	marry again	exact	sarah's remarriage response
+remarry-question	template	<no flags>	Have you considered remarrying?	exact	sarah's remarriage response
+
+When did Arthur and Millicent get engaged?
+engagement-tell	template	<no flags>	tell me about the engagement	exact	millicent's engagement response
+engagement-millicent	template	<no flags>	tell me about millicent's engagement	exact	millicent's engagement response
+engagement-when	template	<no flags>	when did they get engaged	exact	millicent's engagement response
+engagement-propose	template	<no flags>	how did arthur propose to millicent	exact	millicent's engagement response
+engagement-arthur	arthur	<no flags>	What time did you ask Colonel Darnley for Millicent's hand in marriage?	prefix	Happiest news of my life, old boy!
+engagement-sarah	sarah	<no flags>	Tell me about your daughter's engagement	prefix	Sebastian only agreed to it yesterday afternoon
+engagement-answer-millicent	millicent	<no flags>	What time did Arthur tell you your father said yes?	prefix	Late yesterday afternoon, before dinner
+
+When did Arthur and Millicent get engaged? (after the letter is found)
+engagement-letter-tell	template	x_letter	tell me about the engagement	exact	millicent's engagement given letter response
+engagement-letter-when	template	x_letter	when did they get engaged	exact	millicent's engagement given letter response
+engagement-letter-arthur	arthur	x_letter	tell me about the engagement	prefix	I don't know what you're getting at, old boy
+engagement-letter-sarah	sarah	x_letter	tell me about the engagement	prefix	Sebastian only agreed to it yesterday afternoon
+engagement-letter-millicent	millicent	x_letter	What time did Arthur tell you your father said yes?	prefix	Late yesterday afternoon, before dinner
+
+How was the study locked?
+locked-study-how	template	<no flags>	how was the study locked	exact	locked study response
+locked-study-sealed	template	<no flags>	how was the study sealed	exact	locked study response
+locked-study-entered	template	<no flags>	how could someone have gotten into the study	exact	locked study response
+locked-study-explain	template	<no flags>	explain the locked door on the study	exact	locked study response
+
+What do you know about the broken french window?
+broken-window-what	template	<no flags>	what do you know about the broken window	exact	broken window response
+broken-window-smashed	template	<no flags>	tell me about the smashed glass	exact	broken window response
+broken-window-french	template	<no flags>	how was the french window broken	exact	broken window response
+broken-window-shattered	template	<no flags>	what about the shattered pane	exact	broken window response
+broken-window-glass	template	<no flags>	tell me about the broken glass	exact	broken window response
+broken-window-door	template	<no flags>	Who broke the glass in the door?	exact	broken window response
+broken-window-billingsgate	billingsgate	<no flags>	tell me about the broken window	prefix	I broke it myself, sir
+broken-window-arthur	arthur	<no flags>	tell me about the broken window	prefix	That was me, old boy
+
+Who threw the stone through the study window?
+stone-short	template	<no flags>	stone	exact	stone response
+stone-rock	template	<no flags>	rock	exact	stone response
+stone-window	template	<no flags>	Who threw the stone through the study window?	exact	stone response
+stone-found	template	<no flags>	What can you tell me about this stone I found in the study?	exact	stone response
+
+What clues have you found?
+evidence-clues	template	<no flags>	what clues have you found	exact	evidence response
+evidence-found	template	<no flags>	what have you found so far	exact	evidence response
+evidence-yet	template	<no flags>	any clues yet	exact	evidence response
+evidence-evidence	template	<no flags>	what's the evidence	exact	evidence response
+
+Where is the body?
+body-where	template	<no flags>	Where is the body?	exact	body location response
+body-wheres	template	<no flags>	Where's the body?	exact	body location response
+body-find	template	<no flags>	Where did you find the body?	exact	body location response
+body-colonel	template	<no flags>	Where was the colonel found?	exact	body location response
+body-deceased	template	<no flags>	Where is the deceased?	exact	body location response
+body-sarah	sarah	<no flags>	Where is your husband?	prefix	In his study, I'm told
+body-millicent	millicent	<no flags>	Where is your father?	prefix	In the study, on that dreadful rug.
+
+Was there something going on between Sarah and Mellors?
+affair-ask	template	<no flags>	ask about the affair	exact	affair response
+affair-sarah-mellors	template	<no flags>	was there something going on between sarah and mellors	exact	affair response
+affair-gamekeeper	template	<no flags>	was sarah having a secret affair with the gamekeeper	exact	affair response
+affair-lover	template	<no flags>	Is he your lover?	exact	affair response
+affair-sarah-lover	template	<no flags>	Does Sarah have a lover?	exact	affair response
+affair-mrs-darnley	template	<no flags>	Are you having an affair with Mrs Darnley?	exact	affair response
+affair-millicent	millicent	<no flags>	Does your mother have a lover?	prefix	Goodness, what a thing to ask.
+
+Was there something going on between Sarah and Mellors? (once handkerchief and cigarettes are found)
+affair-unlocked-ask	template	x_handkerchief,x_cigarette_ends_gc	ask about the affair	exact	affair response given handkerchief and cigarettes
+affair-unlocked-sarah-mellors	template	x_handkerchief,x_cigarette_ends_gc	was there something going on between sarah and mellors	exact	affair response given handkerchief and cigarettes
+affair-unlocked-gamekeeper	template	x_handkerchief,x_cigarette_ends_gc	was sarah having a secret affair with the gamekeeper	exact	affair response given handkerchief and cigarettes
+affair-unlocked-lover	template	x_handkerchief,x_cigarette_ends_gc	Is he your lover?	exact	affair response given handkerchief and cigarettes
+affair-unlocked-sarah-lover	template	x_handkerchief,x_cigarette_ends_gc	Does Sarah have a lover?	exact	affair response given handkerchief and cigarettes
+affair-unlocked-millicent	millicent	x_handkerchief,x_cigarette_ends_gc	Does your mother have a lover?	prefix	She goes quite still
+
+Tell me about the Colonel's finances
+finance-colonel	template	<no flags>	Tell me about the colonel's finances	exact	finance response
+finance-redvers-debts	template	<no flags>	Tell me about redvers' debts	exact	finance response
+finance-redvers-troubles	template	<no flags>	Tell me about redvers' money troubles	exact	finance response
+finance-redvers-troubles-apostrophe	template	<no flags>	Tell me about redvers's money troubles	exact	finance response
+finance-slingsby	template	<no flags>	What about slingsby's debts	exact	finance response
+finance-redvers-lost	template	<no flags>	Did redvers lose money	exact	finance response
+finance-loan	template	<no flags>	Did Mr Darnley agree to the loan?	exact	finance response
+finance-how-much	template	<no flags>	How much did you lose?	exact	finance response
+finance-how-much-ask	template	<no flags>	How much money did you ask for?	exact	finance response
+finance-sarah	sarah	<no flags>	Tell me about your husbands finances	prefix	I really couldn't say.
+finance-millicent	millicent	<no flags>	Tell me about your fathers finances	prefix	I really don't know anything about finance.
+
+Tell me about the Colonel's finances (after the newspaper is found)
+finance-found-colonel	template	x_newspaper	tell me about the colonel's finances	exact	finance response
+finance-found-redvers-debts	template	x_newspaper	tell me about redvers' debts	exact	finance response given newspaper and redvers
+finance-found-redvers-troubles	template	x_newspaper	tell me about redvers' money troubles	exact	finance response given newspaper and redvers
+finance-found-redvers-troubles-apostrophe	template	x_newspaper	tell me about redvers's money troubles	exact	finance response given newspaper and redvers
+finance-found-slingsby	template	x_newspaper	what about slingsby's debts	exact	finance response given newspaper and redvers
+finance-found-redvers-lost	template	x_newspaper	did redvers lose money	exact	finance response given newspaper and redvers
+finance-found-redvers-direct	redvers	x_newspaper	Redvers, did you have money troubles?	prefix	He goes rather grey about the gills.
+finance-found-how-much	redvers	x_newspaper	How much did you lose?	prefix	He goes rather grey about the gills.
+finance-found-lost-hanky	redvers	x_newspaper	Have you lost a handkerchief?	prefix	Not mine, obviously.
+finance-found-lost-cat	redvers	x_newspaper	Have you lost a cat?	prefix	The cat?
+
+What do you know about the bangs last night?
+bang-short	template	<no flags>	bang	exact	bang/shot timeline response
+bang-shot	template	<no flags>	shot	exact	bang/shot timeline response
+bang-what	template	<no flags>	What about the bang?	exact	bang/shot timeline response
+bang-shot-what	template	<no flags>	What about the shot?	exact	bang/shot timeline response
+bang-what-time	template	<no flags>	What time was the bang?	exact	bang/shot timeline response
+bang-shot-time	template	<no flags>	What time was the shot?	exact	bang/shot timeline response
+bang-hear-time	template	<no flags>	What time did you hear the bang?	exact	bang/shot timeline response
+bang-shot-hear-time	template	<no flags>	What time did you hear the shot?	exact	bang/shot timeline response
+bang-when-hear	template	<no flags>	When did you hear the bang?	exact	bang/shot timeline response
+bang-shot-when-hear	template	<no flags>	When did you hear the shot?	exact	bang/shot timeline response
+bang-tell	template	<no flags>	Tell me about the bang?	exact	bang/shot timeline response
+bang-shot-tell	template	<no flags>	Tell me about the shot?	exact	bang/shot timeline response
+bang-did-hear	template	<no flags>	Did you hear a bang?	exact	bang/shot timeline response
+bang-exact-time	template	<no flags>	What time exactly did you hear the shot?	exact	bang/shot timeline response
+bang-who	template	<no flags>	Who heard the gunshot?	exact	bang/shot timeline response
+bang-gunshot	template	<no flags>	Did you hear the gunshot?	exact	bang/shot timeline response
+bang-where	template	<no flags>	Where were you when you heard the gunshot?	exact	bang/shot timeline response
+
+Did you argue with the colonel? (before the newspaper is found)
+argument-colonel	template	<no flags>	did you argue with the colonel	exact	argument with colonel response
+argument-argument	template	<no flags>	did you have an argument with the colonel	exact	argument with colonel response
+argument-row	template	<no flags>	was there a row with the colonel	exact	argument with colonel response
+argument-quarrel	template	<no flags>	did you quarrel with the colonel	exact	argument with colonel response
+argument-sarah	sarah	<no flags>	did you argue with your husband	prefix	I heard raised voices from the study
+argument-millicent	millicent	<no flags>	did you argue with your father	prefix	Not that I heard
+argument-redvers	redvers	<no flags>	did you argue with the colonel	prefix	Argue? Good God, no.
+argument-redvers-argument	redvers	<no flags>	did you have an argument with the colonel	prefix	Argue? Good God, no.
+
+Did you argue with the colonel? (after the newspaper is found)
+argument-found-colonel	template	x_newspaper	did you argue with the colonel	exact	argument with colonel given newspaper response
+argument-found-argument	template	x_newspaper	did you have an argument with the colonel	exact	argument with colonel given newspaper response
+argument-found-row	template	x_newspaper	was there a row with the colonel	exact	argument with colonel given newspaper response
+argument-found-quarrel	template	x_newspaper	did you quarrel with the colonel	exact	argument with colonel given newspaper response
+argument-found-redvers	redvers	x_newspaper	did you argue with the colonel	prefix	He exhales slowly, some of the bluster gone out of him.
+argument-found-redvers-argument	redvers	x_newspaper	did you have an argument with the colonel	prefix	He exhales slowly, some of the bluster gone out of him.
+
+What do you think of the police investigation?
+investigation-think	template	<no flags>	what do you think of the police investigation	exact	investigation response
+investigation-being-here	template	<no flags>	what do you think of the police being here	exact	investigation response
+investigation-feel	template	<no flags>	how do you feel about the police investigation	exact	investigation response
+
+How did the Colonel die?
+cause-death-how	template	<no flags>	How did he die?	exact	cause of death response
+cause-death-colonel	template	<no flags>	How did the colonel die?	exact	cause of death response
+cause-death-cause	template	<no flags>	What was the cause of death?	exact	cause of death response
+cause-death-bullet-wound	template	<no flags>	Tell me about the bullet wound	exact	cause of death response
+cause-death-bullet	template	<no flags>	bullet	exact	cause of death response
+cause-death-wound	template	<no flags>	wound	exact	cause of death response
+cause-death-killed	template	<no flags>	How was he killed?	exact	cause of death response
+cause-death-billingsgate	billingsgate	<no flags>	How did the colonel die?	prefix	He was shot, sir
+cause-death-arthur	arthur	<no flags>	How did the colonel die?	prefix	Shot, old boy.
+
+When did he die?
+time-death-when	template	<no flags>	When did he die?	exact	time of death response
+time-death-what-time	template	<no flags>	What time did he die?	exact	time of death response
+time-death-time	template	<no flags>	What was the time of death?	exact	time of death response
+time-death-killed	template	<no flags>	When was he killed?	exact	time of death response
+time-death-murder	template	<no flags>	When was the murder?	exact	time of death response
+time-death-found	template	<no flags>	When was he found dead?	exact	time of death response
+time-death-last-night	template	<no flags>	What time did he die last night?	exact	time of death response
+time-death-billingsgate	billingsgate	<no flags>	When did the colonel die?	prefix	I couldn't say, sir. Mr. Coniston woke me
+time-death-arthur	arthur	<no flags>	When did the colonel die?	prefix	Couldn't say exactly, old boy
+time-death-goodbody	goodbody	<no flags>	When did the colonel die?	prefix	I couldn't tell you, dear. A bang woke me at 11:20
+
+Tell me about the master bedroom
+master-bedroom-tell	template	<no flags>	Tell me about the master bedroom	exact	master bedroom response
+master-bedroom-dressing-table	template	<no flags>	Tell me about the dressing table	exact	master bedroom response
+master-bedroom-question	template	<no flags>	What about the master bedroom?	exact	master bedroom response
+master-bedroom-colonel	template	<no flags>	What about the Colonel's bedroom?	exact	master bedroom response
+master-bedroom-bed	template	<no flags>	bed	exact	wildcard response
+master-bedroom-bed-tell	template	<no flags>	Tell me about the bed	exact	wildcard response
+master-bedroom-wardrobe	template	<no flags>	wardrobe	exact	wildcard response
+master-bedroom-sarah	sarah	<no flags>	Tell me about the master bedroom	prefix	I don't see what my bedroom has to do with anything
+master-bedroom-sarah-husband	sarah	<no flags>	What about your husband's bedroom?	prefix	I don't see what my bedroom has to do with anything
+master-bedroom-millicent	millicent	<no flags>	Tell me about the master bedroom	prefix	I don't often go into Daddy's room,
+master-bedroom-millicent-father	millicent	<no flags>	What about your father's bedroom	prefix	I don't often go into Daddy's room,
+master-bedroom-bagsby	bagsby	<no flags>	Tell me about the master bedroom	prefix	Only one side of the bed had been slept in
+
+Tell me about the summer house
+summer-house-short	template	<no flags>	summer house	exact	summer house response
+summer-house-one-word	template	<no flags>	summerhouse	exact	summer house response
+summer-house-tell	template	<no flags>	Tell me about the summer house	exact	summer house response
+summer-house-visit	template	<no flags>	When did you visit the summer house?	exact	summer house response
+summer-house-hanky	template	<no flags>	Who dropped the handkerchief in the summer house?	exact	handkerchief response
+summer-house-cigarette	template	<no flags>	Tell me about the cigarette in the summer house	exact	smoking response
+summer-house-affair	template	<no flags>	was sarah having a secret affair with the gamekeeper	exact	affair response
+summer-house-found	template	x_handkerchief,x_cigarette_ends_gc	Tell me about the summer house	exact	summer house response
+summer-house-affair-found	template	x_handkerchief,x_cigarette_ends_gc	ask about the affair	exact	affair response given handkerchief and cigarettes
+summer-house-billingsgate	billingsgate	x_handkerchief,x_cigarette_ends_gc	tell me about the summer house	prefix	The summer house, sir? I could not say.
+summer-house-sarah	sarah	x_handkerchief,x_cigarette_ends_gc	tell me about the summer house	prefix	I haven't been down there since the summer
+summer-house-millicent	millicent	x_handkerchief,x_cigarette_ends_gc	tell me about the summer house	prefix	We use it for croquet, in summer.
+summer-house-bagsby	bagsby	x_handkerchief,x_cigarette_ends_gc	tell me about the summer house	prefix	Oh, the summer house, sir?
+summer-house-arthur	arthur	x_handkerchief,x_cigarette_ends_gc	tell me about the summer house	prefix	Haven't set foot in it, old boy.
+summer-house-redvers	redvers	x_handkerchief,x_cigarette_ends_gc	tell me about the summer house	prefix	Never been near it.
+summer-house-goodbody	goodbody	x_handkerchief,x_cigarette_ends_gc	tell me about the summer house	prefix	That's out on the lawn, dear
+summer-house-mellors	mellors	x_handkerchief,x_cigarette_ends_gc	tell me about the summer house	prefix	No reason for me to go in there.
+
+Tell me about the gamekeeper's cottage
+gamekeepers-cottage-short	template	<no flags>	cottage	exact	gamekeepers cottage response
+gamekeepers-cottage-your	template	<no flags>	Tell me about your cottage	exact	gamekeepers cottage response
+gamekeepers-cottage-title	template	<no flags>	Tell me about the gamekeeper's cottage	exact	gamekeepers cottage response
+gamekeepers-cottage-mellors-tell	mellors	<no flags>	tell me about the cottage	prefix	This is my cottage. Door's open to anyone
+gamekeepers-cottage-mellors-your	mellors	<no flags>	tell me about your cottage	prefix	This is my cottage. Door's open to anyone
+gamekeepers-cottage-maze	mellors	<no flags>	what about the maze	prefix	Do I look like I'd know anything about that?
+
+What happened at dinner?
+dinner-short	template	<no flags>	dinner	exact	dinner response
+dinner-question	template	<no flags>	What happened at dinner?	exact	dinner response
+dinner-supper	template	<no flags>	Tell me about supper	exact	dinner response
+dinner-coffee	template	<no flags>	Who had coffee in the lounge?	exact	dinner response
+dinner-last-night	template	<no flags>	What was for dinner last night?	exact	dinner response
+dinner-billingsgate	billingsgate	<no flags>	What happened at dinner?	prefix	I waited on the family, Sir Redvers
+dinner-sarah	sarah	<no flags>	What happened at dinner	prefix	We all dined together. Afterwards the men took port
+dinner-millicent	millicent	<no flags>	What happened at dinner	prefix	We all dined together. Sarah and I took coffee
+dinner-bagsby	bagsby	<no flags>	What happened at dinner	prefix	I helped Mrs. Goodbody with dinner, sir
+dinner-arthur	arthur	<no flags>	What happened at dinner?	prefix	Dinner with the family, and Slingsby.
+dinner-redvers	redvers	<no flags>	What happened at dinner?	prefix	Dinner with the family and young Coniston.
+dinner-goodbody	goodbody	<no flags>	What happened at dinner?	prefix	I cooked, dear, and Norah and I washed up.
+dinner-mellors	mellors	<no flags>	What happened at dinner?	prefix	Wasn't at the house for dinner.
+
+When did you last see/speak with the Colonel?
+last-see-spoke	template	<no flags>	When was the last time you spoke to the deceased?	exact	last saw colonel response
+last-see-colonel	template	<no flags>	When did you last see the Colonel?	exact	last saw colonel response
+last-see-sarah	sarah	<no flags>	When did you last see your husband?	prefix	I last saw Sebastian when he went into the study
+last-see-redvers	redvers	<no flags>	When did you last see Darnley?	prefix	10:30, when I left the study.
+
+'shoes' with wear or size selects the footwear entry
+shoes-wear	template	<no flags>	Do you always wear those shoes?	exact	shoes wear response
+shoes-size	template	<no flags>	What size shoes do you wear?	exact	shoes wear response
+shoes-sized	template	<no flags>	What sized shoes do you wear?	exact	shoes wear response
+shoes-tell	template	<no flags>	Tell me about your shoes	exact	shoes wear response
+shoes-boots	template	<no flags>	What boots do you wear?	exact	shoes wear response
+shoes-wear-arthur	arthur	<no flags>	Do you always wear those shoes?	prefix	Eights, old boy - black patent. A fellow dresses for dinner.
+shoes-size-billingsgate	billingsgate	<no flags>	What size shoes do you wear?	prefix	Nines, sir, in plain black shoes kept polished as the position requires.
+
+Did you slam the door?
+door-slam	template	<no flags>	Did you slam the door?	exact	door slam response
+door-slam-time	template	<no flags>	Did you slam the door at 10:30?	exact	door slam response
+door-slam-hear	template	<no flags>	Did you hear a door slam?	exact	door slam response
+door-slam-redvers	redvers	<no flags>	Did you slam the door at 10:30?	prefix	The one at 10:30?
+
+Who is Millicent's mother?
+millicent-mother-question	template	<no flags>	Who is Millicent's mother?	exact	millicent's mother response
+millicent-mother-natural	template	<no flags>	Who was Millicent's natural mother?	exact	millicent's mother response
+millicent-mother-died	template	<no flags>	When did Millicent's mother die?	exact	millicent's mother response
+millicent-mother-first-wife	template	<no flags>	Who was the Colonel's first wife?	exact	millicent's mother response
+millicent-mother-self	millicent	<no flags>	Who is your mother?	prefix	My own mother died when I was very small
+
+What do you mean?
+clarification-explain	template	<no flags>	Explain what you mean	exact	clarification response
+clarification-what	template	<no flags>	What do you mean?	exact	clarification response
+clarification-repeat	template	<no flags>	Can you repeat that?	exact	clarification response
+clarification-sarah	sarah	<no flags>	Explain what you mean	prefix	I'm afraid I can't be any clearer
+
+Were you in the music room last night?
+were-you-room	template	<no flags>	Were you in the music room last night?	exact	were you in room response
+were-you-study	template	<no flags>	Were you in the study?	exact	were you in room response
+were-you-kitchen	template	<no flags>	Were you in the kitchen at 11:30?	exact	were you in room response
+were-you-terrace	template	<no flags>	Were you on the terrace?	exact	were you in room response
+were-you-pond	template	<no flags>	Were you at the pond?	exact	were you in room response
+were-you-garden	template	<no flags>	Were you in the garden?	exact	were you in room response
+were-you-grounds	template	<no flags>	Were you in the grounds last night?	exact	were you in room response
+were-you-lawn	template	<no flags>	Were you on the lawn?	exact	were you in room response
+were-you-cottage	template	<no flags>	Were you at the cottage?	exact	were you in room response
+were-you-terrace-time	template	<no flags>	Were you out on the terrace at 11:30?	exact	were you in room response
+were-you-outside-time	template	<no flags>	Were you outside at 11:30?	exact	were you in room response
+were-you-at-1030	template	<no flags>	Where were you at 10:30?	exact	alibi response
+were-you-with-millicent	template	<no flags>	Were you with Millicent in the music room?	exact	vouch for millicent response
+were-you-hear-bang	template	<no flags>	Did you hear a bang in the music room?	exact	bang/shot timeline response
+were-you-arthur	template	<no flags>	Was Arthur in the music room?	exact	arthur response
+were-you-outside	template	<no flags>	Were you outside?	exact	unhandled question response
+were-you-terrace-millicent	template	<no flags>	Were you on the terrace with Millicent?	exact	vouch for millicent response
+were-you-arthur-pond	template	<no flags>	Were you with Arthur at the pond?	exact	vouch for arthur response
+were-you-last-night	template	<no flags>	Where were you last night?	exact	alibi response
+were-you-where-pond	template	<no flags>	Where were you at the pond?	exact	were you in room response
+were-you-tell-pond	template	<no flags>	Tell me about the pond	exact	pond response
+were-you-terrace-gate	template	<no flags>	Tell me about the terrace gate	exact	orchard gate response
+were-you-bang-terrace	template	<no flags>	Did you hear a bang on the terrace?	exact	bang/shot timeline response
+were-you-arthur-room	arthur	<no flags>	Were you in the music room last night?	prefix	Which room, old boy?
+were-you-arthur-terrace	arthur	<no flags>	Were you on the terrace?	prefix	Which room, old boy?
+were-you-millicent-room	millicent	<no flags>	Were you in the music room last night?	prefix	Which room do you mean?
+were-you-millicent-pond	millicent	<no flags>	Were you at the pond?	prefix	Which room do you mean?
+were-you-sarah-room	sarah	<no flags>	Were you in the music room last night?	prefix	After dinner I was in the lounge
+were-you-sarah-terrace	sarah	<no flags>	Were you on the terrace?	prefix	After dinner I was in the lounge
+were-you-redvers-room	redvers	<no flags>	Were you in the music room last night?	prefix	Rooms? The billiard room
+were-you-redvers-garden	redvers	<no flags>	Were you in the garden?	prefix	Rooms? The billiard room
+were-you-billingsgate-room	billingsgate	<no flags>	Were you in the music room last night?	prefix	The dining room and the billiard room, sir
+were-you-billingsgate-terrace	billingsgate	<no flags>	Were you on the terrace?	prefix	The dining room and the billiard room, sir
+were-you-goodbody-room	goodbody	<no flags>	Were you in the music room last night?	prefix	The kitchen, dear, all evening
+were-you-goodbody-grounds	goodbody	<no flags>	Were you in the grounds?	prefix	The kitchen, dear, all evening
+were-you-bagsby-room	bagsby	<no flags>	Were you in the music room last night?	prefix	Only the kitchen, sir
+were-you-bagsby-pond	bagsby	<no flags>	Were you at the pond?	prefix	Only the kitchen, sir
+were-you-mellors-room	mellors	<no flags>	Were you in the music room last night?	prefix	Not the house.
+were-you-mellors-lawn	mellors	<no flags>	Were you on the lawn?	prefix	Not the house.
+
+Did you see anything suspicious?
+suspicious-did-see	template	<no flags>	did you see anything suspicious	exact	suspicious response
+suspicious-unusual	template	<no flags>	did you notice anything unusual	exact	suspicious response
+suspicious-hear	template	<no flags>	did you hear anything strange	exact	suspicious response
+suspicious-ordinary	template	<no flags>	did you see anything out of the ordinary	exact	suspicious response
+suspicious-anyone	template	<no flags>	has anyone been acting suspiciously	exact	suspicious response
+suspicious-last-night	template	<no flags>	did you see anything suspicious last night	exact	suspicious response
+suspicious-last-night-events	template	<no flags>	did you see anything last night	exact	events response
+suspicious-boots	template	<no flags>	is there anything odd about the boots	exact	boots response
+suspicious-sarah	sarah	<no flags>	did you see anything suspicious	prefix	Nothing, Inspector. The only things out of the ordinary
+suspicious-millicent	millicent	<no flags>	did you see anything suspicious	prefix	Nothing I'd call suspicious.
+suspicious-arthur	arthur	<no flags>	did you see anything suspicious	prefix	Nothing at the time, old boy.
+suspicious-redvers	redvers	<no flags>	did you see anything suspicious	prefix	Nothing. I left Darnley at 10:30
+suspicious-billingsgate	billingsgate	<no flags>	did you see anything suspicious	prefix	Nothing, sir, until Mr. Coniston woke me.
+suspicious-goodbody	goodbody	<no flags>	did you see anything suspicious	prefix	Nothing, dear. I was asleep till a shot
+suspicious-bagsby	bagsby	<no flags>	did you see anything suspicious	prefix	Nothing, sir, honest.
+suspicious-mellors	mellors	<no flags>	did you see anything suspicious	prefix	Saw nothing, and I'd have seen it.
+suspicious-chester	chester	<no flags>	did you see anything suspicious	prefix	The cat blinks slowly.
+suspicious-constable	constable	<no flags>	did you see anything suspicious	prefix	Nothing I could tell you, sir.
+
+Where is Sarah? (and the other suspects)
+where-sarah	template	<no flags>	where is sarah	exact	where is sarah response
+where-sarah-contraction	template	<no flags>	where's Sarah?	exact	where is sarah response
+where-find-sarah	template	<no flags>	where can I find Sarah	exact	where is sarah response
+where-millicent	template	<no flags>	where is millicent	exact	where is millicent response
+where-arthur	template	<no flags>	where is arthur	exact	where is arthur response
+where-redvers	template	<no flags>	where is redvers	exact	where is redvers response
+where-butler	template	<no flags>	where is the butler	exact	where is butler response
+where-cook	template	<no flags>	where is the cook	exact	where is cook response
+where-maid	template	<no flags>	where is the maid	exact	where is maid response
+where-gamekeeper	template	<no flags>	where is the gamekeeper	exact	where is mellors response
+where-cat	template	<no flags>	where is the cat	exact	where is cat response
+where-constable	template	<no flags>	where is the constable	exact	where is constable response
+where-redvers-staying	template	<no flags>	Where is Slingsby staying?	exact	redvers sleeping response
+where-arthur-staying	template	<no flags>	Where is Coniston staying?	exact	arthur sleeping response
+
+Where is a suspect this suspect knows nothing about?
+where-unknown-sarah	redvers	<no flags>	where is sarah	exact	No idea. Do I look like a hall porter?
+where-unknown-cook	redvers	<no flags>	where is the cook	exact	No idea. Do I look like a hall porter?
+
+Where is something that isn't a suspect?
+where-nothing	template	<no flags>	where	exact	unhandled question response
+where-library	template	<no flags>	where is the library	exact	unhandled question response
+where-handkerchief	template	<no flags>	where is the handkerchief	exact	handkerchief response
+where-your-handkerchief	template	<no flags>	Where's your handkerchief?	exact	handkerchief response
+
+Where is the butler's pantry? (place names are excluded)
+where-butler-pantry	template	<no flags>	where is the butler's pantry	exact	arnold response
+where-mellors-cottage	template	<no flags>	where is mellors cottage	exact	gamekeepers cottage response
+
+Where was Arthur? (still the vouch response)
+where-was-arthur	template	<no flags>	where was arthur last night	exact	vouch for arthur response
+where-did-redvers-sleep	template	<no flags>	where did redvers sleep	exact	redvers sleeping response
+where-were-you-1030	template	<no flags>	where were you at 10:30	exact	alibi response
+
+Where is the suspect themselves? (self answer)
+where-self-arthur	arthur	<no flags>	where is arthur	prefix	Right here, old boy.
+where-self-mellors	mellors	<no flags>	where is mellors	prefix	Where d'you think? My cottage.
+where-self-millicent	millicent	<no flags>	where is your stepmother	prefix	Upstairs in the morning room, I believe.
+
+Billingsgate knows where everyone is
+where-billingsgate-sarah	billingsgate	<no flags>	where is sarah	exact	Mrs. Darnley is in the morning room, sir.
+where-billingsgate-millicent	billingsgate	<no flags>	where is millicent	exact	Miss Millicent is in the lounge, sir.
+where-billingsgate-arthur	billingsgate	<no flags>	where is arthur	exact	Mr. Coniston is in the music room, sir.
+where-billingsgate-redvers	billingsgate	<no flags>	where is redvers	exact	Sir Redvers is in the billiard room, sir.
+where-billingsgate-cook	billingsgate	<no flags>	where is the cook	exact	Mrs. Goodbody is in the kitchen, sir.
+where-billingsgate-maid	billingsgate	<no flags>	where is the maid	exact	Norah is upstairs in the servants' quarters, sir, seeing to the beds.
+where-billingsgate-mellors	billingsgate	<no flags>	where is mellors	prefix	Mr. Mellors keeps to the grounds, sir.
+where-billingsgate-constable	billingsgate	<no flags>	where is the constable	exact	The constable is at the gate on the drive, sir.
+
+Did Arthur ask you to open the study door?
+arthur-study-door	template	<no flags>	Did Arthur ask you to open the study door?	exact	arthur study response
+arthur-study-time	template	<no flags>	What time did Arthur go to the study?	exact	arthur study response
+arthur-study-billingsgate	billingsgate	<no flags>	Did Arthur ask you to open the study door?	prefix	Mr. Coniston woke me at about 11:40, sir.
+arthur-study-arthur	arthur	<no flags>	What time did you go to the study?	prefix	About 11:35, old boy
+
+Tell me about the orchard gate
+orchard-gate-door	template	<no flags>	tell me about the orchard door	exact	orchard gate response
+orchard-gate-terrace	template	<no flags>	what about the terrace door	exact	orchard gate response
+orchard-gate-stuck	template	<no flags>	is the door in the wall stuck	exact	orchard gate response
+orchard-gate-rusted	template	<no flags>	why is the door rusted	exact	orchard gate response
+orchard-gate-tell	template	<no flags>	tell me about the orchard gate	exact	orchard gate response
+orchard-gate-wall	template	<no flags>	what about the wall door	exact	orchard gate response
+orchard-gate-rusty	template	<no flags>	Tell me about the rusty door in the orchard wall	exact	orchard gate response
+orchard-gate-study-door	template	<no flags>	did arthur ask you to open the study door	exact	arthur study response
+orchard-gate-broken-window	template	<no flags>	who broke the glass in the door	exact	broken window response
+orchard-gate-kitchen-passage	template	<no flags>	kitchen passage door	exact	kitchen passage response
+orchard-gate-who-came	template	<no flags>	who came through the gate	exact	unhandled question response
+orchard-gate-mellors	mellors	<no flags>	tell me about the orchard gate	prefix	That gate? Stuck solid since the first frost.
+orchard-gate-billingsgate	billingsgate	<no flags>	tell me about the orchard gate	prefix	The gate in the orchard wall, sir?
+orchard-gate-goodbody	goodbody	<no flags>	tell me about the orchard gate	prefix	That old gate, dear?
+orchard-gate-sarah	sarah	<no flags>	tell me about the orchard gate	prefix	I believe it has been stuck since the autumn
+orchard-gate-millicent	millicent	<no flags>	tell me about the orchard gate	prefix	That old gate? It has been stuck for months
+orchard-gate-arthur	arthur	<no flags>	tell me about the orchard gate	prefix	The gate in the orchard wall?
+orchard-gate-bagsby	bagsby	<no flags>	tell me about the orchard gate	prefix	Nobody goes through it, sir.
+orchard-gate-redvers	redvers	<no flags>	tell me about the orchard gate	prefix	A gate in a wall? Never noticed it.
+orchard-gate-constable	constable	<no flags>	tell me about the orchard gate	prefix	Not been round that side, sir.
+
+Was the kitchen door open or locked?
+kitchen-door-open	template	<no flags>	Was the kitchen door open or locked?	exact	kitchen door response
+kitchen-door-back	template	<no flags>	Is the back door locked?	exact	kitchen door response
+kitchen-door-doors	template	<no flags>	Were the kitchen doors left open?	exact	kitchen door response
+kitchen-door-passage	template	<no flags>	Was the kitchen passage door blocked?	exact	kitchen passage response
+kitchen-door-study	template	<no flags>	Was the study door locked?	exact	locked study response
+kitchen-door-study-outside	template	<no flags>	Was the study door locked from the outside?	exact	locked study response
+kitchen-door-goodbody	goodbody	<no flags>	Was the kitchen door open or locked?	prefix	Open, dear - the outside doors are left open all hours
+kitchen-door-billingsgate	billingsgate	<no flags>	Was the kitchen door open or locked?	prefix	Unlocked, sir, by long custom.
+kitchen-door-bagsby	bagsby	<no flags>	Was the kitchen door open or locked?	prefix	It's never locked, sir
+kitchen-door-arthur	arthur	<no flags>	Was the kitchen door open or locked?	prefix	Open, old boy - the bootprints led right up to it
+kitchen-door-mellors	mellors	<no flags>	Was the kitchen door open or locked?	prefix	Never locked, far as I've seen.
+kitchen-door-sarah	sarah	<no flags>	Was the kitchen door open or locked?	prefix	I couldn't say, Inspector. I don't go into the kitchen.
+kitchen-door-millicent	millicent	<no flags>	Was the kitchen door open or locked?	prefix	I've no idea - I never go through the kitchen.
+kitchen-door-redvers	redvers	<no flags>	Was the kitchen door open or locked?	prefix	No idea. I haven't set foot in the kitchen
+kitchen-door-constable	constable	<no flags>	Was the kitchen door open or locked?	prefix	Couldn't say, sir - I've kept to the drive.
+
+What time did you go to bed?
+bedtime-what-time	template	<no flags>	What time did you go to bed?	exact	alibi response
+bedtime-when	template	<no flags>	When did you go to bed?	exact	alibi response
+bedtime-early	template	<no flags>	Did you go to bed early?	exact	alibi response
+bedtime-retire	template	<no flags>	What time did you retire?	exact	alibi response
+bedtime-bed	template	<no flags>	Tell me about the bed	exact	wildcard response
+bedtime-arthur	arthur	<no flags>	What time did you go to bed?	prefix	Millicent and I were together in the music room at 10:30, and I turned in
+bedtime-sarah	sarah	<no flags>	What time did you go to bed?	prefix	At 10:30 I was reading
+bedtime-mellors	mellors	<no flags>	What time did you go to bed?	prefix	I was in my cottage alone all evening, and in bed by 10:00
+
+Did anyone come through the pantry?
+pantry-passage-question	template	<no flags>	Did anyone come through the pantry?	exact	pantry passage response
+pantry-passage-pass	template	<no flags>	Did anyone pass through the pantry?	exact	pantry passage response
+pantry-passage-walk	template	<no flags>	Did anybody walk through the pantry?	exact	pantry passage response
+pantry-passage-cross	template	<no flags>	Could someone have crossed the pantry?	exact	pantry passage response
+pantry-place-butler	template	<no flags>	where is the butler's pantry	exact	arnold response
+pantry-place-tell	template	<no flags>	Tell me about the pantry	exact	wildcard response
+pantry-passage-goodbody	goodbody	<no flags>	Did anyone come through the pantry?	prefix	Nobody, dear. The shot woke me at 11:20
+pantry-passage-bagsby	bagsby	<no flags>	Did anyone come through the pantry?	prefix	I was asleep, sir, so I couldn't say.
+pantry-passage-billingsgate	billingsgate	<no flags>	Did anyone come through the pantry?	prefix	I was asleep until Mr. Coniston woke me, sir.
+pantry-passage-arthur	arthur	<no flags>	Did anyone come through the pantry?	prefix	I went in to wake Billingsgate
+pantry-passage-sarah	sarah	<no flags>	Did anyone come through the pantry	prefix	No - I was quite alone in the morning room the entire time.
+
+Who found the body?
+who-found-body	template	<no flags>	Who found the body?	exact	who found the body response
+who-discovered-body	template	<no flags>	Who discovered the body?	exact	who found the body response
+who-found-colonel	template	<no flags>	Who found the Colonel?	exact	who found the body response
+who-found-him	template	<no flags>	Who found him?	exact	who found the body response
+who-found-victim	template	<no flags>	Who found the victim?	exact	who found the body response
+who-first-found	template	<no flags>	Who was it that first found the body?	exact	who found the body response
+who-found-where	template	<no flags>	Where did you find the body?	exact	body location response
+who-found-where-colonel	template	<no flags>	Where was the colonel found?	exact	body location response
+who-found-when	template	<no flags>	When was he found dead?	exact	time of death response
+who-found-evidence	template	<no flags>	What have you found so far?	exact	evidence response
+who-found-who-discovered	template	<no flags>	Who discovered	exact	evidence response
+who-found-arthur	arthur	<no flags>	Who found the body?	prefix	Billingsgate and I, old boy.
+who-found-billingsgate	billingsgate	<no flags>	Who found the body?	prefix	Mr. Coniston and myself, sir.
+who-found-millicent	millicent	<no flags>	Who found your father?	prefix	Arthur and Billingsgate, I'm told.
+who-found-sarah	sarah	<no flags>	Who found your husband?	prefix	Arthur and Billingsgate, I understand.
+who-found-redvers	redvers	<no flags>	Who found the body?	prefix	The young pup and the butler, so I'm told.
+who-found-goodbody	goodbody	<no flags>	Who found the body?	prefix	Mr. Coniston and Mr. B., dear.
+who-found-bagsby	bagsby	<no flags>	Who found the body?	prefix	Mr. Coniston and Mr. B., sir.
+who-found-mellors	mellors	<no flags>	Who found the body?	prefix	The young gentleman and the butler, so I was told.
+who-found-constable	constable	<no flags>	Who found the body?	prefix	The young gentleman and the butler, sir
+who-found-chester	chester	<no flags>	Who found the body?	prefix	The cat regards the question with total indifference.
+
+I accuse you! (but don't have all the clues)
+accuse-premature-short	template	<no flags>	accuse	exact	premature accusation response
+accuse-premature-guilty	template	<no flags>	guilty	exact	premature accusation response
+accuse-premature-accuse	template	<no flags>	I accuse you!	exact	premature accusation response
+accuse-premature-did-it	template	<no flags>	You did it	exact	premature accusation response
+accuse-premature-murderer	template	<no flags>	You are the murderer	exact	premature accusation response
+accuse-premature-killer	template	<no flags>	You are the killer	exact	premature accusation response
+accuse-premature-killed	template	<no flags>	You killed the colonel	exact	premature accusation response
+accuse-premature-murdered	template	<no flags>	You murdered the colonel	exact	premature accusation response
+accuse-premature-jaccuse	template	<no flags>	J'accuse!	exact	premature accusation response
+accuse-premature-of-murder	template	<no flags>	I accuse you of murder	exact	premature accusation response
+accuse-premature-confess	template	<no flags>	I accuse you, confess!	exact	premature accusation response
+accuse-premature-guilty-exclamation	template	<no flags>	You are guilty!	exact	premature accusation response
+accuse-premature-shoot	template	<no flags>	Did you shoot him?	exact	premature accusation response
+accuse-premature-sarah	sarah	<no flags>	Did you shoot your husband?	prefix	You mustn't say such things without evidence
+accuse-premature-millicent	millicent	<no flags>	Did you shoot your father?	prefix	That is a wicked thing to say without proof
+
+I accuse you! (the first time)
+accuse-first-short	template	all_clues	accuse	exact	first accusation response
+accuse-first-guilty	template	all_clues	guilty	exact	first accusation response
+accuse-first-accuse	template	all_clues	I accuse you!	exact	first accusation response
+accuse-first-did-it	template	all_clues	You did it	exact	first accusation response
+accuse-first-murderer	template	all_clues	You are the murderer	exact	first accusation response
+accuse-first-killer	template	all_clues	You are the killer	exact	first accusation response
+accuse-first-killed	template	all_clues	You killed the colonel	exact	first accusation response
+accuse-first-murdered	template	all_clues	You murdered the colonel	exact	first accusation response
+accuse-first-jaccuse	template	all_clues	J'accuse!	exact	first accusation response
+accuse-first-of-murder	template	all_clues	I accuse you of murder	exact	first accusation response
+accuse-first-confess	template	all_clues	I accuse you, confess!	exact	first accusation response
+accuse-first-guilty-exclamation	template	all_clues	You are guilty!	exact	first accusation response
+accuse-first-shoot	template	all_clues	Did you shoot him?	exact	first accusation response
+accuse-first-sarah	sarah	all_clues	Did you shoot your husband?	prefix	Sarah's hand goes to her throat
+accuse-first-millicent	millicent	all_clues	Did you shoot your father?	prefix	Millicent's composure cracks for the first time
+
+I accuse you! (subsequent times)
+accuse-again-short	template	all_clues,accuse_b4_tag	accuse	exact	subsequent accusation response
+accuse-again-guilty	template	all_clues,accuse_b4_tag	guilty	exact	subsequent accusation response
+accuse-again-accuse	template	all_clues,accuse_b4_tag	I accuse you!	exact	subsequent accusation response
+accuse-again-did-it	template	all_clues,accuse_b4_tag	You did it	exact	subsequent accusation response
+accuse-again-murderer	template	all_clues,accuse_b4_tag	You are the murderer	exact	subsequent accusation response
+accuse-again-killer	template	all_clues,accuse_b4_tag	You are the killer	exact	subsequent accusation response
+accuse-again-killed	template	all_clues,accuse_b4_tag	You killed the colonel	exact	subsequent accusation response
+accuse-again-murdered	template	all_clues,accuse_b4_tag	You murdered the colonel	exact	subsequent accusation response
+accuse-again-jaccuse	template	all_clues,accuse_b4_tag	J'accuse!	exact	subsequent accusation response
+accuse-again-of-murder	template	all_clues,accuse_b4_tag	I accuse you of murder	exact	subsequent accusation response
+accuse-again-confess	template	all_clues,accuse_b4_tag	I accuse you, confess!	exact	subsequent accusation response
+accuse-again-guilty-exclamation	template	all_clues,accuse_b4_tag	You are guilty!	exact	subsequent accusation response
+accuse-again-shoot	template	all_clues,accuse_b4_tag	Did you shoot him?	exact	subsequent accusation response
+accuse-again-sarah	sarah	all_clues,accuse_b4_sarah	Did you shoot your husband?	prefix	She looks at you steadily now, some of the shock worn off
+accuse-again-millicent	millicent	all_clues,accuse_b4_millicent	Did you shoot your father?	prefix	Her jaw sets and she regards you with cold, level eyes.
+
+Goodbye
+goodbye-word	template	<no flags>	goodbye	exact	goodbye response
+goodbye-bye	template	<no flags>	bye	exact	goodbye response
+goodbye-then	template	<no flags>	well, goodbye then	exact	goodbye response
+goodbye-thanks	template	<no flags>	thanks for your time	exact	goodbye response
+goodbye-thank-you	template	<no flags>	thank you very much	exact	goodbye response
+
+INTERNAL: Test successful accusation response
+internal-success-no-flag	template	<no flags>	accuse_succeed	exact	wildcard response
+internal-success-flag	template	accuse_succeed	accuse_succeed	exact	successful accusation response
+
+INTERNAL: Test failed accusation response
+internal-fail-no-flag	template	<no flags>	accuse_fail	exact	wildcard response
+internal-fail-flag	template	accuse_fail	accuse_fail	exact	failed accusation response
+
+Unhandled question falls back to the question wildcard
+unhandled-question	template	<no flags>	?	exact	unhandled question response
+unhandled-who	template	<no flags>	who	exact	unhandled question response
+unhandled-whose	template	<no flags>	whose	exact	unhandled question response
+unhandled-whom	template	<no flags>	whom	exact	unhandled question response
+unhandled-why	template	<no flags>	why	exact	unhandled question response
+unhandled-what	template	<no flags>	what	exact	unhandled question response
+unhandled-where	template	<no flags>	where	exact	unhandled question response
+unhandled-when	template	<no flags>	when	exact	unhandled question response
+unhandled-how	template	<no flags>	how	exact	unhandled question response
+unhandled-which	template	<no flags>	which	exact	unhandled question response
+unhandled-shoes	template	<no flags>	Whose shoes are these?	exact	unhandled question response
+unhandled-moon-speech	sarah	<no flags>	What colour is the moon?	contains	I'm afraid I really couldn't say. This has all been such a terrible shock.
+unhandled-moon-warning	sarah	<no flags>	What colour is the moon?	contains	That wasn't recognised. Try rephrasing it, or ask about a person, place, object or clue.
+unhandled-soup	redvers	x_newspaper	Do you like soup?	prefix	No idea whatsoever. Can we stick to the point?
+
+Something nonsensical falls back to the non-question wildcard
+nonsense-xyzzy	template	<no flags>	xyzzy plugh	exact	wildcard response
+nonsense-doormat	template	<no flags>	doormat	exact	wildcard response
+nonsense-door-mat	template	<no flags>	door-mat	exact	wildcard response
+nonsense-sleeping-draught	template	<no flags>	Tell me about the sleeping draught	exact	wildcard response
+nonsense-lace-speech	sarah	<no flags>	Arsenic and old lace	contains	I'm not sure what you'd have me say to that, Inspector.
+nonsense-lace-warning	sarah	<no flags>	Arsenic and old lace	contains	That wasn't recognised. Try rephrasing it, or ask about a person, place, object or clue.
