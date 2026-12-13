@@ -193,7 +193,7 @@ from looking at them in the snow."
 "There seem to be prints absolutely everywhere. I really couldn't
 tell you which are significant."
 
-pond
+(pond/ice/frozen)
 "The pond? I really couldn't tell you much. It freezes over every
 winter and always looks rather bleak this time of year, I'm afraid."
 
@@ -260,7 +260,7 @@ at it when I pass the window."
 his cigars, Sarah's things on the dressing table - nothing I'd call unusual,
 even last night."
 
-+were +you +in -with +(room/study/lounge/hall/kitchen/pantry)
++were +you +(in/on/at) -with +(room/study/lounge/hall/kitchen/pantry/terrace/pond/garden/grounds/outside/lawn/cottage)
 "Which room do you mean? After dinner I was in the lounge with Sarah, and
 then in the music room with Arthur, playing duets, until about 10:30. After
 that I went up to my bedroom and stayed there."

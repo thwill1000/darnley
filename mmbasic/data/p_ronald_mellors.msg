@@ -149,7 +149,7 @@ see as I owe anyone an account of myself."
 
 +(cat/chester/ginger) opinion
 "Chester. Good ratter, keeps the stables clear of vermin. I feed him
-same as the horses - he earns his keep, unlike some."
+same as the horse - he earns his keep, unlike some."
 
 +(officer/policeman/police) opinion
 "Seen him stood at the gate. Doesn't concern me - I keep to the grounds,
@@ -176,7 +176,7 @@ Don't mean nothing."
 "There's prints all over the estate this time of year. Don't mean
 nothing on their own."
 
-pond
+(pond/ice/frozen)
 "Pond's out past the terrace. Freezes over every winter same as it
 always has. I found a statue in it two days back, but that's all I
 can tell you."
@@ -221,7 +221,7 @@ inch thick on that tarpaulin, if you care to look."
 "Saw it come up the drive this morning. Nothing to do with me - I don't go
 poking about other people's motors."
 
-+were +you +in -with +(room/study/lounge/hall/kitchen/pantry)
++were +you +(in/on/at) -with +(room/study/lounge/hall/kitchen/pantry/terrace/pond/garden/grounds/outside/lawn/cottage)
 "Not the house. I was in my cottage from 8:00 and in bed by 10:00. Never
 go past the kitchen door up there."
 

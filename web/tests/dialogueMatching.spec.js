@@ -1629,6 +1629,14 @@ describe('verbSay() against the real template/suspect .msg files', () => {
       'Were you in the music room last night?',
       'Were you in the study?',
       'Were you in the kitchen at 11:30?',
+      'Were you on the terrace?',
+      'Were you at the pond?',
+      'Were you in the garden?',
+      'Were you in the grounds last night?',
+      'Were you on the lawn?',
+      'Were you at the cottage?',
+      'Were you out on the terrace at 11:30?',
+      'Were you outside at 11:30?',
     ]);
 
     // Neighbouring topics keep their own answers.
@@ -1636,30 +1644,55 @@ describe('verbSay() against the real template/suspect .msg files', () => {
     assertResponse('Were you with Millicent in the music room?', 'vouch for millicent response');
     assertResponse('Did you hear a bang in the music room?', 'bang/shot timeline response');
     assertResponse('Was Arthur in the music room?', 'arthur response');
+    assertResponse('Were you outside?', 'unhandled question response');
+
+    // "-with" zeroes the were-you entry, so the vouching entry wins.
+    assertResponse('Were you on the terrace with Millicent?', 'vouch for millicent response');
+    assertResponse('Were you with Arthur at the pond?', 'vouch for arthur response');
+
+    // "Where were you at <time>" has no place word, so alibi is unchanged.
+    assertResponse('Where were you at 10:30?', 'alibi response');
+    assertResponse('Where were you last night?', 'alibi response');
+
+    // A place word, a preposition and "were you" score 4, beating alibi's 3.
+    assertResponse('Where were you at the pond?', 'were you in room response');
+
+    // Other topics that mention outdoor places keep their own answers.
+    assertResponse('Tell me about the pond', 'pond response');
+    assertResponse('Tell me about the terrace gate', 'orchard gate response');
+    assertResponse('Did you hear a bang on the terrace?', 'bang/shot timeline response');
 
     target('arthur');
     assertResponse('Were you in the music room last night?', 'Which room, old boy?', true);
+    assertResponse('Were you on the terrace?', 'Which room, old boy?', true);
 
     target('millicent');
     assertResponse('Were you in the music room last night?', 'Which room do you mean?', true);
+    assertResponse('Were you at the pond?', 'Which room do you mean?', true);
 
     target('sarah');
     assertResponse('Were you in the music room last night?', 'After dinner I was in the lounge', true);
+    assertResponse('Were you on the terrace?', 'After dinner I was in the lounge', true);
 
     target('redvers');
     assertResponse('Were you in the music room last night?', 'Rooms? The billiard room', true);
+    assertResponse('Were you in the garden?', 'Rooms? The billiard room', true);
 
     target('billingsgate');
     assertResponse('Were you in the music room last night?', 'The dining room and the billiard room, sir', true);
+    assertResponse('Were you on the terrace?', 'The dining room and the billiard room, sir', true);
 
     target('goodbody');
     assertResponse('Were you in the music room last night?', 'The kitchen, dear, all evening', true);
+    assertResponse('Were you in the grounds?', 'The kitchen, dear, all evening', true);
 
     target('bagsby');
     assertResponse('Were you in the music room last night?', 'Only the kitchen, sir', true);
+    assertResponse('Were you at the pond?', 'Only the kitchen, sir', true);
 
     target('mellors');
     assertResponse('Were you in the music room last night?', 'Not the house.', true);
+    assertResponse('Were you on the lawn?', 'Not the house.', true);
   });
 
   it('Did you see anything suspicious?', () => {

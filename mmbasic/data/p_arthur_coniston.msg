@@ -201,7 +201,7 @@ than a nod with him on my way past the gate."
 "Prints everywhere, old boy. I shouldn't like to guess which ones
 signify anything."
 
-pond
+(pond/ice/frozen)
 "The pond? Frozen stiff, poor thing. Not much fun for anything in
 this weather, I'm afraid - can't say it's occupied my thoughts."
 
@@ -263,7 +263,7 @@ you the last time anyone took it out."
 "Can't say I've paid it much attention, old boy. Rather glad it's there,
 though, given the circumstances."
 
-+were +you +in -with +(room/study/lounge/hall/kitchen/pantry)
++were +you +(in/on/at) -with +(room/study/lounge/hall/kitchen/pantry/terrace/pond/garden/grounds/outside/lawn/cottage)
 "Which room, old boy? After dinner it was the billiard room for a frame or
 two, then the lounge with the ladies, then the music room with Millicent
 from about 10:00. She went up at 10:30 and I stayed on there with a cigar
@@ -414,8 +414,8 @@ Slingsby - man had the look of someone with troubles on his mind
 last night. But don't quote me, old boy."
 
 +(stone/rock)
-"That's the one I used, old boy - picked it up from the terrace. Not that big,
-but it did the job. Can't think it matters where it ended up."
+"That's the one I used, old boy - picked it up from the edge of the terrace.
+Not that big, but it did the job. Can't think it matters where it ended up."
 
 +(arthur/you) +study (ask/asked/open/door/window/key/keys/knock/knocked/broken/find/found/go/went/when)
 "About 11:35, old boy - I came down for a cigar and noticed a light

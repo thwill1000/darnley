@@ -217,7 +217,7 @@ concerned, old man."
 "Prints all over the blasted grounds, so I'm told. Couldn't tell
 you one from another."
 
-pond
+(pond/ice/frozen)
 "The pond? Blasted eyesore if you ask me, frozen solid like
 everything else in this wretched weather. Can't say it interests me
 in the slightest."
@@ -280,7 +280,7 @@ cause to examine it, old man."
 "Damned conspicuous thing, sitting there on the drive. Still, better you came
 than nobody at all, I suppose."
 
-+were +you +in -with +(room/study/lounge/hall/kitchen/pantry)
++were +you +(in/on/at) -with +(room/study/lounge/hall/kitchen/pantry/terrace/pond/garden/grounds/outside/lawn/cottage)
 "Rooms? The billiard room for a game and some port, the lounge for half an
 hour, then Darnley's study from 10:00 to 10:30. After that the servants'
 quarters, where I went straight to bed. What the devil is this in aid of?"

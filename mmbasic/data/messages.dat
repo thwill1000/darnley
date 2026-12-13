@@ -65,14 +65,14 @@ the ensemble. A heavy mahogany door leads back out to the
 
 LOC002_ORCHARD
 Bare apple trees stand in rows across the frozen orchard ground,
-branches black against a white sky. A park wall runs along the north boundary.
-Snow covers the ground between the trunks, unmarked but for the odd bird track.
-A path to the east leads to the [[green:Kitchen garden]]. In the south wall a
+branches black against a white sky. The high park wall runs along the north
+boundary, and an inner wall to the south divides the orchard from the terrace.
+A path to the east leads to the [[green:Kitchen garden]]. In the inner wall a
 weathered [[green:gate]] leads through to the [[green:Paved terrace]].
 
 LOC003_KITCHEN_GARDEN
 The kitchen garden lies frozen and barren under snow. [[green:Footprints]]
-criss-cross the frozen vegetables. The [[green:Orchard]] spreads to the north
+criss-cross the frozen beds. The [[green:Orchard]] spreads to the north
 and west, the [[green:Outhouses]] to the east, and the [[green:Kitchen]] door
 to the south.
 
@@ -85,8 +85,9 @@ lies west, the [[green:Maze]] to the south.
 
 LOC005_ORNAMENTAL_POND
 At the western end of a [[green:Paved terrace]] stands an ornamental
-[[green:pond]], its surface frozen and hard. Four stone pedestals around it once
-held [[green:marble statues]] - the Four Seasons - but one is missing.
+[[green:pond]], its surface frozen and hard. Four stone pedestals stand around
+it. Three still hold [[green:marble statues]] - the Four Seasons - but the
+fourth is empty.
 [[green:Footprints]] in the snow lead from the terrace to the pond's edge and
 back.
 
@@ -119,7 +120,7 @@ glass [[green:display case]] mounted on the wall holds a collection of flints
 and pottery shards.@
 @
 Interior doors lead to the
-[[green:Dining room]], [[green:Music room]], [[green:Colonel's study]], and
+[[green:Dining room]], [[green:Music room]], [[green:Colonel's study]] and
 [[green:Lounge]]. Alternatively the staircase climbs to the
 [[green:Upstairs landing]]. A door that would otherwise lead through to the
 kitchen passage stands blocked by [[green:stacked furniture]].
@@ -143,8 +144,9 @@ LOC011_MAZE
 Chest-height box hedges form the walls of this modest maze. They are
 dark and winter-dense, with a thin crust of snow along each flat top.
 The paths between them are scuffed and disturbed, though some
-[[green:footprints]] can still be made out. Some [[green:Outhouses]] lie north
-whilst the [[green:Avenue of statues]] leads west across the front of the house.
+[[green:footprints]] can still be made out. The [[green:Outhouses]] lie to the
+north, whilst the [[green:Avenue of statues]] leads west across the front of
+the house.
 
 LOC012_TENNIS_COURT
 A snow-covered tennis court lies beside a gravel path that runs clockwise
@@ -154,23 +156,24 @@ around the house, with a bed of withered flowers on the far side.
 [[green:Paved terrace]] north.
 
 LOC013_LOUNGE
-A three-piece suite sits upon a Chinese carpet scattered with magazines and
-novels. Recent family portraits hang on the walls, and a carved marble fireplace
-holds the ash and embers of a recent fire. [[green:Millicent Darnley]] sits
-here. Doors lead to the [[green:Hall]] and the [[green:Colonel's study]].
+A three-piece suite sits upon a Chinese carpet, with magazines and novels
+scattered  nearby. Recent family portraits hang on the walls, and a carved
+marble fireplace holds the ash and embers of a recent fire.
+[[green:Millicent Darnley]] sits here. Doors lead to the [[green:Hall]]
+and the [[green:Colonel's study]].
 
 LOC014_DINING_ROOM
 A fine oak table with William and Mary chairs fills the centre. A glass case
 holds Delft pottery; a sideboard holds a silver wine cooler and Sevres urns.
 The fireplace is of carved marble and the walls hold various Italian landscapes.
-Doors lead to the [[green:Hall]], [[green:Butler's pantry]], [[green:Music room]],
+Doors lead to the [[green:Hall]], [[green:Butler's pantry]], [[green:Music room]]
 and [[green:Billiard room]].
 
 LOC015_MUSIC_ROOM
 A [[green:piano]] occupies the centre with a [[green:brass ashtray]] on top.
 Several chairs, a music stand, and a large harp complete the room.
 [[green:Arthur Coniston]] lingers here. Doors lead to the [[green:Hall]],
-[[green:Dining room]], and [[green:Billiard room]].
+[[green:Dining room]] and [[green:Billiard room]].
 
 LOC016_BILLIARD_ROOM
 A full-size billiard table commands the centre. A board on the wall records a
@@ -251,7 +254,7 @@ LOC025_LANDING
 The landing walls hold fine antlers and animal heads alongside unflattering
 portraits of the Darnley ancestors. Doors lead to the [[green:Morning room]],
 [[green:Millicent's bedroom]], [[green:West guest room]],
-[[green:Servants' quarters]], and [[green:Bathroom]], while stairs lead down
+[[green:Servants' quarters]] and [[green:Bathroom]], while stairs lead down
 into the [[green:Hall]].
 
 LOC026_SERVANTS_QUARTERS
@@ -273,7 +276,7 @@ LOC028_MORNING_ROOM
 A chintz sofa and occasional table with magazines and books furnish this room.
 A [[green:piano]] stands against one wall, whilst a [[green:gramophone]] sits on
 a table, surrounded by watercolour bird pictures. [[green:Sarah Darnley]] rests
-here. Doors lead to the [[green:Master bedroom]], [[green:East guest room]], and
+here. Doors lead to the [[green:Master bedroom]], [[green:East guest room]] and
 [[green:Upstairs landing]].
 
 LOC029_EAST_GUEST_ROOM
@@ -540,8 +543,10 @@ top of others and half-hidden amongst them sits a [[green:small stone]].
 
 OBJ234_GRAMOPHONE
 !provides x_gramophone new_clue
-It has a device for playing several records in sequence. All the records
-currently loaded into the device are Chopin.
+Fitted with a pricey automatic record-changer, the gramophone has ejected
+several Chopin discs into its felt-lined bin. The tonearm rests on the final
+record, where the needle is trapped in a scratch; if powered, it would likely
+be repeating the same phrase over and over.
 
 OBJ235_PIANO_MORNING
 There are several sheets of Schubert Lieder music on the piano's music
@@ -633,10 +638,9 @@ that seems merely decorative in daylight and considerably less so after dark.
 
 OBJ252_DOORMAT
 The doormat is made of coarse coir and bears the word 'WELCOME' in faded letters.
-It is decidedly damp with recent use, the moisture having soaked onto the
-marble tiles beneath it. The dampness is concentrated at the edges and corners.
-There are distinct muddy footprints impressed into the coir - at least two sets,
-one noticeably smaller than the other. The mat has not yet dried.
+It is decidedly damp with recent use, the moisture soaked onto the marble tiles
+beneath it. It has been trampled by so many feet this morning, your own
+included, that nothing can be read from it.
 
 OBJ253_CHEROOT_BUTT
 !requires x_statue
@@ -994,7 +998,7 @@ e.g.@
   [[green:SAY tell me about the murder]]
 
 MULTIPLE_SAY_TARGETS
-There are multiple listeners here, try:@
+There are several `people` here, try:@
   [[green:SAY ]][[cyan:suspect]][[green:,]] [[cyan:conversation topic]]@
 e.g.@
   [[green:SAY policeman, tell me about the murder]]

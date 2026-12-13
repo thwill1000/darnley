@@ -141,8 +141,8 @@ the general direction of the house.@
 "Mrrrow."
 
 +(billingsgate/butler) opinion
-He perks up hopefully - Billingsgate is known to bring scraps down
-to the stables from time to time.@
+He perks up at the name - the butler lives beside the kitchen, and the kitchen
+door is where he has learned to beg.@
 @
 "Meow. Meow. MEOW."
 
@@ -159,7 +159,7 @@ tail twitches once, fondly.@
 "Mrrrp."
 
 +(mellors/gamekeeper) opinion
-The cat sits up properly at this - Mellors feeds the stable cats and
+The cat sits up properly at this - Mellors feeds him and
 is, as far as the cat is concerned, the only person in the household
 who matters.@
 @

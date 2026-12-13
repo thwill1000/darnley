@@ -193,7 +193,7 @@ perfume
 +(footprints/shoeprints/bootprints/prints) foot boots shoes
 "footprints response"
 
-pond
+(pond/ice/frozen)
 "pond response"
 
 pipe
@@ -238,7 +238,7 @@ daimler car motor saloon garage
 +(master/colonel) +bedroom | dressing
 "master bedroom response"
 
-+were +you +in -with +(room/study/lounge/hall/kitchen/pantry)
++were +you +(in/on/at) -with +(room/study/lounge/hall/kitchen/pantry/terrace/pond/garden/grounds/outside/lawn/cottage)
 "were you in room response"
 
 (dinner/supper/coffee)
