@@ -281,7 +281,7 @@ the morning room with no-one there, and the study door was locked.
 Afterwards there were the bootprints, of course - I followed them
 round to the kitchen door."
 
--dinner events yesterday murder last happened happened
+-dinner events yesterday murder last happened happened statement
 "I was down for the weekend. It was no secret that I was going to ask
 Colonel Darnley for permission to marry Millicent. I popped the question
 to the old boy in the afternoon and he agreed. Last night we all had

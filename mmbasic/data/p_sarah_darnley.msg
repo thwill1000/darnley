@@ -315,7 +315,7 @@ noises - a bang at about 10:30, which I took for Sir Redvers leaving
 the study, and something like a shot around 11:30, which I took for
 poachers."
 
--dinner events yesterday murder last happened happened
+-dinner events yesterday murder last happened happened statement
 "Last night we all had dinner together. Afterwards the men played billiards
 while Millicent and I had coffee in the lounge.@
 @

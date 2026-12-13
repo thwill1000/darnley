@@ -295,7 +295,7 @@ for half an hour."
 a log. If anything went on after that, I was in no position to see
 it."
 
--dinner events yesterday murder last happened happened
+-dinner events yesterday murder last happened happened statement
 "I arrived yesterday afternoon, without warning, to see Darnley on
 business. He asked me to stay, so I had dinner with the family and
 young Coniston. Afterwards - at about 9:00 - we gentlemen had a game

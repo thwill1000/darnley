@@ -69,6 +69,7 @@ events-walk-through	template	<no flags>	walk me through the events of that night
 events-murder	template	<no flags>	run me through the events of the murder	exact	events response
 events-see-anything	template	<no flags>	Did you see anything last night?	exact	events response
 events-redvers	template	<no flags>	Redvers what happened	exact	events response
+events-statement	template	<no flags>	Please give me your statement	exact	events response
 
 Why are you here?
 why-here	template	<no flags>	why are you here	exact	why here response

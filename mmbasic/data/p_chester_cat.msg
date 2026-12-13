@@ -208,7 +208,7 @@ usual.@
 @
 "Mrow."
 
--dinner events yesterday murder last happened happened
+-dinner events yesterday murder last happened happened statement
 The cat stares at you with enormous, unblinking green eyes, offering
 absolutely nothing by way of testimony. He was, after all, asleep in
 the stables the whole night, as usual.@

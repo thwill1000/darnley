@@ -269,7 +269,7 @@ the lounge. Then we washed up while Mr. B. cleaned the boots."
 "Nothing, sir, honest. I was asleep until Mr. Coniston woke Mr. B.,
 and I stayed where I was."
 
--dinner events yesterday murder last happened happened
+-dinner events yesterday murder last happened happened statement
 "Last night I helped Mrs. Goodbody to prepare dinner and afterwards I served
 coffee in the lounge to Mrs. Sarah and Miss Millicent. Then I helped Mrs. G.
 to wash up whilst Mr. Billingsgate cleaned the boots. Just before we went to
