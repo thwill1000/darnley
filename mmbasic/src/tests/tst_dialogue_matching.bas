@@ -1860,36 +1860,69 @@ Sub test_were_you_in_room()
   assert_response("Were you in the music room last night?", "were you in room response")
   assert_response("Were you in the study?", "were you in room response")
   assert_response("Were you in the kitchen at 11:30?", "were you in room response")
+  assert_response("Were you on the terrace?", "were you in room response")
+  assert_response("Were you at the pond?", "were you in room response")
+  assert_response("Were you in the garden?", "were you in room response")
+  assert_response("Were you in the grounds last night?", "were you in room response")
+  assert_response("Were you on the lawn?", "were you in room response")
+  assert_response("Were you at the cottage?", "were you in room response")
+  assert_response("Were you out on the terrace at 11:30?", "were you in room response")
+  assert_response("Were you outside at 11:30?", "were you in room response")
 
   ' Neighbouring topics keep their own answers.
   assert_response("Where were you at 10:30?", "alibi response")
   assert_response("Were you with Millicent in the music room?", "vouch for millicent response")
   assert_response("Did you hear a bang in the music room?", "bang/shot timeline response")
   assert_response("Was Arthur in the music room?", "arthur response")
+  assert_response("Were you outside?", "unhandled question response")
+
+  ' "-with" zeroes the were-you entry, so the vouching entry wins.
+  assert_response("Were you on the terrace with Millicent?", "vouch for millicent response")
+  assert_response("Were you with Arthur at the pond?", "vouch for arthur response")
+
+  ' "Where were you at <time>" has no place word, so alibi is unchanged.
+  assert_response("Where were you at 10:30?", "alibi response")
+  assert_response("Where were you last night?", "alibi response")
+
+  ' A place word, a preposition and "were you" score 4, beating alibi's 3.
+  assert_response("Where were you at the pond?", "were you in room response")
+
+  ' Other topics that mention outdoor places keep their own answers.
+  assert_response("Tell me about the pond", "pond response")
+  assert_response("Tell me about the terrace gate", "orchard gate response")
+  assert_response("Did you hear a bang on the terrace?", "bang/shot timeline response")
 
   target_suspect("arthur")
   assert_response("Were you in the music room last night?", "Which room, old boy?", 1)
+  assert_response("Were you on the terrace?", "Which room, old boy?", 1)
 
   target_suspect("millicent")
   assert_response("Were you in the music room last night?", "Which room do you mean?", 1)
+  assert_response("Were you at the pond?", "Which room do you mean?", 1)
 
   target_suspect("sarah")
   assert_response("Were you in the music room last night?", "After dinner I was in the lounge", 1)
+  assert_response("Were you on the terrace?", "After dinner I was in the lounge", 1)
 
   target_suspect("redvers")
   assert_response("Were you in the music room last night?", "Rooms? The billiard room", 1)
+  assert_response("Were you in the garden?", "Rooms? The billiard room", 1)
 
   target_suspect("billingsgate")
   assert_response("Were you in the music room last night?", "The dining room and the billiard room, sir", 1)
+  assert_response("Were you on the terrace?", "The dining room and the billiard room, sir", 1)
 
   target_suspect("goodbody")
   assert_response("Were you in the music room last night?", "The kitchen, dear, all evening", 1)
+  assert_response("Were you in the grounds?", "The kitchen, dear, all evening", 1)
 
   target_suspect("bagsby")
   assert_response("Were you in the music room last night?", "Only the kitchen, sir", 1)
+  assert_response("Were you at the pond?", "Only the kitchen, sir", 1)
 
   target_suspect("mellors")
   assert_response("Were you in the music room last night?", "Not the house.", 1)
+  assert_response("Were you on the lawn?", "Not the house.", 1)
 End Sub
 
 Sub test_suspicious()

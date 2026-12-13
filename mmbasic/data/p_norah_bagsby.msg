@@ -188,7 +188,7 @@ print to me."
 "There's ever so many prints about the place, sir. I wouldn't know
 which ones you mean."
 
-pond
+(pond/ice/frozen)
 "The pond, sir? I don't go down there if I can help it. It's ever
 so cold, and I don't much care for the ice - not since I slipped on
 it as a girl."
@@ -216,7 +216,7 @@ shivers even in summer. I couldn't tell you a thing about it."
 "Oh, that's Sir Redvers' suit, sir. He came ever so sudden and there was
 nowhere for him but our room, on account of Mr. Coniston having the
 east guest room already, and the west guest room being all in a state with
-the redecorating. I felt right embarrassed hanging a gentleman's
+the redecorating. I felt right embarrassed seeing a gentleman's
 suit up next to my own things, but Mrs. G. said not to make a fuss."
 
 stacked furniture
@@ -255,7 +255,7 @@ motor car sat there on our own drive first thing."
 "Only one side of the bed had been slept in, sir, when I looked in earlier.
 I haven't done the room yet this morning."
 
-+were +you +in -with +(room/study/lounge/hall/kitchen/pantry)
++were +you +(in/on/at) -with +(room/study/lounge/hall/kitchen/pantry/terrace/pond/garden/grounds/outside/lawn/cottage)
 "Only the kitchen, sir, and the lounge when I took the ladies' coffee in.
 Then Mr. B.'s pantry for bed. I don't go in the other rooms of an evening,
 honest I don't."

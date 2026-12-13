@@ -201,7 +201,7 @@ the prints were, and a good deal bigger than him."
 "There's prints all over the snow, dear. Can't say I paid them any
 mind beyond keeping the kitchen floor clean."
 
-pond
+(pond/ice/frozen)
 "That old pond, dear? Frozen over solid this time of year, I'd
 think. Not somewhere I go traipsing about, not with my knees the
 way they are."
@@ -265,7 +265,7 @@ Not something that concerns the kitchen."
 "That's your motor, dear, isn't it? Can't say I've been out to look at it -
 too much to see to in the kitchen this morning."
 
-+were +you +in -with +(room/study/lounge/hall/kitchen/pantry)
++were +you +(in/on/at) -with +(room/study/lounge/hall/kitchen/pantry/terrace/pond/garden/grounds/outside/lawn/cottage)
 "The kitchen, dear, all evening - cooking, and then washing up with Norah
 - and Mr. B.'s pantry once we went to bed. I don't set foot in the grand
 rooms."

@@ -210,7 +210,7 @@ a study of the prints."
 "There are prints all over the place, sir - boots, slippers, shoes.
 I couldn't begin to say which matter and which don't."
 
-pond
+(pond/ice/frozen)
 "The ornamental pond, sir? It lies beyond the terrace - frozen solid
 at this time of year, I shouldn't wonder. Not a place I have call to
 visit myself."
@@ -284,7 +284,7 @@ trap for short journeys. Mellors would know more about its upkeep than I do."
 examine it closely - my attention has been rather taken up with other
 matters."
 
-+were +you +in -with +(room/study/lounge/hall/kitchen/pantry)
++were +you +(in/on/at) -with +(room/study/lounge/hall/kitchen/pantry/terrace/pond/garden/grounds/outside/lawn/cottage)
 "The dining room and the billiard room, sir, until a little after 9:00.
 Then the kitchen for my own supper and the boots, and my pantry from
 shortly after 10:30 until Mr. Coniston woke me at 11:40."
