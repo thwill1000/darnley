@@ -98,7 +98,7 @@ left it propped up behind the wall, sir."
 since then it's been the household and yourself, nobody else through
 the gate."
 
--dinner events yesterday murder last happened happened
+-dinner events yesterday murder last happened happened statement
 "Can't help you there, sir. I only came on duty this morning when the
 call came in - whatever happened last night, it happened before my
 time."

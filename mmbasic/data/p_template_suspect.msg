@@ -248,7 +248,7 @@ daimler car motor saloon garage
 "suspicious response"
 
 # "happened" deliberately scores 2
--dinner events yesterday murder last happened happened
+-dinner events yesterday murder last happened happened statement
 "events response"
 
 +why +(here/visiting/visit) | +here what brings

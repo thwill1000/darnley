@@ -281,7 +281,7 @@ supper at 9:30."
 and I took it for poachers. Mr. Coniston turned up a while later
 in his dressing gown and slippers to wake Mr. B."
 
--dinner events yesterday murder last happened happened
+-dinner events yesterday murder last happened happened statement
 "Last night I cooked and washed up with Norah. At about 10:30 I heard a
 loud bang, which gave me quite a shock. Not long after we went to bed; me and
 Norah behind the curtain and Mr. B. on the other side. We had to muck in with

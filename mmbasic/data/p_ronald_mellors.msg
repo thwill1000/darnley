@@ -232,7 +232,7 @@ go past the kitchen door up there."
 "Saw nothing, and I'd have seen it. Snow shows every track and there
 wasn't one on my rounds at 8:00. After that I was in my cottage."
 
--dinner events yesterday murder last happened happened
+-dinner events yesterday murder last happened happened statement
 "Last night I did my last rounds at 8:00. I saw nothing suspicious and no tracks
 in the new snow. I spent the
 rest of the evening at home and went to bed at 10:00. I didn't hear any strange

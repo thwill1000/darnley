@@ -298,7 +298,7 @@ room and withdrew a little after 9:00."
 "Nothing, sir, until Mr. Coniston woke me. I was cleaning boots in the
 kitchen until the bang at 10:30, and saw no-one in that time."
 
--dinner events yesterday murder last happened happened
+-dinner events yesterday murder last happened happened statement
 "Last night I waited on the guests at dinner. There was the family,
 Mr. Coniston, and Sir Redvers, who had arrived unannounced in the afternoon.
 The atmosphere at dinner, I am bound to say, was not entirely

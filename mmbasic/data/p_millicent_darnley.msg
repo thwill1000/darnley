@@ -275,7 +275,7 @@ Arthur wanted Daddy to announce it in his own time, and now he never will."
 servants' quarters, and later Sarah kept playing the same piano passage
 over and over, but that's all."
 
--dinner events yesterday murder last happened happened
+-dinner events yesterday murder last happened happened statement
 "Last night we all ate together until coffee which Sarah and I took
 together in the lounge. The men joined us later for half an hour,
 then Arthur and I went into the music room where we talked for a
