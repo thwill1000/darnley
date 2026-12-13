@@ -817,8 +817,15 @@ broken-window-french	template	<no flags>	how was the french window broken	exact	
 broken-window-shattered	template	<no flags>	what about the shattered pane	exact	broken window response
 broken-window-glass	template	<no flags>	tell me about the broken glass	exact	broken window response
 broken-window-door	template	<no flags>	Who broke the glass in the door?	exact	broken window response
+broken-window-alone	template	<no flags>	window	exact	broken window response
+broken-window-tell	template	<no flags>	Tell me about the window	exact	broken window response
+broken-window-pane	template	<no flags>	What about the pane?	exact	broken window response
+broken-window-hole	template	<no flags>	What about the hole in the window?	exact	broken window response
+broken-window-locked	template	<no flags>	Was the window locked?	exact	broken window response
+broken-window-study	template	<no flags>	What about the study window?	exact	broken window response
 broken-window-billingsgate	billingsgate	<no flags>	tell me about the broken window	prefix	I broke it myself, sir
 broken-window-arthur	arthur	<no flags>	tell me about the broken window	prefix	That was me, old boy
+broken-window-kitchen	template	<no flags>	Was the kitchen window open?	exact	unhandled question response
 
 Who threw the stone through the study window?
 stone-short	template	<no flags>	stone	exact	stone response
@@ -953,9 +960,13 @@ master-bedroom-tell	template	<no flags>	Tell me about the master bedroom	exact	m
 master-bedroom-dressing-table	template	<no flags>	Tell me about the dressing table	exact	master bedroom response
 master-bedroom-question	template	<no flags>	What about the master bedroom?	exact	master bedroom response
 master-bedroom-colonel	template	<no flags>	What about the Colonel's bedroom?	exact	master bedroom response
-master-bedroom-bed	template	<no flags>	bed	exact	wildcard response
-master-bedroom-bed-tell	template	<no flags>	Tell me about the bed	exact	wildcard response
+master-bedroom-bed	template	<no flags>	bed	exact	master bedroom response
+master-bedroom-bed-tell	template	<no flags>	Tell me about the bed	exact	master bedroom response
+master-bedroom-coverlet	template	<no flags>	What about the coverlet?	exact	master bedroom response
+master-bedroom-nightshirt	template	<no flags>	Whose nightshirt is on the pillow?	exact	master bedroom response
+master-bedroom-slept	template	<no flags>	Who slept in the bed?	exact	master bedroom response
 master-bedroom-wardrobe	template	<no flags>	wardrobe	exact	wildcard response
+master-bedroom-dressing-gown	template	<no flags>	dressing gown	exact	wildcard response
 master-bedroom-sarah	sarah	<no flags>	Tell me about the master bedroom	prefix	I don't see what my bedroom has to do with anything
 master-bedroom-sarah-husband	sarah	<no flags>	What about your husband's bedroom?	prefix	I don't see what my bedroom has to do with anything
 master-bedroom-millicent	millicent	<no flags>	Tell me about the master bedroom	prefix	I don't often go into Daddy's room,
@@ -1199,7 +1210,6 @@ bedtime-what-time	template	<no flags>	What time did you go to bed?	exact	alibi r
 bedtime-when	template	<no flags>	When did you go to bed?	exact	alibi response
 bedtime-early	template	<no flags>	Did you go to bed early?	exact	alibi response
 bedtime-retire	template	<no flags>	What time did you retire?	exact	alibi response
-bedtime-bed	template	<no flags>	Tell me about the bed	exact	wildcard response
 bedtime-arthur	arthur	<no flags>	What time did you go to bed?	prefix	Millicent and I were together in the music room at 10:30, and I turned in
 bedtime-sarah	sarah	<no flags>	What time did you go to bed?	prefix	At 10:30 I was reading
 bedtime-mellors	mellors	<no flags>	What time did you go to bed?	prefix	I was in my cottage alone all evening, and in bed by 10:00

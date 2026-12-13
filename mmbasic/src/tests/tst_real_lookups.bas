@@ -58,7 +58,9 @@ If read_advent_section%(DATA_FILE$, "!clues", clues$()) <> NUM_CLUES% Then Error
 Const ORCHARD$ = "LOC002_ORCHARD"
 Const TERRACE$ = "LOC006_TERRACE"
 Const STUDY$ = "LOC007_COLONELS_STUDY"
+Const PANTRY$ = "LOC010_BUTLERS_PANTRY"
 Const COTTAGE$ = "LOC023_GAMEKEEPERS_COTTAGE"
+Const MASTER_BEDROOM$ = "LOC027_MASTER_BEDROOM"
 
 Const ORCHARD_BLOCKED$ = "A weathered gate in the old stone wall leads through to the terrace"
 Const TERRACE_BLOCKED$ = "A weathered gate in the orchard wall stands shut."
@@ -67,6 +69,8 @@ Const TERRACE_GATE$ = "A gate in the high stone wall at the northern edge of the
 Const SHARDS$ = "This is the glass from the broken french window pane."
 Const PORT_GLASS$ = "The port glass is one of a set engraved"
 Const STUDY_WINDOW$ = "The french window has a jagged hole where one pane has been broken."
+Const PANTRY_CURTAIN$ = "A curtain on a rail screens off part of the room."
+Const MASTER_BED$ = "The bed is large and ornate"
 
 add_test("verb_go() 'go gate' from the orchard gives the blocked-gate message", "test_go_gate_orchard_blocked")
 add_test("verb_go() 'go gate' from the terrace gives the blocked-gate message", "test_go_gate_terrace_blocked")
@@ -78,6 +82,9 @@ add_test("verb_examine() 'examine shattered pane' in the study gives the shards"
 add_test("verb_examine() 'examine port glass' still gives the port glass", "test_ex_port_glass_unchanged")
 add_test("verb_examine() 'examine broken window' gives the french window", "test_ex_broken_window_frame")
 add_test("verb_examine() 'examine hole' gives the french window", "test_ex_hole_french_window")
+add_test("verb_examine() 'examine curtain' in the pantry describes the sleeping arrangements", "test_ex_pantry_curtain")
+add_test("verb_examine() 'examine bed' in the pantry gives the curtain, not the master bed", "test_ex_pantry_bed")
+add_test("verb_examine() 'examine bed' in the master bedroom is unchanged", "test_ex_master_bed_same")
 add_test("Examining the cottage cigarette ends sets the clue flags", "test_cottage_ends_clue")
 add_test("There are 11 clues and the cottage cigarettes are one of them", "test_clue_count_and_list")
 
@@ -163,6 +170,21 @@ End Sub
 Sub test_ex_hole_french_window()
   run_verb(STUDY$, "examine hole")
   assert_output_starts(STUDY_WINDOW$)
+End Sub
+
+Sub test_ex_pantry_curtain()
+  run_verb(PANTRY$, "examine curtain")
+  assert_output_starts(PANTRY_CURTAIN$)
+End Sub
+
+Sub test_ex_pantry_bed()
+  run_verb(PANTRY$, "examine bed")
+  assert_output_starts(PANTRY_CURTAIN$)
+End Sub
+
+Sub test_ex_master_bed_same()
+  run_verb(MASTER_BEDROOM$, "examine bed")
+  assert_output_starts(MASTER_BED$)
 End Sub
 
 Sub test_cottage_ends_clue()

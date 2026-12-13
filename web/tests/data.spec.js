@@ -117,8 +117,8 @@ describe('parseAdditionalExits()', () => {
 });
 
 describe('parseObjects()', () => {
-  it('parses exactly 73 objects (including the 11 people)', () => {
-    expect(parseObjects(adventText)).toHaveLength(73);
+  it('parses exactly 74 objects (including the 11 people)', () => {
+    expect(parseObjects(adventText)).toHaveLength(74);
   });
 
   it('parses the first object, a person', () => {
@@ -233,12 +233,12 @@ describe('parseClues()', () => {
 });
 
 describe('parseMessages()', () => {
-  it('parses 133 unique tags, 136 entries total (a few tags have more than one entry)', () => {
+  it('parses 134 unique tags, 137 entries total (a few tags have more than one entry)', () => {
     const messages = parseMessages(messagesText);
-    expect(messages.size).toBe(133);
+    expect(messages.size).toBe(134);
     let totalEntries = 0;
     for (const entries of messages.values()) totalEntries += entries.length;
-    expect(totalEntries).toBe(136);
+    expect(totalEntries).toBe(137);
   });
 
   it('parses INTRO as a single entry with no directives', () => {

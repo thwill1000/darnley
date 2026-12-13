@@ -255,7 +255,7 @@ daimler car motor saloon garage
 "Rather grim, seeing a police car parked on our own drive. I try not to look
 at it when I pass the window."
 
-+(master/colonel/father) +bedroom | dressing
++(master/colonel/father) +bedroom | -perfume +dressing +table | (bed/coverlet/nightshirt)
 "I don't often go into Daddy's room, but one notices things. Sporting prints,
 his cigars, Sarah's things on the dressing table - nothing I'd call unusual,
 even last night."
@@ -403,7 +403,7 @@ window. You would have to ask him or Billingsgate."
 broken from outside - I heard people saying it's impossible. I
 suppose that's why they needed a proper detective."
 
-+(window/glass/pane) +(french/broken/smashed/shattered)
++(window/glass/pane) +(french/broken/smashed/shattered) | +(window/pane) study -(stone/rock/kitchen/gate/orchard)
 "I gather Arthur broke the window himself, to get the room open. Rather
 resourceful of him, though I don't suppose it was easy, breaking in to
 find - well. I wasn't there to see it."

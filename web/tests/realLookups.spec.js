@@ -15,7 +15,9 @@ const DATA_DIR = join(dirname(fileURLToPath(import.meta.url)), '..', 'data');
 const ORCHARD = 'LOC002_ORCHARD';
 const TERRACE = 'LOC006_TERRACE';
 const STUDY = 'LOC007_COLONELS_STUDY';
+const PANTRY = 'LOC010_BUTLERS_PANTRY';
 const COTTAGE = 'LOC023_GAMEKEEPERS_COTTAGE';
+const MASTER_BEDROOM = 'LOC027_MASTER_BEDROOM';
 
 let locations, additionalExits, objects, replacements, clues, messages;
 
@@ -79,6 +81,19 @@ describe('glass in the study', () => {
     const result = examine(STUDY, input);
     expect(result.success).toBe(true);
     expect(result.object.id).toBe(id);
+  });
+});
+
+describe('the pantry curtain and beds', () => {
+  it.each([
+    [PANTRY, 'examine curtain', 'OBJ269_PANTRY_CURTAIN', 'A curtain on a rail screens off part of the room.'],
+    [PANTRY, 'examine bed', 'OBJ269_PANTRY_CURTAIN', 'A curtain on a rail screens off part of the room.'],
+    [MASTER_BEDROOM, 'examine bed', 'OBJ213_BED_MASTER', 'The bed is large and ornate'],
+  ])('in %s, "%s" examines %s', (room, input, id, expectedPrefix) => {
+    const result = examine(room, input);
+    expect(result.success).toBe(true);
+    expect(result.object.id).toBe(id);
+    expect(result.entry.body.join(' ').startsWith(expectedPrefix)).toBe(true);
   });
 });
 

@@ -410,7 +410,7 @@ Billingsgate woke me at midnight. Ask the young pup yourself."
 I certainly didn't lock it. If it was locked afterwards, someone
 did that after I'd gone, and I couldn't tell you who or how."
 
-+(window/glass/pane) +(french/broken/smashed/shattered)
++(window/glass/pane) +(french/broken/smashed/shattered) | +(window/pane) study -(stone/rock/kitchen/gate/orchard)
 "Heard the young pup smashed a pane to get in, since the doors were
 locked. Sensible enough, I suppose, under the circumstances. Wasn't
 there myself, so you'll have to ask him or the butler for the details."

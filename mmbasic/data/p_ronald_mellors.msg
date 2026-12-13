@@ -332,7 +332,7 @@ near the study."
 unless I'm sent for. Whatever went on with locked doors, you'll not
 get an answer from me."
 
-+(window/glass/pane) +(french/broken/smashed/shattered)
++(window/glass/pane) +(french/broken/smashed/shattered) | +(window/pane) study -(stone/rock/kitchen/gate/orchard)
 "Heard something about a window getting smashed to get in. Nothing to
 do with me - I was in my cottage the whole time."
 

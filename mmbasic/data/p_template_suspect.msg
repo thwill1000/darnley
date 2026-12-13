@@ -235,7 +235,7 @@ daimler car motor saloon garage
 +police +(car/saloon)
 "police car response"
 
-+(master/colonel) +bedroom | dressing
++(master/colonel) +bedroom | -perfume +dressing +table | (bed/coverlet/nightshirt)
 "master bedroom response"
 
 +were +you +(in/on/at) -with +(room/study/lounge/hall/kitchen/pantry/terrace/pond/garden/grounds/outside/lawn/cottage)
@@ -328,7 +328,7 @@ inheritance will estate money (left/leave)
 +study -drinks (locked/sealed) door
 "locked study response"
 
-+(window/glass/pane) +(french/broken/smashed/shattered)
++(window/glass/pane) +(french/broken/smashed/shattered) | +(window/pane) study -(stone/rock/kitchen/gate/orchard)
 "broken window response"
 
 +(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)

@@ -294,7 +294,7 @@ sits idle out there."
 "It seems dreadfully out of place doesn't it. I suppose it had to come,
 but I wish it hadn't."
 
-+(master/colonel/husband) +bedroom | dressing
++(master/colonel/husband) +bedroom | -perfume +dressing +table | (bed/coverlet/nightshirt)
 "I don't see what my bedroom has to do with anything, Inspector."
 
 +were +you +(in/on/at) -with +(room/study/lounge/hall/kitchen/pantry/terrace/pond/garden/grounds/outside/lawn/cottage)
@@ -445,7 +445,7 @@ Arthur had found the study locked and gone round to the window."
 keys, and that broken window - it's as though no one could possibly
 have got to him. And yet someone did."
 
-+(window/glass/pane) +(french/broken/smashed/shattered)
++(window/glass/pane) +(french/broken/smashed/shattered) | +(window/pane) study -(stone/rock/kitchen/gate/orchard)
 "I'm told Arthur broke a pane to get in, since the doors wouldn't open.
 I wasn't there myself, of course - I only heard of it afterwards, same
 as everyone else."

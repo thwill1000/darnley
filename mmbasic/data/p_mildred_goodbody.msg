@@ -394,7 +394,7 @@ slippers. I couldn't hear what it was about."
 sounds like something out of a novel, not something that happens in
 a respectable house."
 
-+(window/glass/pane) +(french/broken/smashed/shattered)
++(window/glass/pane) +(french/broken/smashed/shattered) | +(window/pane) study -(stone/rock/kitchen/gate/orchard)
 "That'll be the study window, dear - Mr. Coniston broke it to get in,
 so I'm told, on account of the doors being locked fast. I heard all
 about it after, same as the rest of us."

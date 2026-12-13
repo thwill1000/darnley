@@ -127,6 +127,7 @@ OBJ265_FOOTPRINTS_MZ|Footprints|footprints bootprints shoeprints prints|LOC011_M
 OBJ266_PERFUME|Perfume|perfume scent bottle|LOC027_MASTER_BEDROOM|1|1
 OBJ267_GATE_ORCHARD|Gate|gate door wall|LOC002_ORCHARD|0|100
 OBJ268_GATE_TERRACE|Gate|gate door wall|LOC006_TERRACE|0|100
+OBJ269_PANTRY_CURTAIN|Curtain|curtain beds bed|LOC010_BUTLERS_PANTRY|0|100
 
 !replacements
 affair|lovers|lover|going on between
