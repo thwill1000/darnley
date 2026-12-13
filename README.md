@@ -35,18 +35,18 @@ This .git repository dates from November 2019 and collects a slightly
 curated copy of all the implementation and resources I still have for
 the game.
 
-### dbf-converter/
-  C# code for converting 'psion3a/database/source.dbf' to
-  'latest/darnley.xml'.
+### archive/
+  Historical implementations and resources.
 
-### latest/
-  Latest resources in (relatively) up to date formats.
+#### archive/dbf-converter/
+  C# code for converting 'archive/psion3a/database/source.dbf' to
+  'archive/darnley.xml'.
 
-### psion3a/
+#### archive/psion3a/
   Incomplete implementation for the Psion 3a.
-  The file 'psion3a/darnley.doc' is not an MS Word document,
+  The file 'archive/psion3a/darnley.doc' is not an MS Word document,
   presumably it is the format used by the Psion 3a's native
   word-processor.
 
-### tads3/
+#### archive/tads3/
   Incomplete TADS 3 implementation.
