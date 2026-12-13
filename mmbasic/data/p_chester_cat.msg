@@ -254,7 +254,7 @@ perfectly well and simply isn't telling.@
 @
 "Mrrrrow."
 
-+(window/glass/pane) +(french/broken/smashed/shattered)
++(window/glass/pane) +(french/broken/smashed/shattered) | +(window/pane) study -(stone/rock/kitchen/gate/orchard)
 The cat shows no interest whatsoever in broken glass, being some
 distance from where it happened.@
 @

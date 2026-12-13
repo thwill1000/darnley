@@ -429,7 +429,7 @@ locked from the inside with the Colonel's own keys still in them.
 I broke the window pane myself to get us in - can't see how anyone
 managed it, honestly."
 
-+(window/glass/pane) +(french/broken/smashed/shattered)
++(window/glass/pane) +(french/broken/smashed/shattered) | +(window/pane) study -(stone/rock/kitchen/gate/orchard)
 "That was me, old boy - picked up a stone from the terrace and put it
 through the pane myself. Seemed the quickest way in, given the doors
 were locked and no-one was answering."

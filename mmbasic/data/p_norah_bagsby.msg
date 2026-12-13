@@ -251,7 +251,7 @@ daimler car motor saloon garage
 "Oh, I saw it from the landing window, sir. Gave me quite a start, seeing a
 motor car sat there on our own drive first thing."
 
-+(master/colonel) +bedroom | dressing
++(master/colonel) +bedroom | -perfume +dressing +table | (bed/coverlet/nightshirt)
 "Only one side of the bed had been slept in, sir, when I looked in earlier.
 I haven't done the room yet this morning."
 
@@ -373,7 +373,7 @@ didn't."
 locked room and nobody able to get in or out - it doesn't seem
 natural."
 
-+(window/glass/pane) +(french/broken/smashed/shattered)
++(window/glass/pane) +(french/broken/smashed/shattered) | +(window/pane) study -(stone/rock/kitchen/gate/orchard)
 "I heard Mr. Coniston broke the window, sir, to get in when the doors
 wouldn't open. I didn't see it happen myself - I was asleep till all the
 commotion started."

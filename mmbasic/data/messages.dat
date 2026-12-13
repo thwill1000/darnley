@@ -134,7 +134,7 @@ line of [[green:boots]] and cleaning brushes. The cook,
 passageway to the [[green:Hall]].
 
 LOC010_BUTLERS_PANTRY
-A small sitting room featuring a bed tucked behind a curtain - apparently the
+A small sitting room featuring a bed tucked behind a [[green:curtain]] - apparently the
 butler's private quarters, though at the moment two additional makeshift beds
 have been squeezed in. A small [[green:bookshelf]] holds various volumes.
 [[green:Arnold Billingsgate]] tends to his duties. Doors lead to the
@@ -743,6 +743,12 @@ OBJ268_GATE_TERRACE
 A gate in the high stone wall at the northern edge of the terrace, closed
 fast. Its bolt is rusted and rimed with ice, and the snow drifted against
 the foot of the gate is smooth and unmarked.
+
+OBJ269_PANTRY_CURTAIN
+A curtain on a rail screens off part of the room. On one side stands the
+butler's own bed; on the other, two low camp beds with plain grey blankets
+are pushed close together. Between the three there is barely room to put a
+foot down.
 
 WHAT_REALLY_HAPPENED
 [[green:What really happened at Darnley Park?]]@
