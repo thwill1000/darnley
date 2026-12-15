@@ -1261,6 +1261,19 @@ meet-arthur	arthur	<no flags>	How did you meet Millicent?	prefix	It began with m
 meet-millicent	millicent	<no flags>	How did you meet Arthur?	prefix	At a friend's dance in London
 meet-redvers	redvers	<no flags>	How did Arthur and Millicent meet?	prefix	No idea, old man
 
+Was the front door locked?
+front-door-locked	template	<no flags>	Was the front door locked?	exact	front door response
+front-door-bolted	template	<no flags>	Who bolted the front door?	exact	front door response
+front-door-main	template	<no flags>	Was the main door left open?	exact	front door response
+front-door-billingsgate	billingsgate	<no flags>	Was the front door locked?	prefix	The front door is left on the latch
+front-door-goodbody	goodbody	<no flags>	Was the front door locked?	prefix	The master always bolted it himself when he went up, dear
+front-door-bagsby	bagsby	<no flags>	Was the front door locked?	prefix	The master bolts it himself when he goes up, sir.
+front-door-redvers	redvers	<no flags>	Was the front door locked?	prefix	Front door? Damned if I know.
+front-door-arthur	arthur	<no flags>	Was the front door locked?	prefix	On the latch, I should think, old boy.
+front-door-millicent	millicent	<no flags>	Was the front door locked?	prefix	Daddy always bolted it himself when he went up
+front-door-sarah	sarah	<no flags>	Was the front door locked?	prefix	Sebastian always bolted it himself when he went up
+front-door-mellors	mellors	<no flags>	Was the front door locked?	prefix	Never use it.
+
 I accuse you! (but don't have all the clues)
 accuse-premature-short	template	<no flags>	accuse	exact	premature accusation response
 accuse-premature-guilty	template	<no flags>	guilty	exact	premature accusation response

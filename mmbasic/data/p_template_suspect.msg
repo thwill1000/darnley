@@ -331,6 +331,9 @@ inheritance will estate money (left/leave)
 +(window/glass/pane) +(french/broken/smashed/shattered) | +(window/pane) study -(stone/rock/kitchen/gate/orchard)
 "broken window response"
 
++(front/main/entrance) +(door/doors)
+"front door response"
+
 +(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
 "orchard gate response"
 

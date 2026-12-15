@@ -408,6 +408,11 @@ suppose that's why they needed a proper detective."
 resourceful of him, though I don't suppose it was easy, breaking in to
 find - well. I wasn't there to see it."
 
++(front/main/entrance) +(door/doors)
+"Daddy always bolted it himself when he went up - he never trusted anyone else
+to do it properly. I didn't hear him come up last night, so I suppose it was
+left as it was."
+
 +(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
 "That old gate? It has been stuck for months. I showed Arthur round the grounds
 after lunch and we tried it, but it wouldn't budge."
