@@ -439,6 +439,12 @@ in or out."
 my hand through afterwards to test the lock. It was locked, I can tell
 you that for a certainty - I felt the catch myself before I turned it."
 
++(front/main/entrance) +(door/doors)
+"The front door is left on the latch until the Colonel retires, sir - he
+preferred to see to it himself, and he did not go up last night. I turned in at
+10:30 and did not look at it again. Mr. Coniston and I went out by it when we
+went round to the french window, and it opened without any difficulty."
+
 +(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
 "The gate in the orchard wall, sir? It has been shut fast since the autumn.
 The bolt is rusted. We have to go the long way around."

@@ -399,6 +399,10 @@ a respectable house."
 so I'm told, on account of the doors being locked fast. I heard all
 about it after, same as the rest of us."
 
++(front/main/entrance) +(door/doors)
+"The master always bolted it himself when he went up, dear, and he never went up
+last night, so I suppose it was left as it was. Not my department."
+
 +(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
 "That old gate, dear? Rusted to the frame - hasn't opened since the autumn.
 Everyone has to go around the front."

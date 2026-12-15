@@ -378,6 +378,10 @@ natural."
 wouldn't open. I didn't see it happen myself - I was asleep till all the
 commotion started."
 
++(front/main/entrance) +(door/doors)
+"The master bolts it himself when he goes up, sir. I never saw it last night -
+I was in bed before then, honest."
+
 +(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
 "Nobody goes through it, sir. It's rusted shut."
 

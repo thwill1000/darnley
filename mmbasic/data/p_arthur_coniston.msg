@@ -434,6 +434,11 @@ managed it, honestly."
 through the pane myself. Seemed the quickest way in, given the doors
 were locked and no-one was answering."
 
++(front/main/entrance) +(door/doors)
+"On the latch, I should think, old boy. Billingsgate and I went straight out by
+it when we went round to the french window - no keys, no fuss. Who sees to it at
+night, I couldn't tell you."
+
 +(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
 "The gate in the orchard wall? Millicent took me round the grounds after lunch and we tried it -
 rusted solid, she said it had been that way since the autumn."

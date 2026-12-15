@@ -450,6 +450,11 @@ have got to him. And yet someone did."
 I wasn't there myself, of course - I only heard of it afterwards, same
 as everyone else."
 
++(front/main/entrance) +(door/doors)
+"Sebastian always bolted it himself when he went up - a habit from his army
+days. He didn't go up last night, so I suppose it was left on the latch. I can't
+say I gave it a thought."
+
 +(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
 "I believe it has been stuck since the autumn, Inspector. Nobody uses it in
 winter."
