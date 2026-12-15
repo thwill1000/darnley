@@ -247,6 +247,11 @@ room and the west one's all dust sheets."
 +arthur +(sleep/stay/stayed/staying)
 "The east guest room, old boy. You reach it through the morning room."
 
++servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
+"I gather they doubled up in Billingsgate's pantry to make room for Slingsby,
+old boy - camp beds and a curtain, from what I saw when I went in to wake him.
+Packed like sardines in there."
+
 +(blocked/passage) door kitchen
 "Is there a blocked door? Can't say I've had occasion to go
 wandering about the kitchen passages, old boy."

@@ -264,6 +264,10 @@ what I'm used to."
 "The young pup has the east guest room. Got there before I did, which
 is why I ended up bunking with the servants."
 
++servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
+"Ask the butler. I gather the staff doubled up in his pantry to make room for me
+- nobody consulted me, and I'd have taken a sofa and been damned glad of it."
+
 +(blocked/passage) door kitchen
 "Haven't the faintest idea what you're talking about. I don't
 concern myself with the service side of the house."

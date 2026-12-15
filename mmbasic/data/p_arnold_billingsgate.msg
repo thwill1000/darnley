@@ -265,6 +265,12 @@ room and shared my pantry."
 +arthur +(sleep/stay/stayed/staying)
 "Mr. Coniston has the east guest room, sir."
 
++servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
+"Mrs. Goodbody and young Norah have the servants' quarters upstairs as a rule,
+sir, but Sir Redvers was put in there yesterday. I had two camp beds set up for
+them in my pantry, outside the curtain, while I kept my own bed behind it. It is
+not what any of us is accustomed to, but it served."
+
 +(blocked/passage) door kitchen
 "That would be the door between the hall and the kitchen passage,
 sir. It's quite blocked with furniture from the west guest room -

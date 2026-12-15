@@ -206,6 +206,10 @@ stacked furniture
 "Never been inside the big house past the kitchen, let alone
 upstairs. Couldn't tell you the first thing about it."
 
++servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
+"Servants' sleeping's nothing to do with me - I've my own bed at the cottage.
+Never been past the kitchen, so don't ask me how they fitted themselves in."
+
 +(blocked/passage) door kitchen
 "Don't know anything about doors and passages inside the house. I keep to the
 grounds."

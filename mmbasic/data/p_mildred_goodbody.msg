@@ -247,6 +247,11 @@ so me and Norah mucked in with Mr. B. in his pantry."
 +arthur +(sleep/stay/stayed/staying)
 "In the east guest room, dear - the blue one."
 
++servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
+"Me and Norah have the servants' quarters upstairs, dear, but Sir Redvers had it
+last night, so Mr. B. had two camp beds put up in his pantry for us and kept his
+own bed behind the curtain. Cramped, but we managed."
+
 +(blocked/passage) door kitchen
 "That door, dear? Stacked to the ceiling with furniture from the
 west guest room, and I'll not have anyone trying to squeeze past

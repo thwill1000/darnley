@@ -278,6 +278,11 @@ else."
 +arthur +(sleep/stay/stayed/staying)
 "In the east guest room, I believe."
 
++servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
+"Mrs. Goodbody and Norah gave up their room for Sir Redvers, and Billingsgate
+had camp beds put up in his pantry. I authorised it myself, Inspector - there
+was nowhere else to put him. It was not a comfortable arrangement for anyone."
+
 +(blocked/passage) door kitchen
 "Oh, that's just where the furniture from the west guest room
 ended up - there was nowhere else to put it in a hurry. I'm told

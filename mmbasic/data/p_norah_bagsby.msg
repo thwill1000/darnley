@@ -236,6 +236,11 @@ Mr. B.'s pantry on account of it."
 +arthur +(sleep/stay/stayed/staying)
 "In the east guest room, sir. It was the only habitable spare room."
 
++servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
+"Me and Mrs. G. have the servants' quarters, sir, but Sir Redvers had it, so we
+slept on camp beds in Mr. B.'s pantry. He has his own bed behind the curtain.
+Ever so squashed, but Mrs. G. said not to make a fuss."
+
 +(blocked/passage) door kitchen
 "Mrs. G. won't let anyone near that door, sir - says it's blocked
 up with furniture and not safe. I go round by the pantry same as
