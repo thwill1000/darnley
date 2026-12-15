@@ -131,8 +131,8 @@ handkerchief
 !requires x_handkerchief x_perfume
 She does not answer at once, and when she does her voice is very even.@
 @
-"I said it was not mine, and I find I cannot be quite so certain now. I
-have a great many handkerchiefs, Inspector, and I am careless with them -
+"Not mine, I would have said - and yet I find I cannot be quite so certain now.
+I have a great many handkerchiefs, Inspector, and I am careless with them -
 anyone might have picked one up from my room. That is all I can tell you."
 
 handkerchief

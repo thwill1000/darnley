@@ -61,7 +61,7 @@ gramophone | (record/records)
 piano | duets | chopin
 "Which piano? Arthur and I played duets on the music room piano for a
 while after dinner. I remember that later, Sarah said she intended
-to play the morning room piano. I woke up at about 11:20 and heard
+to play the morning room piano. I woke up at about 11:15 and heard
 Sarah still playing a Chopin nocturne. She was having difficulty and
 repeated the same piece again and again."
 
@@ -147,7 +147,10 @@ brought to justice - however long it takes."
 getting used to being the happiest girl in the house."
 
 +redvers opinion
-"I didn't know him before last night."
+"Sir Redvers? Daddy's oldest friend - I can't remember a time before him. He
+used to bring me sweets when I was small, though he hasn't stayed here in
+years. He and Daddy shouted at each other as often as they laughed, so I never
+took much notice of his temper."
 
 +(billingsgate/butler) opinion
 "A decent old fellow."
@@ -297,7 +300,7 @@ intending to play the piano in the morning room and hoped it
 wouldn't disturb me. I went to my room and stayed there. I heard
 Sarah playing the piano and then drifted off to sleep.@
 @
-I woke up at about 11:20 by the bedside clock and heard Sarah still
+I woke up at about 11:15 by the bedside clock and heard Sarah still
 playing a Chopin nocturne. She seemed to be having difficulty since
 the same part was being repeated over and over again. I went back to
 sleep for a few minutes when there was a bang - a door slamming, I
@@ -310,7 +313,7 @@ the door of the servants' quarters."
 
 +(bang/bangs/shot/shots) (time/what/when) (hear/heard)
 "There was a noise at about 10:30 - I assumed a poacher, and rather
-hoped Mellors would catch him. Then I woke again around 11:20 and
+hoped Mellors would catch him. Then I woke again around 11:15 and
 heard Sarah still at the piano, and a few minutes after that there was another
 bang. I really can't say what either one was, only that there were the two of
 them, the best part of an hour apart."
@@ -320,7 +323,7 @@ them, the best part of an hour apart."
 I couldn't tell you which door."
 
 -you +(when/time) +(die/murder)
-"I really couldn't say. I woke at about 11:20 and heard Sarah playing the piano,
+"I really couldn't say. I woke at about 11:15 and heard Sarah playing the piano,
 and shortly afterwards there was a bang, but I took it for a door."
 
 +arthur +(confirm/corroborate/vouch/alibi/with) you | +arthur +where +was

@@ -56,7 +56,7 @@ weather-sarah	sarah	<no flags>	When did it snow?	prefix	Dreadfully cold. It snow
 weather-millicent	millicent	<no flags>	When did it snow?	prefix	Isn't it awful? It began snowing soon after Arthur and I came in
 weather-redvers	redvers	<no flags>	When did it snow?	prefix	Damnable. It was coming down when I arrived
 weather-billingsgate	billingsgate	<no flags>	When did it snow?	prefix	Bitter, sir, quite bitter. It began to snow a little after 3:00 pm
-weather-goodbody	goodbody	<no flags>	W;hen did it snow?	prefix	Cold enough to freeze the milk, dear. It came down thick
+weather-goodbody	goodbody	<no flags>	When did it snow?	prefix	Cold enough to freeze the milk, dear. It came down thick
 weather-bagsby	bagsby	<no flags>	When did it snow?	prefix	Ever so cold, sir. It snowed ever so hard
 weather-mellors	mellors	<no flags>	When did it snow?	prefix	Cold. Came on about three yesterday
 weather-constable	constable	<no flags>	When did it snow?	prefix	Bitter, sir. It was lying thick
@@ -141,7 +141,7 @@ boots-muddy	template	<no flags>	tell me about the muddy boots	exact	boots respon
 boots-whose	template	<no flags>	whose boots are these	exact	boots response
 boots-who-owns	template	<no flags>	Who owns the muddy boots?	exact	boots response
 
-Whose boots are these?
+What size are the muddy boots?
 boots-size	template	<no flags>	What size are the muddy boots?	exact	boots size response
 
 Whose knife is this?
@@ -391,7 +391,7 @@ redvers-opinion-tell	template	<no flags>	tell me about redvers slingsby	exact	re
 redvers-opinion-like	template	<no flags>	what's redvers slingsby like	exact	redvers response
 redvers-opinion-impression	template	<no flags>	your impression of redvers slingsby	exact	redvers response
 redvers-opinion-get-on	template	<no flags>	how do you get on with redvers slingsby	exact	redvers response
-millicent-opinion-redvers	millicent	<no flags>	Millicent, what do you think about sir redvers?	exact	I didn't know him before last night.
+millicent-opinion-redvers	millicent	<no flags>	Millicent, what do you think about sir redvers?	prefix	Sir Redvers? Daddy's oldest friend
 
 What do you think of Arnold Billingsgate?
 billingsgate-opinion-think	template	<no flags>	what do you think of arnold billingsgate	exact	arnold response
@@ -823,7 +823,7 @@ broken-window-pane	template	<no flags>	What about the pane?	exact	broken window 
 broken-window-hole	template	<no flags>	What about the hole in the window?	exact	broken window response
 broken-window-locked	template	<no flags>	Was the window locked?	exact	broken window response
 broken-window-study	template	<no flags>	What about the study window?	exact	broken window response
-broken-window-billingsgate	billingsgate	<no flags>	tell me about the broken window	prefix	I broke it myself, sir
+broken-window-billingsgate	billingsgate	<no flags>	tell me about the broken window	prefix	Mr. Coniston broke it,
 broken-window-arthur	arthur	<no flags>	tell me about the broken window	prefix	That was me, old boy
 broken-window-kitchen	template	<no flags>	Was the kitchen window open?	exact	unhandled question response
 

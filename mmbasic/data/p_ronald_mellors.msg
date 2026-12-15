@@ -156,7 +156,7 @@ same as the horse - he earns his keep, unlike some."
 he keeps to the drive."
 
 +(flatfooted/flat/odd) (bootprints/footprints/prints)
-"Flat-footed? Not mine - also mine are hobnailed, as you can see. Couldn't tell
+"Flat-footed? Not mine - mine are hobnailed, as you can see. Couldn't tell
 you whose."
 
 +hobnailed +(bootprints/prints) boots

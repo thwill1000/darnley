@@ -163,8 +163,9 @@ his consent to Miss Darnley's marriage yesterday afternoon."
 "I scarcely know the gentleman."
 
 +redvers opinion
-"I've met the gentleman once or twice. A very hot-tempered man. He arrived
-by cab from the station yesterday afternoon, quite unannounced."
+"Sir Redvers has been a friend of the Colonel's for many years, sir, though he
+has not stayed at Darnley Park for some time. A very hot-tempered man. He
+arrived by cab from the station yesterday afternoon, quite unannounced."
 
 +(billingsgate/butler) opinion | yourself
 "I have been butler here since I was a young footman, more years
@@ -326,8 +327,8 @@ on his person and I keep mine on me. I slept in the same room as
 Mrs. Goodbody and young Norah, so no-one could have taken them without
 waking one of us. We left through the hall door and I walked round to the
 french windows; Mr. Coniston ran and was there a couple of seconds before me.
-He threw a stone through the window and one of us - I think myself - put a hand
-through the hole to open the lock. I can confirm that the window was
+He threw a stone through the window and I put my hand through the hole and
+threw the latch; the window had definitely been
 locked. We both went into the room and saw the Colonel's body with a
 bullet through the chest. The body was on the floor and you couldn't
 tell where the shot had come from. The Colonel's keys were in the locks
@@ -441,9 +442,9 @@ Colonel's was on his person. I do not see how anyone could have got
 in or out."
 
 +(window/glass/pane) +(french/broken/smashed/shattered) | +(window/pane) study -(stone/rock/kitchen/gate/orchard)
-"I broke it myself, sir, or rather Mr. Coniston did the throwing and I put
-my hand through afterwards to test the lock. It was locked, I can tell
-you that for a certainty - I felt the catch myself before I turned it."
+"Mr. Coniston broke it, sir - he threw a stone through the pane, and I put my
+hand through afterwards to test the lock. It was locked, I can tell you that
+for a certainty - I felt the catch myself before I turned it."
 
 +(front/main/entrance) +(door/doors)
 "The front door is left on the latch until the Colonel retires, sir - he

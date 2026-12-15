@@ -289,7 +289,8 @@ in his dressing gown and slippers to wake Mr. B."
 -dinner events yesterday murder last happened happened statement
 "Last night I cooked and washed up with Norah. At about 10:30 I heard a
 loud bang, which gave me quite a shock. Not long after we went to bed; me and
-Norah behind the curtain and Mr. B. on the other side. We had to muck in with
+Norah on the camp beds by the door and Mr. B. in his own bed behind the curtain.
+We had to muck in with
 Mr. B. because Sir Redvers had turned up unexpectedly and taken our room.@
 @
 I was woken up by a shot at 11:20 (according to my clock); the others
@@ -387,7 +388,7 @@ what you will."
 
 +(stone/rock)
 "A stone, dear? So I'm told - Mr. Coniston threw it through the
-study window. I wasn't there, mind. I was asleep behind the curtain."
+study window. I wasn't there, mind. I was with young Norah in the pantry."
 
 +arthur +study (ask/asked/open/door/window/key/keys/knock/knocked/broken/find/found/go/went/when)
 "I couldn't tell you, dear. A bang woke me at 11:20 by my clock, and a
