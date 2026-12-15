@@ -230,7 +230,7 @@ myself - not my part of the house to clean at present, on account
 of the work."
 
 +redvers +(sleep/stay/stayed/staying)
-"In our room, sir. Mrs. G. and me had to sleep behind a curtain in
+"In our room, sir. Mrs. G. and me had to sleep on camp beds in
 Mr. B.'s pantry on account of it."
 
 +arthur +(sleep/stay/stayed/staying)
@@ -279,7 +279,7 @@ and I stayed where I was."
 coffee in the lounge to Mrs. Sarah and Miss Millicent. Then I helped Mrs. G.
 to wash up whilst Mr. Billingsgate cleaned the boots. Just before we went to
 bed there was a loud bang. I thought it was a shot but Mrs. G. said it was a
-door banging. Then we went to bed. Mrs. G. and I had to sleep behind a curtain
+door banging. Then we went to bed. Mrs. G. and I had to sleep on camp beds
 in the butler's pantry 'cos Sir Redvers had come unexpectedly and taken our
 room.@
 @
@@ -370,8 +370,7 @@ didn't see it - I was asleep till all the commotion started."
 
 +arthur +study (ask/asked/open/door/window/key/keys/knock/knocked/broken/find/found/go/went/when)
 "I only woke when Mr. Coniston came for Mr. B., sir, and I stayed where
-I was behind the curtain. I never heard what he wanted, honest I
-didn't."
+I was on my camp bed. I never heard what he wanted, honest I didn't."
 
 +study -drinks (locked/sealed) door
 "It frightens me something dreadful, sir, thinking about it. A

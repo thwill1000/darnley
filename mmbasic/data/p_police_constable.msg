@@ -164,6 +164,18 @@ couldn't tell you when it stopped. I can't feel my feet, if I'm honest."
 +(goodbye/bye/farewell/thanks/thank) very
 "Very good, sir. I'll stay at my post."
 
+-who +(accuse/jaccuse/murder/murderer) you | -who +you +(did/are) +(it/guilty) | guilty | -who +you +shoot +(him/colonel)
+The constable goes pink to the tips of his ears, then very stiff.@
+@
+"Me, sir? Begging your pardon, but I wasn't even on the premises until this
+morning, and the sergeant will vouch for that, and he doesn't vouch lightly.
+Besides, sir, if I'd shot the Colonel, I'd hardly have stood at the gate all
+morning waiting to be asked, would I? I'd have gone home for my breakfast."@
+@
+He pauses, considering.@
+@
+"I'll put it in my notebook, sir, if you like. Under 'Unlikely.'"
+
 explain mean meant repeat clarify elaborate
 "I've told you all I know, sir."
 
