@@ -223,6 +223,9 @@ stacked furniture
 +arthur +(sleep/stay/stayed/staying)
 "arthur sleeping response"
 
++servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
+"servants sleeping response"
+
 +(blocked/passage) door kitchen
 "kitchen passage response"
 

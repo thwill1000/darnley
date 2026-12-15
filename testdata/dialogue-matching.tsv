@@ -1274,6 +1274,23 @@ front-door-millicent	millicent	<no flags>	Was the front door locked?	prefix	Dadd
 front-door-sarah	sarah	<no flags>	Was the front door locked?	prefix	Sebastian always bolted it himself when he went up
 front-door-mellors	mellors	<no flags>	Was the front door locked?	prefix	Never use it.
 
+Where did the servants sleep?
+servants-sleep	template	<no flags>	Where did the servants sleep?	exact	servants sleeping response
+servants-sleep-norah	template	<no flags>	Where did Norah sleep?	exact	servants sleeping response
+servants-sleep-cook	template	<no flags>	Where did the cook sleep?	exact	servants sleeping response
+servants-sleep-butler	template	<no flags>	Where did Mr Billingsgate sleep?	exact	servants sleeping response
+servants-camp-beds	template	<no flags>	Tell me about the camp beds	exact	servants sleeping response
+servants-curtain	template	<no flags>	What is the curtain for?	exact	servants sleeping response
+servants-pantry-beds	template	<no flags>	How many beds are in the pantry?	exact	servants sleeping response
+servants-sleep-billingsgate	billingsgate	<no flags>	Where did the servants sleep?	prefix	Mrs. Goodbody and young Norah have the servants' quarters upstairs
+servants-sleep-goodbody	goodbody	<no flags>	Where did the servants sleep?	prefix	Me and Norah have the servants' quarters upstairs, dear
+servants-sleep-bagsby	bagsby	<no flags>	Where did the servants sleep?	prefix	Me and Mrs. G. have the servants' quarters, sir
+servants-sleep-redvers	redvers	<no flags>	Where did the servants sleep?	prefix	Ask the butler.
+servants-sleep-arthur	arthur	<no flags>	Where did the servants sleep?	prefix	I gather they doubled up in Billingsgate's pantry
+servants-sleep-millicent	millicent	<no flags>	Where did the servants sleep?	prefix	Mrs. G. and Norah usually have the servants' quarters upstairs
+servants-sleep-sarah	sarah	<no flags>	Where did the servants sleep?	prefix	Mrs. Goodbody and Norah gave up their room
+servants-sleep-mellors	mellors	<no flags>	Where did the servants sleep?	prefix	Servants' sleeping's nothing to do with me
+
 I accuse you! (but don't have all the clues)
 accuse-premature-short	template	<no flags>	accuse	exact	premature accusation response
 accuse-premature-guilty	template	<no flags>	guilty	exact	premature accusation response

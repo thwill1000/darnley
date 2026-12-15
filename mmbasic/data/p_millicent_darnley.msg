@@ -239,6 +239,12 @@ up to bed."
 +arthur +(sleep/stay/stayed/staying)
 "In the east guest room - the blue one."
 
++servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
+"Mrs. G. and Norah usually have the servants' quarters upstairs, but Sir Redvers
+was put in there, so I suppose they must have doubled up with Billingsgate
+downstairs. I haven't been in the pantry, so I couldn't tell you how they
+arranged it."
+
 +(blocked/passage) door kitchen
 "I gather there's furniture piled up somewhere down that way,
 something to do with the redecorating. I don't go through the
