@@ -483,6 +483,9 @@ at all. Get on with it, man."
 a nightmare. It had stopped by dinner, but the cold's only got worse since. Not
 that it's foremost in my mind at present."
 
++meet +(arthur/millicent/they/them/fiance/fiancee) (how/where/when)
+"No idea, old man. I only set eyes on the young pup last night."
+
 +(goodbye/bye/farewell/thanks/thank) very
 "Yes, yes. Get on with it, then."
 

@@ -409,6 +409,9 @@ clues evidence found discovered proof
 +(cold/snow/snowing/snowed/snowfall/weather) yesterday (evening/last/night)
 "weather response"
 
++meet +(arthur/millicent/they/them/fiance/fiancee) (how/where/when)
+"how they met response"
+
 +(goodbye/bye/farewell/thanks/thank) very
 "goodbye response"
 

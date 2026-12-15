@@ -518,6 +518,10 @@ our sakes."
 shortly before dinner, and I confess the weather is the last thing on my mind
 just now, Inspector."
 
++meet +(arthur/millicent/they/them/fiance/fiancee) (how/where/when)
+"Through some London friends of Millicent's, I believe. You would have to ask
+her for the particulars."
+
 +(goodbye/bye/farewell/thanks/thank) very
 "Goodbye, Inspector. Thank you for your discretion in all of
 this."

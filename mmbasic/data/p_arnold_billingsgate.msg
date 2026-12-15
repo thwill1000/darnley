@@ -531,6 +531,10 @@ afternoon and fell heavily until shortly after 7:00 pm, and has not fallen
 since. It has been a trial for the outdoor staff, though I dare say it has been
 of some use to you in tracking footprints."
 
++meet +(arthur/millicent/they/them/fiance/fiancee) (how/where/when)
+"I understand it was at a dance in London, sir. It is not my place to enquire
+further."
+
 +(goodbye/bye/farewell/thanks/thank) very
 "Very good, sir. I shall be about the house if you need anything
 further."

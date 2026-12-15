@@ -482,6 +482,10 @@ want whoever did this caught, so ask what you must."
 garden, and stopped before dinner. Every footstep shows, I suppose - small
 mercies, given everything else."
 
++meet +(arthur/millicent/they/them/fiance/fiancee) (how/where/when)
+"At a friend's dance in London last spring. Arthur trod on my foot and
+apologised so charmingly that I forgave him at once."
+
 +(goodbye/bye/farewell/thanks/thank) very
 "Goodbye, Inspector. I do hope you find whoever did this."
 

@@ -283,6 +283,11 @@ tail curled neatly around his paws.@
 @
 "Mm."
 
++meet +(arthur/millicent/they/them/fiance/fiancee) (how/where/when)
+The cat declines to take any interest in the romantic history of the household.@
+@
+"Mrow."
+
 +(goodbye/bye/farewell/thanks/thank) very
 The cat has already lost interest and is washing his tail.@
 @
