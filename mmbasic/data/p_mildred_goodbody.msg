@@ -476,6 +476,10 @@ everyone in this house, mind."
 afternoon till just before dinner, and not a flake since. Still, keeps the
 larder fresh at least. Silver linings, as they say."
 
++meet +(arthur/millicent/they/them/fiance/fiancee) (how/where/when)
+"At a London dance last spring, dear. Miss Millicent came straight down to the
+kitchen full of it the morning after."
+
 +(goodbye/bye/farewell/thanks/thank) very
 "Off you go then, dear. Mind you eat something - you look like you
 could use it."

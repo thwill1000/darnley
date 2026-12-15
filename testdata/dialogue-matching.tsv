@@ -1250,6 +1250,17 @@ who-found-mellors	mellors	<no flags>	Who found the body?	prefix	The young gentle
 who-found-constable	constable	<no flags>	Who found the body?	prefix	The young gentleman and the butler, sir
 who-found-chester	chester	<no flags>	Who found the body?	prefix	The cat regards the question with total indifference.
 
+How did Arthur and Millicent meet?
+meet-how	template	<no flags>	How did Arthur and Millicent meet?	exact	how they met response
+meet-where	template	<no flags>	Where did Arthur and Millicent meet?	exact	how they met response
+meet-when	template	<no flags>	When did Arthur meet Millicent?	exact	how they met response
+meet-known	template	<no flags>	How long have Arthur and Millicent known each other?	exact	how they met response
+meet-introduced	template	<no flags>	Who introduced Arthur to Millicent?	exact	how they met response
+meet-they	template	<no flags>	Where did they meet?	exact	how they met response
+meet-arthur	arthur	<no flags>	How did you meet Millicent?	prefix	It began with me crushing her
+meet-millicent	millicent	<no flags>	How did you meet Arthur?	prefix	At a friend's dance in London
+meet-redvers	redvers	<no flags>	How did Arthur and Millicent meet?	prefix	No idea, old man
+
 I accuse you! (but don't have all the clues)
 accuse-premature-short	template	<no flags>	accuse	exact	premature accusation response
 accuse-premature-guilty	template	<no flags>	guilty	exact	premature accusation response

@@ -165,8 +165,8 @@ describe('parseObjects()', () => {
 });
 
 describe('parseReplacements()', () => {
-  it('parses all 82 replacement lines from the game data', () => {
-    expect(parseReplacements(adventText)).toHaveLength(82);
+  it('parses all 83 replacement lines from the game data', () => {
+    expect(parseReplacements(adventText)).toHaveLength(83);
   });
 
   it('preserves file order and keeps repeated canonicals as separate entries', () => {

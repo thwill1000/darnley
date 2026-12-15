@@ -516,6 +516,10 @@ nerves give out entirely."
 in from our turn round the grounds, and it had stopped again by dinner. Not that
 anyone's thinking much about the weather today, present company excepted."
 
++meet +(arthur/millicent/they/them/fiance/fiancee) (how/where/when)
+"It began with me crushing her foot at a friend's dance in London last spring,
+old boy, and grovelling so abjectly that she took pity on me."
+
 +(goodbye/bye/farewell/thanks/thank) very
 "Righto. Do let me know if there's anything else I can help with,
 won't you?"
