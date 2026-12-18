@@ -291,36 +291,30 @@ Afterwards there were the bootprints, of course - I followed them
 round to the kitchen door."
 
 -dinner events yesterday murder last happened happened statement
-"I was down for the weekend. It was no secret that I was going to ask
-Colonel Darnley for permission to marry Millicent. I popped the question
-to the old boy in the afternoon and he agreed. Last night we all had
-dinner together and afterwards we fellows played a little billiards
-before joining the ladies for coffee. At about 10:00 Sir Redvers, who had turned
-up out of the blue after lunch, broke up the party by asking Darnley to go
-into the study with him. I asked Millicent to come with me to the music room
-where we played duets for half an hour.@
+"I was down for the weekend to ask Colonel Darnley for permission to
+marry Millicent. I popped the question to the old boy in the
+afternoon and he agreed. After dinner we fellows had a little
+billiards, then joined the ladies for coffee. At about 10:00 Sir
+Redvers, who'd turned up out of the blue after lunch, broke up the
+party by asking Darnley into the study, and Millicent and I went to
+the music room and played duets.@
 @
-There was a noise. Millicent thought it was a poacher and hoped that
-Mellors would catch him. She decided to go to bed. I stayed on to smoke
-a cigar and didn't go up until 11:00. I noticed nothing odd except that
-to get to my bedroom I had to go through the morning room where the
-gramophone was playing a Chopin nocturne but there was no-one there.@
+There was a bang at about 10:30 - Millicent thought a poacher, I
+thought a door - and she decided to go to bed. I stayed on with a
+cigar and went up at 11:00, through the morning room, where the
+gramophone was playing a Chopin nocturne to an empty room.@
 @
-I undressed and went to bed but couldn't sleep. At about 11:30 I heard
-a noise - a door banging, so I thought at the time. I decided to go
-downstairs and smoke another cigar in the lounge. I noticed a light
-under the study door and knocked on it to see who was there. I got
-worried when it was locked and no-one answered. I bent down to look
-through the keyhole but it was blocked - there was a key in the lock on
-the other side. So I got Billingsgate and together we went outside and
-round to the french window. It was locked too, so I picked a stone up and broke
-the glass. Billingsgate stuck his hand through the hole and tried the lock. He
-told me it was locked on the inside, and - damn me! - he was right. We both went
-inside and found Darnley on the floor, shot and dead. When we checked
-the doors to the hall and lounge we found the Colonel's keys in the
-locks, so it would have been impossible to open them from the outside.
-I had noticed some bootprints outside, so I went out and followed them.
-They led around the house to the kitchen door. I followed in my slippers."
+I couldn't sleep. At about 11:30 there was another bang, a door I
+thought, so I came down for a cigar in the lounge and noticed a
+light under the study door. It was locked and nobody answered, and
+the keyhole was blocked by a key on the other side. So I got
+Billingsgate and we went round to the french window. It was locked
+too, so I broke a pane with a stone, and Billingsgate put his hand
+through and tried the catch - locked on the inside, and damn me, he
+was right. We found Darnley on the floor, shot, and the Colonel's
+keys in the locks of both the other doors. I'd noticed bootprints
+outside, so I went out and followed them round to the kitchen door,
+in my slippers."
 
 +why +(here/visiting/visit) | +here what brings
 "I was down for the weekend to ask the old boy for Millicent's hand,
@@ -438,17 +432,18 @@ locked from the inside with the Colonel's own keys still in them.
 I broke the window pane myself to get us in - can't see how anyone
 managed it, honestly."
 
-+(window/glass/pane) +(french/broken/smashed/shattered) | +(window/pane) study -(stone/rock/kitchen/gate/orchard)
-"That was me, old boy - picked up a stone from the terrace and put it
-through the pane myself. Seemed the quickest way in, given the doors
-were locked and no-one was answering."
++(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard) | +(get/got/enter/entered/broken) +study how
+"That was me, old boy - picked up a stone from the terrace and put it through
+the pane myself. The doors were locked and no one was answering, so I figured
+we could slip the catch and climb through. Billingsgate put his hand in to try
+it - locked on the inside, he said."
 
 +(front/main/entrance) +(door/doors)
 "On the latch, I should think, old boy. Billingsgate and I went straight out by
 it when we went round to the french window - no keys, no fuss. Who sees to it at
 night, I couldn't tell you."
 
-+(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
++(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
 "The gate in the orchard wall? Millicent took me round the grounds after lunch and we tried it -
 rusted solid, she said it had been that way since the autumn."
 

@@ -92,8 +92,9 @@ OBJ228_PORT_GLASS|port glass|port glass|LOC007_COLONELS_STUDY|1|1
 OBJ229_TANTALUS|tantalus of port|tantalus port|LOC007_COLONELS_STUDY|1|1
 OBJ230_LETTER|letter|letter|LOC007_COLONELS_STUDY|1|1
 OBJ231_GUN_RACK|gun rack|gun revolver rack cabinet|LOC007_COLONELS_STUDY|0|100
-OBJ232_FRENCH_WINDOW_STUDY|french window|french window pane hole|LOC007_COLONELS_STUDY|0|100
-OBJ233_SHATTERED_GLASS|shattered glass|shattered glass broken pane|LOC007_COLONELS_STUDY|0|100
+OBJ232_FRENCH_WINDOW_STUDY|french window|french window hole|LOC007_COLONELS_STUDY|0|100
+# "glass" keyword repeated twice so "examine glass" matches here, not OBJ228_PORT_GLASS
+OBJ233_SHATTERED_GLASS|shattered glass|broken glass glass pane|LOC007_COLONELS_STUDY|0|100
 OBJ234_GRAMOPHONE|gramophone|gramophone|LOC028_MORNING_ROOM|0|100
 OBJ235_PIANO_MORNING|piano|piano|LOC028_MORNING_ROOM|0|100
 OBJ236_DISPLAY_CASE|display case|display case|LOC008_HALL|0|100
@@ -138,7 +139,7 @@ bagsby servant|bagsby|bagsbys|norah|norahs
 billiards|billiard
 billingsgate servant|billingsgate|billingsgates|arnold|arnolds
 boots|boot
-broken|broke|break|breaks|breaking
+broken|broke|break|breaks|breaking|smashed|shattered
 business|shares|debt|debts|invest|invested|loan|lend|lent|borrow|borrowed|ruin
 butler servant|butler|butlers
 chopin|chopins|nocturne|nocturnes
@@ -201,6 +202,7 @@ tramp|tramps|beggar|beggars|vagrant|vagrants|vagabond|hobo
 what|whats
 where|wheres
 who|whos
+window|pane
 womens|ladys|womans
 wound|wounds|wounded
 colonel|mr darnley|colonel darnley

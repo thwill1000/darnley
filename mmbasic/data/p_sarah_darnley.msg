@@ -326,27 +326,24 @@ the study, and something like a shot around 11:30, which I took for
 poachers."
 
 -dinner events yesterday murder last happened happened statement
-"Last night we all had dinner together. Afterwards the men played billiards
-while Millicent and I had coffee in the lounge.@
+"Last night we all dined together, and afterwards Millicent and I
+had coffee in the lounge while the men took port. When the men
+joined us, Arthur and Millicent went off to the music room, and
+Sebastian and Sir Redvers went into the study to talk business. I
+heard them quarrelling but couldn't tell what about. Next there was
+a loud noise which I took to be Sir Redvers leaving by the door to
+the hall and banging it.@
 @
-At about 9:30 the men joined us for half an hour then Arthur and
-Millicent said that they were going to the music room. Sebastian
-and Sir Redvers had business to talk about so they went into the
-study. I heard them quarrelling but couldn't tell what about.
-Next there was a loud noise which I took to be Sir Redvers leaving
-the study by the door to the hall and banging the door. I stayed
-in the lounge for a few minutes and then went upstairs where I ran
-into Millicent on the landing. She said that she had left Arthur
-in the music room and was going to bed.@
-@
-I went into the morning room and played some Chopin nocturnes on
-the piano there until about 11:30 when I heard a noise like a shot
-which I thought was poachers. Looking at my watch I decided it was
-time to go to bed.@
+I stayed in the lounge a few minutes and then went upstairs, where I
+met Millicent on the landing. She said she had left Arthur in the
+music room and was going to bed. I went into the morning room and
+played Chopin nocturnes on the piano until about 11:30, when I heard
+a noise like a shot which I took for poachers. Then I decided it
+was time for bed.@
 @
 I was getting changed when I heard Billingsgate rush upstairs to
-wake Sir Redvers. Millicent heard the racket and came into my room
-from hers. And the rest you know."
+wake Sir Redvers, and Millicent came into my room from hers. And the
+rest you know."
 
 +(bang/bangs/shot/shots) (time/what/when) (hear/heard)
 "There was a loud noise while I was still downstairs - about 10:30,
@@ -369,7 +366,8 @@ after the first bang."
 
 +(millicent/daughter) +(confirm/corroborate/vouch/alibi/with) you | +(millicent/daughter) +where +was
 "I saw Millicent only briefly, on the landing, before I went to the
-morning room. After that I couldn't tell you."
+morning room. Later she came into my room from hers while Billingsgate
+was waking Sir Redvers."
 
 +sarah -affair +(confirm/corroborate/vouch/alibi/with) you | +sarah -affair +where +was
 "Vouch for myself? I was quite alone the whole evening, Inspector, so
@@ -455,7 +453,7 @@ Arthur had found the study locked and gone round to the window."
 keys, and that broken window - it's as though no one could possibly
 have got to him. And yet someone did."
 
-+(window/glass/pane) +(french/broken/smashed/shattered) | +(window/pane) study -(stone/rock/kitchen/gate/orchard)
++(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard)
 "I'm told Arthur broke a pane to get in, since the doors wouldn't open.
 I wasn't there myself, of course - I only heard of it afterwards, same
 as everyone else."
@@ -465,7 +463,7 @@ as everyone else."
 days. He didn't go up last night, so I suppose it was left on the latch. I can't
 say I gave it a thought."
 
-+(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
++(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
 "I believe it has been stuck since the autumn, Inspector. Nobody uses it in
 winter."
 

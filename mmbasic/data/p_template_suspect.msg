@@ -331,13 +331,13 @@ inheritance will estate money (left/leave)
 +study -drinks (locked/sealed) door
 "locked study response"
 
-+(window/glass/pane) +(french/broken/smashed/shattered) | +(window/pane) study -(stone/rock/kitchen/gate/orchard)
++(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard)
 "broken window response"
 
 +(front/main/entrance) +(door/doors)
 "front door response"
 
-+(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
++(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
 "orchard gate response"
 
 +(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)

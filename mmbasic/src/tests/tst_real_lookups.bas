@@ -78,7 +78,7 @@ add_test("verb_examine() 'examine gate' in the orchard describes the gate", "tes
 add_test("verb_examine() 'examine gate' on the terrace describes the gate", "test_ex_gate_terrace")
 add_test("verb_examine() 'examine wall' in the orchard describes the gate", "test_ex_wall_orchard")
 add_test("verb_examine() 'examine broken glass' in the study gives the shards", "test_ex_broken_glass_shards")
-add_test("verb_examine() 'examine shattered pane' in the study gives the shards", "test_ex_shattered_pane_shards")
+add_test("verb_examine() 'examine shattered pane' in the study gives french window", "test_ex_shattered_pane_shards")
 add_test("verb_examine() 'examine port glass' still gives the port glass", "test_ex_port_glass_unchanged")
 add_test("verb_examine() 'examine broken window' gives the french window", "test_ex_broken_window_frame")
 add_test("verb_examine() 'examine hole' gives the french window", "test_ex_hole_french_window")
@@ -152,7 +152,7 @@ End Sub
 
 Sub test_ex_shattered_pane_shards()
   run_verb(STUDY$, "examine shattered pane")
-  assert_output_starts(SHARDS$)
+  assert_output_starts(STUDY_WINDOW$)
 End Sub
 
 Sub test_ex_port_glass_unchanged()
