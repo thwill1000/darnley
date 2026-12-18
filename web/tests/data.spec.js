@@ -117,8 +117,8 @@ describe('parseAdditionalExits()', () => {
 });
 
 describe('parseObjects()', () => {
-  it('parses exactly 74 objects (including the 11 people)', () => {
-    expect(parseObjects(adventText)).toHaveLength(74);
+  it('parses exactly 75 objects (including the 11 people)', () => {
+    expect(parseObjects(adventText)).toHaveLength(75);
   });
 
   it('parses the first object, a person', () => {
@@ -140,7 +140,7 @@ describe('parseObjects()', () => {
     const revolver = objects.find((o) => o.id === 'OBJ203_REVOLVER');
     expect(revolver).toEqual({
       id: 'OBJ203_REVOLVER',
-      name: 'Revolver',
+      name: 'revolver',
       pattern: 'gun revolver',
       location: 'LOC005_ORNAMENTAL_POND',
       flag: 1,
@@ -165,8 +165,8 @@ describe('parseObjects()', () => {
 });
 
 describe('parseReplacements()', () => {
-  it('parses all 83 replacement lines from the game data', () => {
-    expect(parseReplacements(adventText)).toHaveLength(83);
+  it('parses all 84 replacement lines from the game data', () => {
+    expect(parseReplacements(adventText)).toHaveLength(84);
   });
 
   it('preserves file order and keeps repeated canonicals as separate entries', () => {
@@ -233,12 +233,12 @@ describe('parseClues()', () => {
 });
 
 describe('parseMessages()', () => {
-  it('parses 134 unique tags, 137 entries total (a few tags have more than one entry)', () => {
+  it('parses 135 unique tags, 138 entries total (a few tags have more than one entry)', () => {
     const messages = parseMessages(messagesText);
-    expect(messages.size).toBe(134);
+    expect(messages.size).toBe(135);
     let totalEntries = 0;
     for (const entries of messages.values()) totalEntries += entries.length;
-    expect(totalEntries).toBe(137);
+    expect(totalEntries).toBe(138);
   });
 
   it('parses INTRO as a single entry with no directives', () => {

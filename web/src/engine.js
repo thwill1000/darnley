@@ -241,6 +241,7 @@ function resolveSayTarget(objects, words, replacements, startIndex, endIndex, cu
     let msg = sanitizeName(target.name);
     if (!target.isPerson) msg = 'The ' + msg.toLowerCase();
     msg += (msg.endsWith('s') ? ' are' : ' is') + ' not here.';
+    msg = msg.charAt(0).toUpperCase() + msg.slice(1);
     return { object: null, failMessage: msg };
   }
 
@@ -451,7 +452,8 @@ export function verbExamine(objects, messages, words, replacements, currentLocat
     if (i > 0) {
       msg += (i === obj_in_loc.length - 1) ? " or " : ", ";
     }
-    msg += "[[green:" + obj_in_loc[i].name + "]]";
+    const name = obj_in_loc[i].name.replace(/^the /i, '');
+    msg += "[[green:" + name + "]]";
   }
   if (obj_in_loc.length === 0) {
     msg += "nothing";

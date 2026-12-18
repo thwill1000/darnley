@@ -153,13 +153,16 @@ years. He and Daddy shouted at each other as often as they laughed, so I never
 took much notice of his temper."
 
 +(billingsgate/butler) opinion
-"A decent old fellow."
+"A decent old fellow. He has been in this house as long as I can remember
+and I have never seen him flustered - until this morning."
 
 +(goodbody/cook) opinion
-"An old dear."
+"An old dear - she has been here five years and still treats me as if I
+were twelve."
 
 +(bagsby/maid) opinion
-"A clumsy girl."
+"A clumsy girl, bless her. Nervous, I think, which only makes it worse. I
+don't hold it against her."
 
 +(mellors/gamekeeper) opinion
 "Furtive. I don't like the way he looks at my stepmother. I advised
@@ -221,10 +224,9 @@ other people's letters."
 in this weather, it's perfectly miserable out there."
 
 +suit servant
-"Sir Redvers' suit I should think. He arrived out of the blue and there
-was nowhere left for him but the servants' quarters, what with Arthur
-already installed in the guest room. Rather awkward for a man of his
-standing, I imagine, though he didn't complain - much."
+"That looks like Sir Redvers' suit - I saw him go into the servants' quarters
+last night, poor man. I don't suppose Daddy's oldest friend enjoyed being put
+there, though he'd never say so."
 
 stacked furniture
 "I believe that's something to do with one of the spare rooms being
@@ -307,7 +309,8 @@ sleep for a few minutes when there was a bang - a door slamming, I
 thought.@
 @
 Then at about midnight there was a racket of people everywhere. I
-went into Sarah's room and found her undressing there. We went out
+went into went into Daddy's room - Sarah's too, of course - and found her
+undressing there. We went out
 onto the landing and found Billingsgate knocking up Sir Redvers at
 the door of the servants' quarters."
 

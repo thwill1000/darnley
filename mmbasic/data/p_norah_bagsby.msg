@@ -57,11 +57,11 @@ poachers. I don't know anything about them, honest I don't."
 "I don't go near them, sir - they give me the shivers."
 
 gramophone | (record/records)
-"There is a gramophone in the morning room."
+"It's in the morning room, sir. I mind not to knock it when I dust."
 
 piano
-"There are two pianos, one in the music room and the other in the
-morning room."
+"There's one in the music room and one in the morning room, sir.
+I only dust them, honest."
 
 chopin
 "I never heard any music, sir, honest. We were all down in Mr. B.'s
@@ -139,16 +139,20 @@ Mrs. G. said."
 to let Miss Millicent marry Mr. Coniston."
 
 +arthur opinion
-"A very nice gentleman. I'm surprised the Colonel liked him."
+"A very nice gentleman, sir - he always says good morning. Mrs. G. says
+Miss Millicent is over the moon."
 
 +redvers opinion
-"I didn't know the gentleman."
+"I only know I had to move my things out of the servants' quarters for
+him, sir. Ever so tall, and Mrs. G. said he was in a temper."
 
 +(billingsgate/butler) opinion
-"An old fuddy-duddy."
+"An old fuddy-duddy, sir - ever so particular, he checks my corners with
+his finger. But he's never been unkind."
 
 +(goodbody/cook) opinion
-"Very kind to me."
+"Very kind to me, sir. She slips me the end of the pastry when Mr. B.
+isn't looking."
 
 +(bagsby/maid) opinion | yourself
 "I'm only the maid, sir. I've been here six months. I try to do my
@@ -257,7 +261,7 @@ daimler car motor saloon garage
 motor car sat there on our own drive first thing."
 
 +(master/colonel) +bedroom | -perfume +dressing +table | (bed/coverlet/nightshirt)
-"Only one side of the bed had been slept in, sir, when I looked in earlier.
+"Only one side of the bed looked disturbed, sir, when I looked in earlier.
 I haven't done the room yet this morning."
 
 +were +you +(in/on/at) -with +(room/study/lounge/hall/kitchen/pantry/terrace/pond/garden/grounds/outside/lawn/cottage)

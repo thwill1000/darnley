@@ -79,7 +79,7 @@ no-one there, just a gramophone playing."
 +newspaper read
 !requires x_newspaper
 "I heard that old Slingsby had plunged into mining shares. Colonel Darnley
-mentioned it to me over billiards."
+mentioned it to me yesterday afternoon, when I went to see him about Millicent."
 
 +newspaper read
 "Can't say I get much further than the sporting pages myself, old
@@ -142,8 +142,8 @@ on the rug."
 - I admit I was surprised."
 
 +colonel -who opinion
-"A decent old buffer. When I asked his permission to marry Millicent
-he agreed straight away. I was surprised, I admit it!"
+"Gruff but fair, as far as I could tell - a soldier to his fingertips.
+I'd only really got to know him this weekend, mind."
 
 +sarah -affair opinion
 "Very lively. I couldn't see old Darnley hanging on to her."
@@ -162,16 +162,21 @@ Millicent's affection and, eventually, her father's blessing too."
 something. A dangerous fellow I should think."
 
 +(billingsgate/butler) opinion
-"I barely know the chap."
+"Billingsgate? Steady as a rock when I got him up last night - dressed
+and out of the door before I'd finished explaining. Otherwise I barely know
+the chap."
 
 +(goodbody/cook) opinion
-"Don't know the woman - never had cause to."
+"The cook? She sent up a rather good apple charlotte, old boy, which is
+the whole of our acquaintance."
 
 +(bagsby/maid) opinion
-"Don't know the girl at all."
+"The little maid? Mouse of a girl - she hurries past with her eyes on
+the floor. Can't say I know her at all."
 
 +(mellors/gamekeeper) opinion
-"Don't know the chap - never crossed paths."
+"Never crossed paths, old boy. Millicent doesn't care for him, I gather,
+so I've kept well clear."
 
 +(cat/chester/ginger) opinion
 "Ah, Chester - the old boy's cat. Lives down at the stables, I
@@ -206,9 +211,8 @@ signify anything."
 this weather, I'm afraid - can't say it's occupied my thoughts."
 
 pipe
-"Haven't the foggiest, old boy. Not my sort of thing - I stick to
-cigarettes and the odd cigar. Ask Slingsby, he's been billeted in the
-servants' quarters, I should think it's his."
+"Not mine, old boy - I stick to cigarettes and the odd cigar. I should
+think it's Slingsby's, since he's been billeted in the servants' quarters."
 
 bookshelf books
 "Couldn't tell you, old boy. Never been much of a one for books
@@ -474,7 +478,7 @@ round to the french window. We found him on the rug."
 "Right here, old boy. Music room. Not going anywhere, I assure you."
 
 +where +redvers
-"Slingsby? Last I saw he'd stalked off to the billiard room to sulk."
+"Slingsby? In the billiard room, I believe - stalked off there to sulk."
 
 +where +(cat/chester/ginger)
 "Chester? Down at the stables, I should think, old boy."

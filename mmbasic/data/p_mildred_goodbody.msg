@@ -70,11 +70,12 @@ unheard of in the country, I'm told. Mr. Mellors is the one to ask."
 old villain came by a couple of days ago."
 
 gramophone | (record/records)
-"There is a gramophone in the morning room."
+"There's one in the morning room, dear. I can't say I've ever
+heard it from down here."
 
 piano
-"There are two pianos, one in the music room and the other in the
-morning room."
+"There's two, dear - one in the music room and one in the
+morning room. We're all down this end, so I never hear either."
 
 chopin
 "Music, dear? We were down in the kitchen and then asleep in Mr. B.'s
@@ -85,7 +86,7 @@ pantry, and not a note reached us there."
 
 +boots +(size/sized) -(you/your/wear/wearing/wore)
 "Big ones, dear, I couldn't give you a number.
-They're the pair Mr. B. cleaned after dinner."
+Ask Mr. B. - he cleaned the whole pile of them after dinner."
 
 +(shoes/boots) +(you/your) (wear/wearing/wore/size)
 "Sixes, dear - sensible ones, I'm on my feet all day."
@@ -155,10 +156,13 @@ Miss Millicent came straight down to tell me."
 money, but the Colonel obviously didn't."
 
 +redvers opinion
-"I believe he was very cross with the Colonel about something."
+"Mr. B. said he was in a black temper from the moment he arrived, dear,
+and I had to stretch the dinner for him on no notice at all. Very cross with
+the Colonel about something, I'd say."
 
 +(billingsgate/butler) opinion
-"A gentleman. Very loyal to Colonel Darnley."
+"A gentleman, dear - five years I've worked beside him and he's never
+raised his voice to me. Very loyal to Colonel Darnley."
 
 +(goodbody/cook) opinion | yourself
 "Me? I've been cook here five years and I keep a good table, if I
@@ -166,7 +170,8 @@ say so myself. I speak my mind plain, which some don't care for,
 but I've nothing to hide and no reason to mince my words now."
 
 +(bagsby/maid) opinion
-"A good girl but lazy."
+"A good girl, dear, but she'd sooner dust the same shelf twice than start
+on the next. I'm fond of her, mind."
 
 +(mellors/gamekeeper) opinion
 "Not a nice man. Not to be trusted. Colonel Darnley talked of giving

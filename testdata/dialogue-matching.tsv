@@ -971,7 +971,7 @@ master-bedroom-sarah	sarah	<no flags>	Tell me about the master bedroom	prefix	I 
 master-bedroom-sarah-husband	sarah	<no flags>	What about your husband's bedroom?	prefix	I don't see what my bedroom has to do with anything
 master-bedroom-millicent	millicent	<no flags>	Tell me about the master bedroom	prefix	I don't often go into Daddy's room,
 master-bedroom-millicent-father	millicent	<no flags>	What about your father's bedroom	prefix	I don't often go into Daddy's room,
-master-bedroom-bagsby	bagsby	<no flags>	Tell me about the master bedroom	prefix	Only one side of the bed had been slept in
+master-bedroom-bagsby	bagsby	<no flags>	Tell me about the master bedroom	prefix	Only one side of the bed looked disturbed,
 
 Tell me about the summer house
 summer-house-short	template	<no flags>	summer house	exact	summer house response

@@ -107,7 +107,7 @@ Peruvian shares."
 letter
 "My husband said something to me about having to write a letter. I
 understood it was for Arthur - or was it Sir Redvers? Afterwards
-Arthur told me that Sebastian had agreed to the marriage, and
+Arthur and Millicent both told me that Sebastian agreed to the marriage, and
 Redvers said that he and Sebastian had sorted out their business; so
 I'm at a loss about the letter."
 
@@ -188,19 +188,24 @@ Arthur said that when he asked Sebastian my husband agreed, so I am
 probably mistaken."
 
 +redvers opinion
-"I felt he had some sort of grudge against Sebastian."
+"I felt he had some sort of grudge against Sebastian - he was short with
+everyone at dinner - though neither of them said what it was."
 
 +(billingsgate/butler) opinion
-"Very honest and loyal."
+"Billingsgate was in this house long before I was, Inspector - very
+honest and very loyal. I don't know what Sebastian would have done without
+him."
 
 +(goodbody/cook) opinion
-"A gossip."
+"Mrs. Goodbody keeps an excellent table and an even better ear for what
+goes on upstairs, I'm afraid."
 
 +(bagsby/maid) opinion
-"Lazy."
+"Norah means well, but she is slow and rather lazy over the grates."
 
 +(mellors/gamekeeper) opinion
-"A very loyal gamekeeper."
+"A very loyal gamekeeper, Inspector. I've never had cause to think
+otherwise."
 
 +(cat/chester/ginger) opinion
 "Chester? He was Sebastian's cat, really - a great ginger creature.

@@ -376,6 +376,7 @@ Function resolve_say_target%(first%, last%)
     Local msg$ = sanitize_name$(obj_name$(resolve_say_target%))
     If Not obj_is_person%(resolve_say_target%) Then msg$ = "The " + LCase$(msg$)
     Cat msg$, Choice(Right$(msg$, 1) = "s", " are", " is") + " not here."
+    msg$ = UCase$(Left$(msg$, 1)) + Mid$(msg$, 2)
     con.println(msg$)
     resolve_say_target% = -1
     Exit Function
@@ -631,7 +632,7 @@ Function verb_examine()
 
   ' Unknown object, so list the objects in this location.
   con.print("In this location you can examine: ")
-  Local i%, visible%, obj_in_loc%(10), num_obj%
+  Local i%, visible%, obj_in_loc%(10), num_obj%, display_name$
   Local requires$(MAX_WORDS) Length MAX_WORD_LENGTH
   Local provides$(MAX_WORDS) Length MAX_WORD_LENGTH
   Local first_line$
@@ -650,7 +651,9 @@ Function verb_examine()
     If i% > 1 Then
       If i% = num_obj% Then con.print(" or ") Else con.print(", ")
     EndIf
-    con.print("[[green:" + obj_name$(obj_in_loc%(i%)) + "]]")
+    display_name$ = obj_name$(obj_in_loc%(i%))
+    If LCase$(Left$(display_name$, 4)) = "the " Then display_name$ = Mid$(display_name$, 5)
+    con.print("[[green:" + display_name$ + "]]")
   Next
   If num_obj% = 0 Then con.print("nothing")
   con.println(".")

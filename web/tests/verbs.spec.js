@@ -71,6 +71,20 @@ describe('VERB_HANDLERS.cheat', () => {
     state.cheat = true;
     expect(say(sayData, state, ['say', 'xavier', ',', 'hello']).html).toBe('<span class="colour-speech">"hi"</span>');
   });
+
+  it('capitalizes a lowercase SAY failure message', () => {
+    const sayData = {
+      objects: [{ id: 'P_X', name: 'x', pattern: 'xavier', location: 'LOC002', isPerson: true }],
+      msgFiles: new Map([['P_X', [{ pattern: '*', requires: [], provides: [], body: ['"hi"'] }]]]),
+      messages: new Map(),
+      replacements: [],
+    };
+    const state = createState(1);
+    state.room = 'LOC001';
+
+    expect(VERB_HANDLERS.say(sayData, state, ['say', 'xavier', ',', 'hello']).html)
+      .toBe('X is not here.');
+  });
 });
 
 describe('VERB_HANDLERS.restart', () => {
