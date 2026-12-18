@@ -313,33 +313,22 @@ room and withdrew a little after 9:00."
 kitchen until the bang at 10:30, and saw no-one in that time."
 
 -dinner events yesterday murder last happened happened statement
-"Last night I waited on the guests at dinner. There was the family,
-Mr. Coniston, and Sir Redvers, who had arrived unannounced in the afternoon.
-The atmosphere at dinner, I am bound to say, was not entirely
-comfortable. Afterwards I served port to the gentlemen in the billiard room and
-withdrew at a little after 9:00.@
+"Last night I waited on the family at dinner, sir - the family, Mr.
+Coniston and Sir Redvers - and withdrew after serving port in the
+billiard room, a little after 9:00. I took my own supper with Mrs.
+Goodbody and young Norah at 9:30 and cleaned boots in the kitchen
+until a loud bang at 10:30 - a door slamming, I assumed, given the
+tempers that evening. Shortly afterwards I retired to my pantry and
+heard nothing further.@
 @
-I had my own dinner at 9:30 with the other servants, then cleaned boots.
-I was disturbed by a loud bang at 10:30 - a door slamming, I assumed,
-given the tempers that evening - and did nothing about it. Shortly
-afterwards I went to bed in the butler's pantry.@
-@
-I was woken by Mr. Coniston at 11:40. He said that he had not been able
-to sleep and had gone to the lounge to smoke. He saw a light under the
-study doors and was concerned because the doors were locked and Colonel
-Darnley would not answer. I offered to get my own keys but Mr. Coniston
-said the keyhole was blocked by a key on the inside, so mine would have
-been no use. As far as the study is concerned the Colonel kept the keys
-on his person and I keep mine on me. I slept in the same room as
-Mrs. Goodbody and young Norah, so no-one could have taken them without
-waking one of us. We left through the front door and I walked round to the
-french windows; Mr. Coniston ran and was there a couple of seconds before me.
-He threw a stone through the window and I put my hand through the hole and
-threw the latch; the window had definitely been
-locked. We both went into the room and saw the Colonel's body with a
-bullet through the chest. The body was on the floor and you couldn't
-tell where the shot had come from. The Colonel's keys were in the locks
-of the two doors."
+Mr. Coniston woke me at 11:40. He had found the study door locked
+and the Colonel not answering, with a key blocking the keyhole on
+the inside. We went out by the front door and round to the french
+window. Mr. Coniston ran on ahead and was there a couple of seconds
+before me; he broke a pane with a stone, and I put my hand through
+and found the catch fastened. Inside we found the Colonel on the
+rug, shot through the chest, and his keys in the locks of both
+doors."
 
 +(bang/bangs/shot/shots) (time/what/when) (hear/heard)
 "I was disturbed by a bang at about 10:30, sir - a door slamming, I
@@ -436,9 +425,9 @@ afterwards to try the catch. Beyond that I couldn't tell you anything - I never
 saw where it came from, nor where it landed."
 
 +arthur +study (ask/asked/open/door/window/key/keys/knock/knocked/broken/find/found/go/went/when)
-"Mr. Coniston woke me at about 11:40, sir. He had seen a light under
-the study door and could get no answer. I offered to fetch my keys,
-but he said the keyhole was blocked by the Colonel's key on the inside,
+"Mr. Coniston woke me at about 11:40, sir. He said he had come down for a smoke,
+seen a light under the study door and could get no answer. I offered to fetch my
+keys, but he said the keyhole was blocked by the Colonel's key on the inside,
 so they would have been of no use. We went round to the french window
 instead."
 
@@ -448,10 +437,11 @@ for it, sir. I keep my own keys on me, as I told you, and the
 Colonel's was on his person. I do not see how anyone could have got
 in or out."
 
-+(window/glass/pane) +(french/broken/smashed/shattered) | +(window/pane) study -(stone/rock/kitchen/gate/orchard)
-"Mr. Coniston broke it, sir - he threw a stone through the pane, and I put my
-hand through afterwards to test the lock. It was locked, I can tell you that
-for a certainty - I felt the catch myself before I turned it."
++(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard) | +(get/got/enter/entered/broken) +study how
+"Mr. Coniston broke it, sir - he ran on ahead and was there a couple of seconds
+before me, and threw a stone through the pane. I put my hand through afterwards
+to test the lock. It was locked, I can tell you that for a certainty - I felt
+the catch myself before I turned it."
 
 +(front/main/entrance) +(door/doors)
 "The front door is left on the latch until the Colonel retires, sir - he
@@ -459,7 +449,7 @@ preferred to see to it himself, and he did not go up last night. I turned in at
 10:30 and did not look at it again. Mr. Coniston and I went out by it when we
 went round to the french window, and it opened without any difficulty."
 
-+(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
++(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
 "The gate in the orchard wall, sir? It has been shut fast since the autumn.
 The bolt is rusted. We have to go the long way around."
 

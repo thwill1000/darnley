@@ -35,7 +35,7 @@ sys.provides("console")
 #Include "../adventlib.inc"
 #Include "../darnley_xtra.inc"
 
-Dim con_output$
+Dim con_output%(1024)
 Dim fixture_path$
 Dim fixture_groups$(MAX_DIALOGUE_GROUPS%) Length 127
 Dim fixture_case_groups%(MAX_DIALOGUE_CASES%)
@@ -46,7 +46,26 @@ Dim fixture_case_count%
 Dim fixture_group_idx%
 
 Sub con.print(s$)
-  Cat con_output$, Left$(s$, 255 - Len(con_output$))
+  Local i% = 1, norm$
+  Do While i% <= Len(s$)
+    If Mid$(s$, i%, 9) = "[[speech:" Then
+      Inc i%, 9
+      If Mid$(s$, i%, 1) = Chr$(34) Then Inc i%
+    ElseIf Mid$(s$, i%, 6) = "[[red:" Then
+      Inc i%, 6
+    ElseIf Mid$(s$, i%, 3) = Chr$(34) + "]]" Then
+      Inc i%, 3
+    ElseIf Mid$(s$, i%, 2) = "]]" Then
+      Inc i%, 2
+    ElseIf Mid$(s$, i%, 2) = sys.CRLF$ Then
+      Cat norm$, Chr$(10)
+      Inc i%, 2
+    Else
+      Cat norm$, Mid$(s$, i%, 1)
+      Inc i%
+    EndIf
+  Loop
+  LongString Append con_output%(), norm$
 End Sub
 
 Sub con.flush()
@@ -122,7 +141,7 @@ Sub read_fixture_line(fixture_line$)
   Do While Not Eof(#FIXTURE_FD%)
     ch$ = Input$(1, #FIXTURE_FD%)
     If ch$ = Chr$(10) Then Exit Do
-    If ch$ <> Chr$(13) Then fixture_line$ = fixture_line$ + ch$
+    If ch$ <> Chr$(13) Then Cat fixture_line$, ch$
   Loop
 End Sub
 
@@ -135,7 +154,7 @@ Sub setup_dialogue_case()
   r = 1
   state.reset()
   target_suspect("template")
-  con_output$ = ""
+  LongString Clear con_output%()
 End Sub
 
 Sub target_suspect(name$)
@@ -177,16 +196,12 @@ Sub test_dialogue_group()
 End Sub
 
 Sub run_dialogue_case(line$, line_number%)
-  Local id$, speaker$, flags$, command$, match_type$, expected$
-  Local flag_idx%, flag$
-  Local parse_result%, result%
-
-  id$ = Field$(line$, 1, TAB$)
-  speaker$ = Field$(line$, 2, TAB$)
-  flags$ = Field$(line$, 3, TAB$)
-  command$ = Field$(line$, 4, TAB$)
-  match_type$ = Field$(line$, 5, TAB$)
-  expected$ = Field$(line$, 6, TAB$)
+  Const id$ = Field$(line$, 1, TAB$)
+  Const speaker$ = Field$(line$, 2, TAB$)
+  Const flags$ = Field$(line$, 3, TAB$)
+  Const command$ = Field$(line$, 4, TAB$)
+  Const match_type$ = Field$(line$, 5, TAB$)
+  Const expected$ = Field$(line$, 6, TAB$)
 
   If InStr(expected$, TAB$) Then
     assert_fail("Fixture line " + Str$(line_number%) + ": expected 6 tab-separated fields")
@@ -213,6 +228,8 @@ Sub run_dialogue_case(line$, line_number%)
 
   setup_dialogue_case()
   target_suspect(speaker$)
+
+  Local flag_idx%, flag$
   If flags$ <> NO_FLAGS$ Then
     flag_idx% = 1
     Do
@@ -223,30 +240,38 @@ Sub run_dialogue_case(line$, line_number%)
     Loop
   EndIf
 
-  parse_result% = parse_common("say " + command$)
+  Const parse_result% = parse_common("say " + command$)
   If parse_result% <> 0 Then
     assert_fail("Fixture case " + id$ + ": command did not parse")
     Exit Sub
   EndIf
-  result% = verb_say()
-  If result% <> 1 Then
+
+  Const say_result% = verb_say()
+  If say_result% <> 1 Then
     assert_fail("Fixture case " + id$ + ": dialogue command failed")
     Exit Sub
   EndIf
 
-  assert_dialogue_match(id$, match_type$, expected$, normalize_dialogue_output$(con_output$))
+  ' Remove trailing line-feeds.
+  Local sz% = LLen(con_output%())
+  Do While LGetByte(con_output%(), sz%) = 10
+    Inc sz%, -1
+    LongString Resize con_output%(), sz%
+  Loop
+
+  assert_dialogue_match(id$, match_type$, expected$, con_output%())
 End Sub
 
-Sub assert_dialogue_match(id$, mode$, expected$, actual$)
+Sub assert_dialogue_match(id$, mode$, expected$, actual%())
   Local matched%, msg$
 
   Select Case mode$
     Case "exact"
-      matched% = actual$ = expected$
+      matched% = LLen(actual%()) = Len(expected$) And LGetStr$(actual%(), 1, Len(expected$)) = expected$
     Case "prefix"
-      matched% = Left$(actual$, Len(expected$)) = expected$
+      matched% = LGetStr$(actual%(), 1, Len(expected$)) = expected$
     Case "contains"
-      matched% = InStr(actual$, expected$) > 0
+      matched% = LInStr(actual%(), expected$) > 0
     Case Else
       assert_fail("Fixture case " + id$ + ": unsupported match mode " + str.quote$(mode$))
       Exit Sub
@@ -260,7 +285,7 @@ Sub assert_dialogue_match(id$, mode$, expected$, actual$)
   msg$ = "Fixture case " + id$ + " (" + mode$ + ") expected "
   Cat msg$, str.quote$(expected$)
   Cat msg$, " but actual was "
-  Cat msg$, str.quote$(Left$(actual$, 120))
+  Cat msg$, str.quote$(LGetStr$(actual%(), 1, 120))
   assert_fail(msg$)
 End Sub
 
@@ -271,32 +296,4 @@ Function fixture_speaker_valid%(speaker$)
     Case Else: Exit Function
   End Select
   fixture_speaker_valid% = 1
-End Function
-
-Function normalize_dialogue_output$(raw$)
-  Local i%, normalized$
-  i% = 1
-  Do While i% <= Len(raw$)
-    If Mid$(raw$, i%, 9) = "[[speech:" Then
-      Inc i%, 9
-      If Mid$(raw$, i%, 1) = Chr$(34) Then Inc i%
-    ElseIf Mid$(raw$, i%, 6) = "[[red:" Then
-      Inc i%, 6
-    ElseIf Mid$(raw$, i%, 3) = Chr$(34) + "]]" Then
-      Inc i%, 3
-    ElseIf Mid$(raw$, i%, 2) = "]]" Then
-      Inc i%, 2
-    ElseIf Mid$(raw$, i%, Len(sys.CRLF$)) = sys.CRLF$ Then
-      Cat normalized$, Chr$(10)
-      Inc i%, Len(sys.CRLF$)
-    Else
-      Cat normalized$, Mid$(raw$, i%, 1)
-      Inc i%
-    EndIf
-  Loop
-
-  Do While Len(normalized$) > 0 And (Right$(normalized$, 1) = Chr$(10) Or Right$(normalized$, 1) = Chr$(13))
-    normalized$ = Left$(normalized$, Len(normalized$) - 1)
-  Loop
-  normalize_dialogue_output$ = normalized$
 End Function

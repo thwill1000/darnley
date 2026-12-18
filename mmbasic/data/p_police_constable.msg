@@ -124,13 +124,13 @@ gate."
 "That's your department, sir, not mine. I wouldn't like to hazard a
 guess."
 
-+(window/glass/pane) +(french/broken/smashed/shattered) | +(window/pane) study -(stone/rock/kitchen/gate/orchard)
++(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard)
 "I'm told the window was broken to gain entry, sir, on account of the
 doors being locked. I only came on duty this morning, so I couldn't
 speak to it firsthand - that'd be Mr. Coniston and Mr. Billingsgate's
 account, I believe."
 
-+(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
++(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
 "Not been round that side, sir. I've kept to the drive."
 
 +(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)

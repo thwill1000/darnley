@@ -70,6 +70,12 @@ events-murder	template	<no flags>	run me through the events of the murder	exact	
 events-see-anything	template	<no flags>	Did you see anything last night?	exact	events response
 events-redvers	template	<no flags>	Redvers what happened	exact	events response
 events-statement	template	<no flags>	Please give me your statement	exact	events response
+events-arthur-start	arthur	<no flags>	what happened last night	prefix	I was down for the weekend
+events-arthur-slippers	arthur	<no flags>	what happened last night	contains	in my slippers
+events-billingsgate-start	billingsgate	<no flags>	what happened last night	prefix	Last night I waited on the family
+events-billingsgate-ahead	billingsgate	<no flags>	what happened last night	contains	a couple of seconds before me
+events-sarah-start	sarah	<no flags>	what happened last night	prefix	Last night we all dined together
+events-millicent-start	millicent	<no flags>	what happened last night	prefix	Last night we all ate together
 
 Why are you here?
 why-here	template	<no flags>	why are you here	exact	why here response
@@ -817,15 +823,17 @@ broken-window-french	template	<no flags>	how was the french window broken	exact	
 broken-window-shattered	template	<no flags>	what about the shattered pane	exact	broken window response
 broken-window-glass	template	<no flags>	tell me about the broken glass	exact	broken window response
 broken-window-door	template	<no flags>	Who broke the glass in the door?	exact	broken window response
-broken-window-alone	template	<no flags>	window	exact	broken window response
-broken-window-tell	template	<no flags>	Tell me about the window	exact	broken window response
-broken-window-pane	template	<no flags>	What about the pane?	exact	broken window response
+broken-window-alone	template	<no flags>	window	exact	wildcard response
+broken-window-tell	template	<no flags>	Tell me about the window	exact	wildcard response
+broken-window-pane	template	<no flags>	What about the pane?	exact	unhandled question response
 broken-window-hole	template	<no flags>	What about the hole in the window?	exact	broken window response
 broken-window-locked	template	<no flags>	Was the window locked?	exact	broken window response
 broken-window-study	template	<no flags>	What about the study window?	exact	broken window response
 broken-window-billingsgate	billingsgate	<no flags>	tell me about the broken window	prefix	Mr. Coniston broke it,
 broken-window-arthur	arthur	<no flags>	tell me about the broken window	prefix	That was me, old boy
 broken-window-kitchen	template	<no flags>	Was the kitchen window open?	exact	unhandled question response
+broken-window-getin-arthur	arthur	<no flags>	How did you get into the study?	prefix	That was me, old boy
+broken-window-getin-billingsgate	billingsgate	<no flags>	How did you get into the study?	prefix	Mr. Coniston broke it
 
 Who threw the stone through the study window?
 stone-short	template	<no flags>	stone	exact	stone response

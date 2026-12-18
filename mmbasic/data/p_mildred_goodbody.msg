@@ -405,7 +405,7 @@ slippers. I couldn't hear what it was about."
 sounds like something out of a novel, not something that happens in
 a respectable house."
 
-+(window/glass/pane) +(french/broken/smashed/shattered) | +(window/pane) study -(stone/rock/kitchen/gate/orchard)
++(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard)
 "That'll be the study window, dear - Mr. Coniston broke it to get in,
 so I'm told, on account of the doors being locked fast. I heard all
 about it after, same as the rest of us."
@@ -414,7 +414,7 @@ about it after, same as the rest of us."
 "The master always bolted it himself when he went up, dear, and he never went up
 last night, so I suppose it was left as it was. Not my department."
 
-+(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
++(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
 "That old gate, dear? Rusted to the frame - hasn't opened since the autumn.
 Everyone has to go around the front."
 

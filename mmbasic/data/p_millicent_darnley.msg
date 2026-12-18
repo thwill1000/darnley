@@ -287,30 +287,24 @@ servants' quarters, and later Sarah kept playing the same piano passage
 over and over, but that's all."
 
 -dinner events yesterday murder last happened happened statement
-"Last night we all ate together until coffee which Sarah and I took
-together in the lounge. The men joined us later for half an hour,
-then Arthur and I went into the music room where we talked for a
-while and played duets on the piano.@
+"Last night we all ate together until coffee, which Sarah and I took
+in the lounge. The men joined us for half an hour, and then Arthur
+and I went into the music room and played duets.@
 @
-At about 10:30 I decided to go to bed. I know the time because I
-looked at my watch when there was a loud noise - probably a poacher
-somewhere. Arthur stayed in the music room and I went upstairs. I think I saw
-Sir Redvers going into the servants' quarters - he had arrived unexpectedly
-before dinner and there was no room for him anywhere else - but I was
-distracted by Sarah who was on the landing. She said she was
-intending to play the piano in the morning room and hoped it
-wouldn't disturb me. I went to my room and stayed there. I heard
-Sarah playing the piano and then drifted off to sleep.@
+At about 10:30 there was a loud noise - probably a poacher - and I
+looked at my watch and decided to go to bed. Arthur stayed in the
+music room and I went upstairs, where I saw Sir Redvers going into
+the servants' quarters. Sarah was on the landing and said she was
+going to play the piano in the morning room and hoped it wouldn't
+disturb me. I went to my room and stayed there.@
 @
-I woke up at about 11:15 by the bedside clock and heard Sarah still
-playing a Chopin nocturne. She seemed to be having difficulty since
-the same part was being repeated over and over again. I went back to
-sleep for a few minutes when there was a bang - a door slamming, I
-thought.@
+I woke at about 11:15 by the bedside clock and heard Sarah still
+playing a Chopin nocturne, the same part repeated over and over. I
+went back to sleep for a few minutes until there was a bang - a door
+slamming, I thought.@
 @
-Then at about midnight there was a racket of people everywhere. I
-went into went into Daddy's room - Sarah's too, of course - and found her
-undressing there. We went out
+At about midnight there was a racket of people everywhere. I went
+into Sarah's room and found her undressing there, and we went out
 onto the landing and found Billingsgate knocking up Sir Redvers at
 the door of the servants' quarters."
 
@@ -340,7 +334,8 @@ alone in my room the whole time."
 
 +(sarah/mother/stepmother) -affair +(confirm/corroborate/vouch/alibi/with) you | +(sarah/mother/stepmother) -affair +where +was
 "I fell asleep listening to her playing, so I really couldn't swear to
-when she stopped, or started again for that matter."
+when she stopped, or started again for that matter. At midnight, when the racket
+started, I found her in her own room, undressing."
 
 +redvers +(confirm/corroborate/vouch/alibi/with) you | +redvers +where +was
 "I only glimpsed him going into the servants' quarters as I came up.
@@ -415,7 +410,7 @@ window. You would have to ask him or Billingsgate."
 broken from outside - I heard people saying it's impossible. I
 suppose that's why they needed a proper detective."
 
-+(window/glass/pane) +(french/broken/smashed/shattered) | +(window/pane) study -(stone/rock/kitchen/gate/orchard)
++(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard)
 "I gather Arthur broke the window himself, to get the room open. Rather
 resourceful of him, though I don't suppose it was easy, breaking in to
 find - well. I wasn't there to see it."
@@ -425,7 +420,7 @@ find - well. I wasn't there to see it."
 to do it properly. I didn't hear him come up last night, so I suppose it was
 left as it was."
 
-+(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
++(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
 "That old gate? It has been stuck for months. I showed Arthur round the grounds
 after lunch and we tried it, but it wouldn't budge."
 

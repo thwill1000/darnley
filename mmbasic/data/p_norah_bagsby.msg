@@ -381,7 +381,7 @@ I was on my camp bed. I never heard what he wanted, honest I didn't."
 locked room and nobody able to get in or out - it doesn't seem
 natural."
 
-+(window/glass/pane) +(french/broken/smashed/shattered) | +(window/pane) study -(stone/rock/kitchen/gate/orchard)
++(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard)
 "I heard Mr. Coniston broke the window, sir, to get in when the doors
 wouldn't open. I didn't see it happen myself - I was asleep till all the
 commotion started."
@@ -390,7 +390,7 @@ commotion started."
 "The master bolts it himself when he goes up, sir. I never saw it last night -
 I was in bed before then, honest."
 
-+(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
++(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
 "Nobody goes through it, sir. It's rusted shut."
 
 +(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)

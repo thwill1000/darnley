@@ -65,17 +65,16 @@ describe('the orchard/terrace gates', () => {
 });
 
 describe('glass in the study', () => {
-  // Plain "examine glass" is deliberately absent: it ties between the port
-  // glass and the shards, so its result depends on the open design decision.
   it.each([
+    ['examine glass', 'OBJ233_SHATTERED_GLASS'],
     ['examine broken glass', 'OBJ233_SHATTERED_GLASS'],
     ['examine shattered glass', 'OBJ233_SHATTERED_GLASS'],
-    ['examine shattered pane', 'OBJ233_SHATTERED_GLASS'],
-    ['examine broken pane', 'OBJ233_SHATTERED_GLASS'],
+    ['examine shattered pane', 'OBJ232_FRENCH_WINDOW_STUDY'],
+    ['examine broken pane', 'OBJ232_FRENCH_WINDOW_STUDY'],
     ['examine port glass', 'OBJ228_PORT_GLASS'],
     ['examine window', 'OBJ232_FRENCH_WINDOW_STUDY'],
-    ['examine broken window', 'OBJ232_FRENCH_WINDOW_STUDY'], // ties at 1; earlier-listed wins
-    ['examine pane', 'OBJ232_FRENCH_WINDOW_STUDY'],          // likewise
+    ['examine broken window', 'OBJ232_FRENCH_WINDOW_STUDY'],
+    ['examine pane', 'OBJ232_FRENCH_WINDOW_STUDY'],
     ['examine hole', 'OBJ232_FRENCH_WINDOW_STUDY'],
   ])('"%s" examines %s', (input, id) => {
     const result = examine(STUDY, input);

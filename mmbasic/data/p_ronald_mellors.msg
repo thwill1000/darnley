@@ -336,14 +336,14 @@ near the study."
 unless I'm sent for. Whatever went on with locked doors, you'll not
 get an answer from me."
 
-+(window/glass/pane) +(french/broken/smashed/shattered) | +(window/pane) study -(stone/rock/kitchen/gate/orchard)
++(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard)
 "Heard something about a window getting smashed to get in. Nothing to
 do with me - I was in my cottage the whole time."
 
 +(front/main/entrance) +(door/doors)
 "Never use it. Kitchen door's the only one I use up at the house."
 
-+(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/french/window/glass/pane/kitchen)
++(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
 "That gate? Stuck solid since the first frost. Nobody's had it open this
 winter - there's not a mark in the snow against it."
 
