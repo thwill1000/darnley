@@ -100,8 +100,8 @@ the [[green:Colonel's study]], and south the [[green:Tennis court]].
 
 LOC007_COLONELS_STUDY
 The body of [[green:Colonel Darnley]] lies upon an Afghan rug, a
-[[green:port glass]] spilt over beside it. A [[green:tantalus]] of decanters
-stands on the
+[[green:port glass]] lying on its side beside it. A [[green:tantalus]] of
+decanters stands on the
 table, and a [[green:letter]] rests upon the writing desk. Mounted on the wall
 there is a [[green:gun rack]] displaying sporting rifles and revolvers.
 A [[green:french window]] in the west wall bears a jagged hole;
@@ -110,7 +110,7 @@ beyond the window, while doors lead to the [[green:Hall]] and the
 [[green:Lounge]].
 
 LOC008_HALL
-A heavy oak front door with polished brass fittings stands at one end of
+A heavy oak [[green:front door]] stands at one end of
 the hall, opening onto the [[green:Main drive]], a [[green:doormat]] at its
 foot, damp with recent use. The marble floor extends the length of the
 room, reflecting what little winter light finds its way through the fanlight
@@ -457,7 +457,8 @@ OBJ219_CORRESPONDENCE
 These letters are all from Mrs. Goodbody's nephew.
 
 OBJ220_PHOTOGRAPHS
-These photographs depict Mrs. Goodbody's various ugly relatives.
+These photographs depict various relatives of Mrs. Goodbody, stiffly posed in
+their Sunday best.
 
 OBJ221_SUIT
 !provides x_suit
@@ -556,7 +557,7 @@ OBJ236_DISPLAY_CASE
 A glass case is mounted on the hall wall and displays an interesting collection
 of archaeological finds. According to a label at the front, these flints and
 pottery shards were discovered in the grounds of the estate during excavations some
-years ago. The case is kept locked with a small brass key. Inside, carefully
+years ago. The case is kept locked. Inside, carefully
 arranged on black velvet, lie hand-axes, arrowheads, and ancient pottery fragments
 - the Colonel apparently had an interest in the history beneath his own land.
 
@@ -631,7 +632,7 @@ hearth.
 
 OBJ251_ARMOUR
 Two suits of Civil War three-quarter armour stand to either side of the
-staircase, their visors closed. The plate is old but well maintained, the metal
+staircase, their visors closed and pinned fast. The plate is old but well maintained, the metal
 dark and oiled. Someone has polished the breastplates recently - you can see
 your own reflection, distorted, staring back at you. They are the kind of thing
 that seems merely decorative in daylight and considerably less so after dark.
@@ -749,6 +750,10 @@ A curtain on a rail screens off part of the room. On one side stands the
 butler's own bed; on the other, two low camp beds with plain grey blankets
 are pushed close together. Between the three there is barely room to put a
 foot down.
+
+OBJ270_FRONT_DOOR
+A heavy oak door with polished brass fittings, closed but not locked. The bolt
+at the top has been drawn back, and the door opens easily onto the drive.
 
 WHAT_REALLY_HAPPENED
 [[green:What really happened at Darnley Park?]]@

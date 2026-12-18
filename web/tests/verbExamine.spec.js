@@ -65,6 +65,16 @@ describe('verbExamine()', () => {
     expect(result.entry.body[0]).toBe(EXAMINE_FAIL_MSG);
   });
 
+  it('strips a case-insensitive leading "the " from listed object names', () => {
+    const objects = OBJECTS.map((object) => ({ ...object }));
+    objects[0].name = 'tHe GREEN DOOR';
+    const result = verbExamine(objects, MESSAGES, ['examine', 'nonexistent'], [], locationById('LOC001'), LOCATIONS, ADDITIONAL_EXITS, new Set());
+
+    expect(result.success).toBe(false);
+    expect(result.entry.body[0]).toBe(EXAMINE_FAIL_MSG);
+    expect(objects[0].name).toBe('tHe GREEN DOOR');
+  });
+
   it('fails when no objects present and no exit matches either', () => {
     const result = verbExamine(OBJECTS, MESSAGES, ['examine', 'football'], [], locationById('LOC004'), LOCATIONS, ADDITIONAL_EXITS, new Set());
     expect(result.success).toBe(false);

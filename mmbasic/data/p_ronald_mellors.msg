@@ -140,7 +140,7 @@ the place."
 "Mrs. G. minds her own business. I'll say that for her."
 
 +(bagsby/maid) opinion
-"Silly girl. Always giggling."
+"Silly girl. Jumps at her own shadow."
 
 +(mellors/gamekeeper) opinion | yourself
 "What about me? I keep the game and see to the traps and the guns.

@@ -65,6 +65,7 @@ add_test("verb_examine() fails when a mandatory '+' word is missing from the com
 add_test("verb_examine() succeeds when a mandatory '+' word is present", "test_ex_gvn_plus_present")
 add_test("verb_examine() matches when a forbidden '-' word is absent", "test_ex_gvn_minus_absent")
 add_test("verb_examine() fails to match when a forbidden '-' word is present", "test_ex_gvn_minus_present")
+add_test("verb_examine() strips a leading 'The ' from listed object names", "test_ex_strips_the")
 
 run_tests()
 End
@@ -235,4 +236,22 @@ Sub test_ex_gvn_minus_present()
 
   assert_int_equals(1, ret%)
   assert_string_equals(EXAMINE_FAIL_MSG, Left$(con_output$, Len(EXAMINE_FAIL_MSG)))
+End Sub
+
+' A leading "The " is omitted when listing objects after an unsuccessful
+' EXAMINE, while the underlying object name remains unchanged.
+Sub test_ex_strips_the()
+  Local original$ = objects$(1)
+  objects$(1) = "OBJ001|The Green Door|green door|LOC001|0|100"
+
+  Local result% = parse_common("examine nonexistent")
+  assert_int_equals(0, result%)
+  Local ret% = verb_examine()
+
+  assert_int_equals(1, ret%)
+  Const expected$ = EXAMINE_FAIL_MSG + " [[green:Green Door]]"
+  assert_string_equals(expected$, Left$(con_output$, Len(expected$)))
+  assert_string_equals("The Green Door", obj_name$(1))
+
+  objects$(1) = original$
 End Sub

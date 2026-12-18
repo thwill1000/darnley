@@ -173,13 +173,16 @@ A plain-spoken man, and I don't intend to start mincing words on your account
 now."
 
 +(billingsgate/butler) opinion
-"I barely know the man."
+"Billingsgate? Darnley's butler since I first stayed here, and never a
+word out of place. Stiff as a poker, but he runs the house well enough."
 
 +(goodbody/cook) opinion
-"Don't know the woman, and no reason I should."
+"The cook? Pheasant was a trifle dry, but I turned up without warning, so
+I can hardly blame her. Don't know the woman beyond that."
 
 +(bagsby/maid) opinion
-"Don't know the girl. Below stairs isn't my concern."
+"The housemaid? Pale little thing, flinches if you speak to her. Below
+stairs isn't my concern."
 
 +(mellors/gamekeeper) opinion
 "Don't know the man. Gamekeepers keep to themselves, as they should."

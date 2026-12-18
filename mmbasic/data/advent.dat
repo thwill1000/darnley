@@ -61,73 +61,74 @@ P_ARNOLD_BILLINGSGATE|Arnold Billingsgate|billingsgate butler|LOC010_BUTLERS_PAN
 P_MILDRED_GOODBODY|Mildred Goodbody|goodbody cook|LOC009_KITCHEN|2|100
 P_NORAH_BAGSBY|Norah Bagsby|bagsby maid|LOC026_SERVANTS_QUARTERS|2|100
 P_RONALD_MELLORS|Ronald Mellors|mellors gamekeeper|LOC023_GAMEKEEPERS_COTTAGE|2|100
-P_CHESTER_CAT|Ginger cat|cat ginger chester|LOC021_STABLES|2|100
+P_CHESTER_CAT|the ginger cat|cat ginger chester|LOC021_STABLES|2|100
 P_THE_BODY|Colonel Darnley's body|colonel darnley body|LOC007_COLONELS_STUDY|2|100
-P_POLICE_CONSTABLE|Police constable|officer police policeman|LOC017_DRIVE|2|100
-OBJ201_POND|Pond|pond ice frozen|LOC005_ORNAMENTAL_POND|0|100
-OBJ203_REVOLVER|Revolver|gun revolver|LOC005_ORNAMENTAL_POND|1|1
-OBJ204_STATUES|Marble statues|marble statue statues|LOC005_ORNAMENTAL_POND|0|100
+P_POLICE_CONSTABLE|the police constable|officer police policeman|LOC017_DRIVE|2|100
+OBJ201_POND|pond|pond ice frozen|LOC005_ORNAMENTAL_POND|0|100
+OBJ203_REVOLVER|revolver|gun revolver|LOC005_ORNAMENTAL_POND|1|1
+OBJ204_STATUES|marble statues|marble statue statues|LOC005_ORNAMENTAL_POND|0|100
 # Deliberately match "sunken statue" after "marble statues"
-OBJ202_SUNKEN_STATUE|Sunken statue|statue sunken missing fourth gone|LOC005_ORNAMENTAL_POND|0|100
-OBJ205_FOOTPRINTS_POND|Footprints|footprints bootprints shoeprints prints|LOC005_ORNAMENTAL_POND|0|100
-OBJ206_SLIPPERS|Slippers|slippers|LOC029_EAST_GUEST_ROOM|1|1
-OBJ207_CIGARETTES|Cigarettes|cigarette|LOC029_EAST_GUEST_ROOM|1|1
-OBJ208_KNIFE|Knife|knife|LOC009_KITCHEN|1|1
-OBJ209_BOOTS|Boots|boots|LOC009_KITCHEN|1|1
-OBJ212_FOOTPRINTS_KG|Footprints|footprints bootprints shoeprints prints|LOC003_KITCHEN_GARDEN|0|100
-OBJ213_BED_MASTER|Bed|bed|LOC027_MASTER_BEDROOM|0|100
-OBJ214_WARDROBE|Wardrobe|wardrobe|LOC027_MASTER_BEDROOM|0|100
-OBJ215_CIGARS|Cigars|cigar humidor cheroot|LOC027_MASTER_BEDROOM|1|1
-OBJ216_DRESSING_TABLE|Dressing table|dressing table|LOC027_MASTER_BEDROOM|0|100
-OBJ217_SHOES|Shoes|shoes|LOC027_MASTER_BEDROOM|1|1
-OBJ219_CORRESPONDENCE|Correspondence|correspondence|LOC026_SERVANTS_QUARTERS|1|1
-OBJ220_PHOTOGRAPHS|Photographs|photographs|LOC026_SERVANTS_QUARTERS|1|1
-OBJ221_SUIT|Country suit|suit|LOC026_SERVANTS_QUARTERS|1|1
-OBJ222_NEWSPAPER|Newspaper|newspaper|LOC026_SERVANTS_QUARTERS|1|1
-OBJ223_PIPE|Pipe|pipe|LOC026_SERVANTS_QUARTERS|1|1
-OBJ224_BOOKSHELF|Bookshelf|bookshelf books|LOC010_BUTLERS_PANTRY|0|100
-OBJ225_FRENCH_WINDOW_TERRACE|French window|french window|LOC006_TERRACE|0|100
-OBJ226_FOOTPRINTS_TERRACE|Footprints|footprints bootprints shoeprints prints|LOC006_TERRACE|0|100
-OBJ228_PORT_GLASS|Port glass|port glass|LOC007_COLONELS_STUDY|1|1
-OBJ229_TANTALUS|Tantalus of port|tantalus port|LOC007_COLONELS_STUDY|1|1
-OBJ230_LETTER|Letter|letter|LOC007_COLONELS_STUDY|1|1
-OBJ231_GUN_RACK|Gun rack|gun revolver rack cabinet|LOC007_COLONELS_STUDY|0|100
-OBJ232_FRENCH_WINDOW_STUDY|French window|french window pane hole|LOC007_COLONELS_STUDY|0|100
-OBJ233_SHATTERED_GLASS|Shattered glass|shattered glass broken pane|LOC007_COLONELS_STUDY|0|100
-OBJ234_GRAMOPHONE|Gramophone|gramophone|LOC028_MORNING_ROOM|0|100
-OBJ235_PIANO_MORNING|Piano|piano|LOC028_MORNING_ROOM|0|100
-OBJ236_DISPLAY_CASE|Display case|display case|LOC008_HALL|0|100
-OBJ237_FOOTPRINTS_WW|Footprints|footprints bootprints shoeprints prints|LOC012_TENNIS_COURT|0|100
-OBJ239_PIANO_MUSIC|Piano|piano|LOC015_MUSIC_ROOM|0|100
-OBJ240_PORT_GLASSES|Port glasses|port glass glasses|LOC016_BILLIARD_ROOM|0|1
-OBJ241_ASHTRAY|Ashtray|ashtray|LOC016_BILLIARD_ROOM|1|1
-OBJ243_FOOTPRINTS_DRIVE|Footprints|footprints bootprints shoeprints prints|LOC017_DRIVE|0|100
-OBJ244_FOOTPRINTS_EW|Footprints|footprints bootprints shoeprints prints|LOC018_AVENUE_OF_STATUES|0|100
-OBJ245_CIGARETTE_ENDS_SH|Cigarette ends|cigarette end ends|LOC019_SUMMER_HOUSE|1|1
-OBJ246_HANDKERCHIEF|Handkerchief|handkerchief|LOC019_SUMMER_HOUSE|1|1
-OBJ247_FOOTPRINTS_WL|Footprints|footprints bootprints shoeprints prints|LOC020_WEST_LAWN|0|100
-OBJ248_FOOTPRINTS_ST|Footprints|footprints bootprints shoeprints prints|LOC021_STABLES|0|100
-OBJ249_FOOTPRINTS_EL|Footprints|footprints bootprints shoeprints prints|LOC022_EAST_LAWN|0|100
-OBJ250_CIGARETTE_ENDS_GC|Cigarette ends|cigarette end ends|LOC023_GAMEKEEPERS_COTTAGE|1|1
-OBJ251_ARMOUR|Armour|armour armor visor|LOC008_HALL|0|100
-OBJ252_DOORMAT|Doormat|doormat door mat|LOC008_HALL|0|100
-OBJ253_CHEROOT_BUTT|Cheroot butt|cheroot cigar butt|LOC005_ORNAMENTAL_POND|1|1
-OBJ254_MUSIC_ROOM_ASHTRAY|Brass ashtray|brass ashtray cigar cheroot stub|LOC015_MUSIC_ROOM|1|1
-OBJ255_ROOK|Rook|bird crow rook|LOC022_EAST_LAWN|2|100
-OBJ256_SHOTGUNS|Shotguns|gun|LOC023_GAMEKEEPERS_COTTAGE|1|1
-OBJ257_STACKED_FURNITURE|Stacked furniture|stacked furniture|LOC008_HALL|0|100
-OBJ258_BRANCH|Broken branch|branch|LOC005_ORNAMENTAL_POND|1|1
-OBJ259_HORSE|Horse|horse bay hunter|LOC021_STABLES|2|100
+OBJ202_SUNKEN_STATUE|sunken statue|statue sunken missing fourth gone|LOC005_ORNAMENTAL_POND|0|100
+OBJ205_FOOTPRINTS_POND|footprints|footprints bootprints shoeprints prints|LOC005_ORNAMENTAL_POND|0|100
+OBJ206_SLIPPERS|slippers|slippers|LOC029_EAST_GUEST_ROOM|1|1
+OBJ207_CIGARETTES|cigarettes|cigarette|LOC029_EAST_GUEST_ROOM|1|1
+OBJ208_KNIFE|knife|knife|LOC009_KITCHEN|1|1
+OBJ209_BOOTS|boots|boots|LOC009_KITCHEN|1|1
+OBJ212_FOOTPRINTS_KG|footprints|footprints bootprints shoeprints prints|LOC003_KITCHEN_GARDEN|0|100
+OBJ213_BED_MASTER|bed|bed|LOC027_MASTER_BEDROOM|0|100
+OBJ214_WARDROBE|wardrobe|wardrobe|LOC027_MASTER_BEDROOM|0|100
+OBJ215_CIGARS|cigars|cigar humidor cheroot|LOC027_MASTER_BEDROOM|1|1
+OBJ216_DRESSING_TABLE|dressing table|dressing table|LOC027_MASTER_BEDROOM|0|100
+OBJ217_SHOES|shoes|shoes|LOC027_MASTER_BEDROOM|1|1
+OBJ219_CORRESPONDENCE|correspondence|correspondence|LOC026_SERVANTS_QUARTERS|1|1
+OBJ220_PHOTOGRAPHS|photographs|photographs|LOC026_SERVANTS_QUARTERS|1|1
+OBJ221_SUIT|country suit|suit|LOC026_SERVANTS_QUARTERS|1|1
+OBJ222_NEWSPAPER|newspaper|newspaper|LOC026_SERVANTS_QUARTERS|1|1
+OBJ223_PIPE|pipe|pipe|LOC026_SERVANTS_QUARTERS|1|1
+OBJ224_BOOKSHELF|bookshelf|bookshelf books|LOC010_BUTLERS_PANTRY|0|100
+OBJ225_FRENCH_WINDOW_TERRACE|french window|french window|LOC006_TERRACE|0|100
+OBJ226_FOOTPRINTS_TERRACE|footprints|footprints bootprints shoeprints prints|LOC006_TERRACE|0|100
+OBJ228_PORT_GLASS|port glass|port glass|LOC007_COLONELS_STUDY|1|1
+OBJ229_TANTALUS|tantalus of port|tantalus port|LOC007_COLONELS_STUDY|1|1
+OBJ230_LETTER|letter|letter|LOC007_COLONELS_STUDY|1|1
+OBJ231_GUN_RACK|gun rack|gun revolver rack cabinet|LOC007_COLONELS_STUDY|0|100
+OBJ232_FRENCH_WINDOW_STUDY|french window|french window pane hole|LOC007_COLONELS_STUDY|0|100
+OBJ233_SHATTERED_GLASS|shattered glass|shattered glass broken pane|LOC007_COLONELS_STUDY|0|100
+OBJ234_GRAMOPHONE|gramophone|gramophone|LOC028_MORNING_ROOM|0|100
+OBJ235_PIANO_MORNING|piano|piano|LOC028_MORNING_ROOM|0|100
+OBJ236_DISPLAY_CASE|display case|display case|LOC008_HALL|0|100
+OBJ237_FOOTPRINTS_WW|footprints|footprints bootprints shoeprints prints|LOC012_TENNIS_COURT|0|100
+OBJ239_PIANO_MUSIC|piano|piano|LOC015_MUSIC_ROOM|0|100
+OBJ240_PORT_GLASSES|port glasses|port glass glasses|LOC016_BILLIARD_ROOM|0|1
+OBJ241_ASHTRAY|ashtray|ashtray|LOC016_BILLIARD_ROOM|1|1
+OBJ243_FOOTPRINTS_DRIVE|footprints|footprints bootprints shoeprints prints|LOC017_DRIVE|0|100
+OBJ244_FOOTPRINTS_EW|footprints|footprints bootprints shoeprints prints|LOC018_AVENUE_OF_STATUES|0|100
+OBJ245_CIGARETTE_ENDS_SH|cigarette ends|cigarette end ends|LOC019_SUMMER_HOUSE|1|1
+OBJ246_HANDKERCHIEF|handkerchief|handkerchief|LOC019_SUMMER_HOUSE|1|1
+OBJ247_FOOTPRINTS_WL|footprints|footprints bootprints shoeprints prints|LOC020_WEST_LAWN|0|100
+OBJ248_FOOTPRINTS_ST|footprints|footprints bootprints shoeprints prints|LOC021_STABLES|0|100
+OBJ249_FOOTPRINTS_EL|footprints|footprints bootprints shoeprints prints|LOC022_EAST_LAWN|0|100
+OBJ250_CIGARETTE_ENDS_GC|cigarette ends|cigarette end ends|LOC023_GAMEKEEPERS_COTTAGE|1|1
+OBJ251_ARMOUR|armour|armour armor visor|LOC008_HALL|0|100
+OBJ252_DOORMAT|doormat|doormat|LOC008_HALL|0|100
+OBJ253_CHEROOT_BUTT|cheroot butt|cheroot cigar butt|LOC005_ORNAMENTAL_POND|1|1
+OBJ254_MUSIC_ROOM_ASHTRAY|brass ashtray|brass ashtray cigar cheroot stub|LOC015_MUSIC_ROOM|1|1
+OBJ255_ROOK|the rook|bird crow rook|LOC022_EAST_LAWN|2|100
+OBJ256_SHOTGUNS|shotguns|gun|LOC023_GAMEKEEPERS_COTTAGE|1|1
+OBJ257_STACKED_FURNITURE|stacked furniture|stacked furniture|LOC008_HALL|0|100
+OBJ258_BRANCH|broken branch|branch|LOC005_ORNAMENTAL_POND|1|1
+OBJ259_HORSE|the horse|horse bay hunter|LOC021_STABLES|2|100
 OBJ260_DAIMLER|Daimler|daimler car motor saloon|LOC021_STABLES|0|100
-OBJ261_POLICE_CAR|Police car|police car saloon|LOC017_DRIVE|0|100
-OBJ262_FOOTPRINTS_SH|Footprints|footprints bootprints shoeprints prints|LOC019_SUMMER_HOUSE|0|100
-OBJ263_STONE|Small stone|stone rock|LOC007_COLONELS_STUDY|1|1
-OBJ264_FOOTPRINTS_OH|Footprints|footprints bootprints shoeprints prints|LOC004_OUTHOUSES|0|100
-OBJ265_FOOTPRINTS_MZ|Footprints|footprints bootprints shoeprints prints|LOC011_MAZE|0|100
-OBJ266_PERFUME|Perfume|perfume scent bottle|LOC027_MASTER_BEDROOM|1|1
-OBJ267_GATE_ORCHARD|Gate|gate door wall|LOC002_ORCHARD|0|100
-OBJ268_GATE_TERRACE|Gate|gate door wall|LOC006_TERRACE|0|100
-OBJ269_PANTRY_CURTAIN|Curtain|curtain beds bed|LOC010_BUTLERS_PANTRY|0|100
+OBJ261_POLICE_CAR|police car|police car saloon|LOC017_DRIVE|0|100
+OBJ262_FOOTPRINTS_SH|footprints|footprints bootprints shoeprints prints|LOC019_SUMMER_HOUSE|0|100
+OBJ263_STONE|small stone|stone rock|LOC007_COLONELS_STUDY|1|1
+OBJ264_FOOTPRINTS_OH|footprints|footprints bootprints shoeprints prints|LOC004_OUTHOUSES|0|100
+OBJ265_FOOTPRINTS_MZ|footprints|footprints bootprints shoeprints prints|LOC011_MAZE|0|100
+OBJ266_PERFUME|perfume|perfume scent bottle|LOC027_MASTER_BEDROOM|1|1
+OBJ267_GATE_ORCHARD|gate|gate door wall|LOC002_ORCHARD|0|100
+OBJ268_GATE_TERRACE|gate|gate door wall|LOC006_TERRACE|0|100
+OBJ269_PANTRY_CURTAIN|curtain|curtain beds bed|LOC010_BUTLERS_PANTRY|0|100
+OBJ270_FRONT_DOOR|front door|front main entrance door|LOC008_HALL|0|100
 
 !replacements
 affair|lovers|lover|going on between
@@ -151,6 +152,7 @@ darnley|darnleys
 daughter|daughters
 die|died|dying|death|dead
 dismissal|dismissed|fired|sacked|sack|given notice
+doormat|door mat
 drinks|drink|drank|drunk|drinking
 engagement|engaged|propose|proposal
 father|fathers

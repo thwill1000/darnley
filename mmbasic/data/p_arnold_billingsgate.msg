@@ -23,7 +23,7 @@ knife
 myself with, sir."
 
 cigarette cigar cheroot smoking smoked smokes
-"I don't smoke. Colonel Darnley smoked cigars."
+"I don't smoke. Colonel Darnley smoked cheroots - Burmah ones, sir."
 
 revolver
 !requires x_revolver x_gunrack
@@ -74,11 +74,12 @@ accept it."
 pond. I understand one is missing, as Mr. Mellors informed me."
 
 gramophone | (record/records)
-"There is a gramophone in the morning room."
+"The morning room has a gramophone, sir. I have not had occasion to
+attend it."
 
 piano
-"There are two pianos, one in the music room and the other in the
-morning room."
+"Two, sir: one in the music room and one in the morning room. I have
+no particular knowledge of either."
 
 chopin
 "I heard no music last night, sir. I was in the kitchen and then my
@@ -154,13 +155,17 @@ his consent to Miss Darnley's marriage yesterday afternoon."
 "The master was a very honest, decent gentleman, and extremely good to his family."
 
 +sarah -affair opinion
-"I don't believe it is proper to speak of the family."
+"Mrs. Darnley has been mistress of this house for two years, sir, and has
+never been other than civil to the staff. I do not think it proper to say
+more of the family."
 
 +millicent opinion
-"I don't believe it is proper to speak of the family."
+"Miss Millicent has had a mind of her own since she left the schoolroom,
+sir. I do not think it proper to say more of the family."
 
 +arthur opinion
-"I scarcely know the gentleman."
+"I scarcely know the gentleman, sir. He has always been civil to the
+staff, and I have no complaint of him."
 
 +redvers opinion
 "Sir Redvers has been a friend of the Colonel's for many years, sir, though he
@@ -174,13 +179,17 @@ It is my place to see the household run smoothly and to be of
 service to the family, in their hour of need as in any other."
 
 +(goodbody/cook) opinion
-"A fine woman. Honest as the day is long."
+"A fine woman, sir. Mrs. Goodbody has kept the kitchen five years and
+never sent up a poor dinner. Honest as the day is long."
 
 +(bagsby/maid) opinion
-"A decent-enough girl. A little lazy."
+"A decent-enough girl, sir, though a little lazy and inclined to flutter
+if spoken to sharply."
 
 +(mellors/gamekeeper) opinion
-"He's the gamekeeper. He seems honest enough."
+"He keeps to the grounds and the cottage, sir, and I have no complaint of
+his work. He seems honest enough, though he is not a man who is easy to
+know."
 
 +(cat/chester/ginger) opinion
 "That would be Chester, sir - the Colonel's cat. He keeps mostly to the
@@ -217,10 +226,8 @@ at this time of year, I shouldn't wonder. Not a place I have call to
 visit myself."
 
 pipe
-"That would be Sir Redvers' pipe, sir. He mentioned he'd left it in
-his room - though of course his room is the servants' quarters for
-the duration, which perhaps explains why it turned up on the
-washstand there."
+"That would be Sir Redvers' pipe, sir. He has been put in the servants'
+quarters for the duration, and he mentioned having left it in his room."
 
 bookshelf books
 "Those are my own books, sir. A modest collection, but I've had them
@@ -234,7 +241,7 @@ photographs of family, I believe. I shouldn't think there's anything
 in them to concern you, but you're welcome to ask her yourself."
 
 +(cheroot/cigar) +pond
-"As far as I'm aware only the Colonel smoked cheroots. But he was a
+"As far as I've seen, sir, only the Colonel smoked cheroots. But he was a
 most particular man and would never throw a butt into the pond."
 
 +suit servant
@@ -325,7 +332,7 @@ said the keyhole was blocked by a key on the inside, so mine would have
 been no use. As far as the study is concerned the Colonel kept the keys
 on his person and I keep mine on me. I slept in the same room as
 Mrs. Goodbody and young Norah, so no-one could have taken them without
-waking one of us. We left through the hall door and I walked round to the
+waking one of us. We left through the front door and I walked round to the
 french windows; Mr. Coniston ran and was there a couple of seconds before me.
 He threw a stone through the window and I put my hand through the hole and
 threw the latch; the window had definitely been
