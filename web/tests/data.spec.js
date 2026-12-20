@@ -49,7 +49,7 @@ describe('parseLocations()', () => {
     const locations = parseLocations(adventText);
     expect(locations[0]).toEqual({
       id: 'LOC001_BATHROOM',
-      name: 'Bathroom',
+      name: 'bathroom',
       pattern: 'bathroom',
       exits: ['LOC025_LANDING'],
     });
@@ -60,7 +60,7 @@ describe('parseLocations()', () => {
     const hall = locations.find((loc) => loc.id === 'LOC008_HALL');
     expect(hall).toEqual({
       id: 'LOC008_HALL',
-      name: 'Hall',
+      name: 'hall',
       pattern: 'hall',
       exits: [
         'LOC014_DINING_ROOM',
@@ -77,7 +77,7 @@ describe('parseLocations()', () => {
     const locations = parseLocations(adventText);
     expect(locations.at(-1)).toEqual({
       id: 'LOC030_WEST_GUEST_ROOM',
-      name: 'West guest room',
+      name: 'west guest room',
       pattern: 'west guest',
       exits: ['LOC025_LANDING'],
     });

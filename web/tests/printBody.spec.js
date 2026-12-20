@@ -66,6 +66,6 @@ describe('printBody() against real message data', () => {
   it('a plain, unformatted entry (LOC001_BATHROOM) yields plain-only segments joined across its wrapped source lines', () => {
     const [entry] = messages.get('LOC001_BATHROOM');
     const html = printBody(entry.body);
-    expect(html).toContain('Upstairs landing');
+    expect(html).toContain('upstairs landing');
   });
 });

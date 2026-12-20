@@ -135,7 +135,7 @@ Sub describe_loc()
   If show_gfx% Then con.clear()
 
   con.foreground("green")
-  con.println(sanitize_name$(Field$(rooms$(r), 2, "|")))
+  con.println(sanitize_name$(Field$(rooms$(r), 2, "|"), 1))
   con.foreground("reset")
 
   Const loc_tag$ = Field$(rooms$(r), 1, "|")
@@ -413,7 +413,7 @@ Function find_person_in_room%(loc%)
 End Function
 
 ' Sanitizes name fields to remove anything after # and trim any whitespace.
-Function sanitize_name$(name$)
+Function sanitize_name$(name$, ucase_first%)
   Local p% = InStr(name$, "#")
   If p% > 1 Then
     sanitize_name$ = Left$(name$, p% - 1)
@@ -421,6 +421,7 @@ Function sanitize_name$(name$)
     sanitize_name$ = name$
   EndIf
   sanitize_name$ = str.trim$(sanitize_name$)
+  If ucase_first% Then sanitize_name$ = UCase$(Left$(sanitize_name$, 1)) + Mid$(sanitize_name$, 2)
 End Function
 
 ' Scans filename$ for the response whose pattern best matches

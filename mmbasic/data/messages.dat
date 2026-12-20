@@ -3,30 +3,30 @@ The bathroom contains an enamelled cast iron bath with claw feet
 and a toilet bearing a brass tablet calling it 'The Imperial Avenger'.
 A marble-topped washstand stands beside a pedestal washbowl to complete
 the ensemble. A heavy mahogany door leads back out to the
-[[green:Upstairs landing]].
+[[green:upstairs landing]].
 
 LOC002_ORCHARD
 Bare apple trees stand in rows across the frozen orchard ground,
 branches black against a white sky. The high park wall runs along the north
 boundary, and an inner wall to the south divides the orchard from the terrace.
-A path to the east leads to the [[green:Kitchen garden]]. In the inner wall a
-weathered [[green:gate]] leads through to the [[green:Paved terrace]].
+A path to the east leads to the [[green:kitchen garden]]. In the inner wall a
+weathered [[green:gate]] leads through to the [[green:paved terrace]].
 
 LOC003_KITCHEN_GARDEN
 The kitchen garden lies frozen and barren under snow. [[green:Footprints]]
-criss-cross the frozen beds. The [[green:Orchard]] spreads to the north
-and west, the [[green:Outhouses]] to the east, and the [[green:Kitchen]] door
+criss-cross the frozen beds. The [[green:orchard]] spreads to the north
+and west, the [[green:outhouses]] to the east, and the [[green:kitchen]] door
 to the south.
 
 LOC004_OUTHOUSES
 A cluster of outbuildings occupies this corner: a laundry, a
 coal store, and a timber pigeon-coop. The smell of coal smoke and damp
 brick hangs in the air. [[green:Footprints]] cross the snow between the
-buildings without settling into any clear pattern. The [[green:Kitchen garden]]
-lies west, the [[green:Maze]] to the south.
+buildings without settling into any clear pattern. The [[green:kitchen garden]]
+lies west, the [[green:maze]] to the south.
 
 LOC005_ORNAMENTAL_POND
-At the western end of a [[green:Paved terrace]] stands an ornamental
+At the western end of a [[green:paved terrace]] stands an ornamental
 [[green:pond]], its surface frozen and hard. Four stone pedestals stand around
 it. Three still hold [[green:marble statues]] - the Four Seasons - but the
 fourth is empty.
@@ -35,10 +35,10 @@ back.
 
 LOC006_TERRACE
 A paved terrace extends from the house westward toward an
-[[green:Ornamental pond]]. The snow shows a profusion of [[green:footprints]] -
+[[green:ornamental pond]]. The snow shows a profusion of [[green:footprints]] -
 many feet have crossed here. To the north, beyond a shut [[green:gate]] in a
-high stone wall, lies the [[green:Orchard]], east a [[green:french window]] into
-the [[green:Colonel's study]], and south the [[green:Tennis court]].
+high stone wall, lies the [[green:orchard]], east a [[green:french window]] into
+the [[green:Colonel's study]], and south the [[green:tennis court]].
 
 LOC007_COLONELS_STUDY
 The body of [[green:Colonel Darnley]] lies upon an Afghan rug, a
@@ -53,7 +53,7 @@ beyond the window, while [[green:doors]] lead to the [[green:hall]] and the
 
 LOC008_HALL
 A heavy oak [[green:front door]] stands at one end of
-the hall, opening onto the [[green:Main drive]], a [[green:doormat]] at its
+the hall, opening onto the [[green:main drive]], a [[green:doormat]] at its
 foot, damp with recent use. The marble floor extends the length of the
 room, reflecting what little winter light finds its way through the fanlight
 above the door. The walls carry swords and Civil War pikes, and two suits
@@ -62,9 +62,9 @@ glass [[green:display case]] mounted on the wall holds a collection of flints
 and pottery shards.@
 @
 Interior doors lead to the
-[[green:Dining room]], [[green:Music room]], [[green:Colonel's study]] and
-[[green:Lounge]]. Alternatively the staircase climbs to the
-[[green:Upstairs landing]]. A door that would otherwise lead through to the
+[[green:dining room]], [[green:music room]], [[green:Colonel's study]] and
+[[green:lounge]]. Alternatively the staircase climbs to the
+[[green:upstairs landing]]. A door that would otherwise lead through to the
 kitchen passage stands blocked by [[green:stacked furniture]].
 
 LOC009_KITCHEN
@@ -80,79 +80,79 @@ A small sitting room featuring a bed tucked behind a [[green:curtain]] - apparen
 butler's private quarters, though at the moment two additional makeshift beds
 have been squeezed in. A small [[green:bookshelf]] holds various volumes.
 [[green:Arnold Billingsgate]] tends to his duties. Doors lead to the
-[[green:Kitchen]] and [[green:Dining room]].
+[[green:kitchen]] and [[green:dining room]].
 
 LOC011_MAZE
 Chest-height box hedges form the walls of this modest maze. They are
 dark and winter-dense, with a thin crust of snow along each flat top.
 The paths between them are scuffed and disturbed, though some
-[[green:footprints]] can still be made out. The [[green:Outhouses]] lie to the
-north, whilst the [[green:Avenue of statues]] leads west across the front of
+[[green:footprints]] can still be made out. The [[green:outhouses]] lie to the
+north, whilst the [[green:avenue of statues]] leads west across the front of
 the house.
 
 LOC012_TENNIS_COURT
 A snow-covered tennis court lies beside a gravel path that runs clockwise
 around the house, with a bed of withered flowers on the far side.
 [[green:Footprints]] are visible in the snow. The front of the house and
-[[green:Main drive]] lie east, the [[green:Summer house]] south-west, and a
-[[green:Paved terrace]] north.
+[[green:main drive]] lie east, the [[green:summer house]] south-west, and a
+[[green:paved terrace]] north.
 
 LOC013_LOUNGE
 A three-piece suite sits upon a Chinese carpet, with magazines and novels
 scattered nearby. Recent family portraits hang on the walls, and a carved
 marble fireplace holds the ash and embers of a recent fire.
-[[green:Millicent Darnley]] sits here. Doors lead to the [[green:Hall]]
+[[green:Millicent Darnley]] sits here. Doors lead to the [[green:hall]]
 and the [[green:Colonel's study]].
 
 LOC014_DINING_ROOM
 A fine oak table with William and Mary chairs fills the centre. A glass case
 holds Delft pottery; a sideboard holds a silver wine cooler and Sevres urns.
 The fireplace is of carved marble and the walls hold various Italian landscapes.
-Doors lead to the [[green:Hall]], [[green:Butler's pantry]], [[green:Music room]]
-and [[green:Billiard room]].
+Doors lead to the [[green:hall]], [[green:butler's pantry]], [[green:music room]]
+and [[green:billiard room]].
 
 LOC015_MUSIC_ROOM
 A [[green:piano]] occupies the centre with a [[green:brass ashtray]] on top.
 Several chairs, a music stand, and a large harp complete the room.
-[[green:Arthur Coniston]] lingers here. Doors lead to the [[green:Hall]],
-[[green:Dining room]] and [[green:Billiard room]].
+[[green:Arthur Coniston]] lingers here. Doors lead to the [[green:hall]],
+[[green:dining room]] and [[green:billiard room]].
 
 LOC016_BILLIARD_ROOM
 A full-size billiard table commands the centre. A board on the wall records a
 recent game. Shelves hold magazines and novels by Conan Doyle and Buchan. Three
 [[green:port glasses]] and an [[green:ashtray]] rest atop the bookcase.
 [[green:Sir Redvers Slingsby]] stands here. Doors lead to the
-[[green:Dining room]] and [[green:Music room]].
+[[green:dining room]] and [[green:music room]].
 
 LOC017_DRIVE
 From wrought-iron gates, the drive sweeps northward toward a small red-brick
 Georgian manor, its weathered facade and plain symmetrical proportions speaking
 of an earlier, more restrained age. Stone lions flank the steps that climb to
-the [[green:Hall]] door. A [[green:police constable]] stands watchfully by one
+the [[green:hall]] door. A [[green:police constable]] stands watchfully by one
 of the gate-piers, whilst a black [[green:police car]] is parked on the
 drive close to the house. The snow reveals a confused tangle of
 [[green:footprints]] criss-crossing in all directions.@
 @
-To the west of the house, a gravel path leads past the [[green:Tennis court]],
-with the snowy [[green:West lawn]] spreading out in front. To the east, an
-[[green:Avenue of statues]] runs along the front of the house, and a yard gate
-opens onto the [[green:Stables]].
+To the west of the house, a gravel path leads past the [[green:tennis court]],
+with the snowy [[green:west lawn]] spreading out in front. To the east, an
+[[green:avenue of statues]] runs along the front of the house, and a yard gate
+opens onto the [[green:stables]].
 
 LOC018_AVENUE_OF_STATUES
 A gravel path runs east-west across the front of the house, flanked by an
 avenue of statues. [[green:Footprints]] mark the snow-covered gravel. The
-[[green:Main drive]] lies to the west, a box-hedge [[green:Maze]] to the east,
-and the [[green:Gamekeeper's cottage]] to the south-east.
+[[green:main drive]] lies to the west, a box-hedge [[green:maze]] to the east,
+and the [[green:gamekeeper's cottage]] to the south-east.
 
 LOC019_SUMMER_HOUSE
 A wooden summer house stands on a patch of lawn. [[green:Footprints]] lead
 to and from the entrance. Inside are croquet mallets and hoops, several
 [[green:cigarette ends]], and a [[green:handkerchief]]. Exits lead to the
-[[green:Tennis court]] and [[green:West lawn]].
+[[green:tennis court]] and [[green:west lawn]].
 
 LOC020_WEST_LAWN
-A broad lawn stretches between the [[green:Main drive]] and the
-[[green:Summer house]], planted with young copper beeches, their bare winter
+A broad lawn stretches between the [[green:main drive]] and the
+[[green:summer house]], planted with young copper beeches, their bare winter
 branches fine as pen-strokes against the grey sky. The snow covering is largely
 intact but crossed by [[green:footprints]] to and from the drive and summer
 house.
@@ -167,12 +167,12 @@ covered by a tarpaulin. Tucked into a sheltered doorway, a large
 [[green:ginger cat]] sits watchfully in the straw, tracking your approach with
 unhurried interest. The yard itself is crossed by [[green:footprints]].@
 @
-The yard gate opens onto the [[green:Main drive]] to the west, and a track
-leads away to the east across the [[green:East lawn]].
+The yard gate opens onto the [[green:main drive]] to the west, and a track
+leads away to the east across the [[green:east lawn]].
 
 LOC022_EAST_LAWN
-An open lawn lies between the [[green:Stables]] and the
-[[green:Gamekeeper's cottage]]. The snow here is undisturbed at the margins but
+An open lawn lies between the [[green:stables]] and the
+[[green:gamekeeper's cottage]]. The snow here is undisturbed at the margins but
 broken by [[green:footprints]] crossing between east and west.
 A [[green:rook]] picks at something in the middle of the lawn.
 
@@ -183,21 +183,21 @@ Inside is a single plain, orderly room: game items hung by the door, two
 [[green:shotguns]] on the wall above a small cast-iron stove, an oil-cloth
 table, a neatly made bed, and a slop-stone sink. A saucer on the table
 overflows with [[green:cigarette ends]]. [[green:Ronald Mellors]] dwells here.
-Paths lead away from the cottage onto the [[green:Avenue of statues]] and
-[[green:East lawn]].
+Paths lead away from the cottage onto the [[green:avenue of statues]] and
+[[green:east lawn]].
 
 LOC024_MILLICENT_BEDROOM
 Millicent Darnley's bedroom is decorated to a young lady's taste, with a bed,
 wardrobe, dressing table, and small writing table. The surfaces overflow with
 small dog ornaments and the walls display pictures of favourite pets. Doors
-lead out to the [[green:Master bedroom]] and [[green:Upstairs landing]].
+lead out to the [[green:master bedroom]] and [[green:upstairs landing]].
 
 LOC025_LANDING
 The landing walls hold fine antlers and animal heads alongside unflattering
-portraits of the Darnley ancestors. Doors lead to the [[green:Morning room]],
-[[green:Millicent's bedroom]], [[green:West guest room]],
-[[green:Servants' quarters]] and [[green:Bathroom]], while stairs lead down
-into the [[green:Hall]].
+portraits of the Darnley ancestors. Doors lead to the [[green:morning room]],
+[[green:Millicent's bedroom]], [[green:west guest room]],
+[[green:servants' quarters]] and [[green:bathroom]], while stairs lead down
+into the [[green:hall]].
 
 LOC026_SERVANTS_QUARTERS
 A single room with two single beds, a rail for clothes behind a curtain, a
@@ -205,27 +205,27 @@ washstand and chest of drawers. On the chest rest a bundle of
 [[green:correspondence]] and framed [[green:photographs]]. A gentleman's
 [[green:country suit]] hangs among the dresses, and a [[green:pipe]] rests on
 the washstand. The maid, [[green:Norah Bagsby]], is tidying this cramped space.
-Only a door to the [[green:Upstairs landing]] provides egress.
+Only a door to the [[green:upstairs landing]] provides egress.
 
 LOC027_MASTER_BEDROOM
 Colonel and Mrs. Darnley's bedroom has panelled walls hung with sporting prints.
 A [[green:double bed]], [[green:dressing table]] with a humidor of
 [[green:cigars]], [[green:wardrobe]], and trouser press furnish the room. A
-small bathroom is attached. Doors lead to the [[green:Morning room]] and
+small bathroom is attached. Doors lead to the [[green:morning room]] and
 [[green:Millicent's bedroom]].
 
 LOC028_MORNING_ROOM
 A chintz sofa and occasional table with magazines and books furnish this room.
 A [[green:piano]] stands against one wall, whilst a [[green:gramophone]] sits on
 a table, surrounded by watercolour bird pictures. [[green:Sarah Darnley]] rests
-here. Doors lead to the [[green:Master bedroom]], [[green:East guest room]] and
-[[green:Upstairs landing]].
+here. Doors lead to the [[green:master bedroom]], [[green:east guest room]] and
+[[green:upstairs landing]].
 
 LOC029_EAST_GUEST_ROOM
 A guest room decorated in blue with wardrobe, bed, washstand, and writing-table.
 By the bed lies a pair of men's [[green:slippers]], slightly damp and mud-stained.
 On the writing table sits a pack of [[green:cigarettes]] alongside stationery
-and pens. The only door leads back into the [[green:Morning room]].
+and pens. The only door leads back into the [[green:morning room]].
 
 LOC030_WEST_GUEST_ROOM
 This room is being redecorated. Dust sheets cover what little furniture
