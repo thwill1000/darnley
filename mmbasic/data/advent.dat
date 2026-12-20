@@ -80,7 +80,7 @@ OBJ214_WARDROBE|wardrobe|wardrobe|LOC027_MASTER_BEDROOM|0|100
 OBJ215_CIGARS|cigars|cigar humidor cheroot|LOC027_MASTER_BEDROOM|1|1
 OBJ216_DRESSING_TABLE|dressing table|dressing table|LOC027_MASTER_BEDROOM|0|100
 OBJ217_SHOES|shoes|shoes|LOC027_MASTER_BEDROOM|1|1
-OBJ219_CORRESPONDENCE|correspondence|correspondence|LOC026_SERVANTS_QUARTERS|1|1
+OBJ219_CORRESPONDENCE|correspondence|correspondence letters letter|LOC026_SERVANTS_QUARTERS|1|1
 OBJ220_PHOTOGRAPHS|photographs|photographs|LOC026_SERVANTS_QUARTERS|1|1
 OBJ221_SUIT|country suit|suit|LOC026_SERVANTS_QUARTERS|1|1
 OBJ222_NEWSPAPER|newspaper|newspaper|LOC026_SERVANTS_QUARTERS|1|1
@@ -130,9 +130,13 @@ OBJ267_GATE_ORCHARD|gate|gate door wall|LOC002_ORCHARD|0|100
 OBJ268_GATE_TERRACE|gate|gate door wall|LOC006_TERRACE|0|100
 OBJ269_PANTRY_CURTAIN|curtain|curtain beds bed|LOC010_BUTLERS_PANTRY|0|100
 OBJ270_FRONT_DOOR|front door|front main entrance door|LOC008_HALL|0|100
+OBJ271_STUDY_DOORS|doors|door doors lock locked key keys keyhole|LOC007_COLONELS_STUDY|0|100
+OBJ272_KITCHEN_DOOR|outside door|door back|LOC009_KITCHEN|0|100
+OBJ273_DUST|dust|dust floor floorboards|LOC030_WEST_GUEST_ROOM|0|100
 
 !replacements
 affair|lovers|lover|going on between
+anyone|anybody|someone|somebody
 argue|argued|argument|arguing|row|quarrel|quarrelled|quarrelling
 arthur|coniston|arthurs|conistons
 bagsby servant|bagsby|bagsbys|norah|norahs
@@ -155,6 +159,7 @@ die|died|dying|death|dead
 dismissal|dismissed|fired|sacked|sack|given notice
 doormat|door mat
 drinks|drink|drank|drunk|drinking
+enemy|enemies|threat|threats|threaten|threatened|threatening|grudge|hate|hated
 engagement|engaged|propose|proposal
 father|fathers
 gamekeeper|gamekeepers|keeper|keepers
@@ -165,6 +170,7 @@ handkerchief|handkerchiefs|hankerchief|hankerchiefs|hanky|hankys|hankies
 inheritance|inherit|inherits|inherited|heiress
 how|hows
 husband|husbands
+intruder|stranger|strangers|intruders|burglar|burglars|thief|prowler|trespasser|outsider|outsiders
 key|keys
 maid servant|housemaid|housemaids|maid|maids
 marriage|marry|married|marrying
@@ -186,6 +192,7 @@ policeman|constable|bobby|pegg
 prints|marks|tracks
 redvers|redverss|slingsby|slingsbys
 refuse|refused|refusing|refusal|reject|rejected
+arrive|arrives|arrived|arriving|arrival|turned up|turn up|turns up|showed up|show up|shows up|got here|get here|gets here
 revolver|revolvers|pistol|pistols
 sarah|sara|sarahs|saras
 see|saw|seen
@@ -194,7 +201,7 @@ shoes|shoe
 shot|shots|gunshot|gunshots
 sleep|slept|sleeping|asleep
 slippers|slipper
-smokes|smoke|smoker
+smoke|smoked|smoker|smokes|smoking
 speak|spoke|spoken|talk|talked
 suit|countrysuit|country suit
 tantalus|decanter|decanters

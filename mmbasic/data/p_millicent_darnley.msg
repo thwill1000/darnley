@@ -18,9 +18,9 @@ boots
 
 knife
 "A knife? I really couldn't say. I don't go poking about the kitchen,
-that's hardly my department."
+that's hardly my concern."
 
-cigarette cigar cheroot smoking smoked smokes
+(cigarette/cigar/cheroot/smoke)
 "I don't smoke. My father smoked cigars."
 
 revolver
@@ -132,7 +132,7 @@ words."
 Sarah would leave him for a younger man."
 
 +(sarah/mother/stepmother) -affair opinion
-"We got on well enough though it is difficult to have a stepmother
+"We got on well enough, though it is difficult to have a stepmother
 who is almost the same age. I thought she would leave Daddy some day
 as soon as she found a lover. But, of course, she would need Daddy's
 money."
@@ -204,12 +204,12 @@ tell you which are significant."
 winter and always looks rather bleak this time of year, I'm afraid."
 
 pipe
-"That'll be Sir Redvers', I should think - he's the one put up with
+"That'll be Sir Redvers', I should think - he's the one put up in
 the servants, and I seem to recall him with a pipe rather than
 cigars. Not the sort of thing I pay close attention to, but there's
 hardly anyone else it could belong to."
 
-bookshelf books
+(bookshelf/books)
 "Not mine, though I don't suppose I'd be ashamed if they were - I do like to
 read, when Daddy allows me a moment's peace for it. Those are Mr.
 Billingsgate's books, I should think, from the sound of them."
@@ -276,6 +276,10 @@ even last night."
 then in the music room with Arthur, playing duets, until about 10:30. After
 that I went up to my bedroom and stayed there."
 
++you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
+"Not since Arthur and I came in from the garden yesterday afternoon,
+before the snow started. I've been indoors ever since."
+
 (dinner/supper/coffee)
 "We all dined together. Sarah and I took coffee in the lounge afterwards,
 and the men joined us for half an hour. Nobody mentioned the engagement -
@@ -307,6 +311,11 @@ At about midnight there was a racket of people everywhere. I went
 into Sarah's room and found her undressing there, and we went out
 onto the landing and found Billingsgate knocking up Sir Redvers at
 the door of the servants' quarters."
+
++arrive +arrive
+"Arthur came for luncheon yesterday, by arrangement. Sir Redvers
+arrived in the afternoon, quite unannounced - he hasn't stayed here
+in years, so it was a surprise to us all."
 
 +(bang/bangs/shot/shots) (time/what/when) (hear/heard)
 "There was a noise at about 10:30 - I assumed a poacher, and rather
@@ -363,7 +372,11 @@ alone in bed at 11:30."
 bed, Inspector. I'm not sure what kind of witness you're expecting
 me to produce."
 
-+(motive/reason/would) why murder
+(suicide/suicidal/accident/accidental/accidentally) | +himself +himself +(shoot/shot/murder)
+"Daddy? Never. He was far too stubborn, and far too fond of having
+his own way. And I'm told no weapon was found beside him."
+
++(motive/reason/would) why murder anyone | +enemy +enemy
 "I can't imagine why anyone would want to. Money, I suppose, is
 usually why people do dreadful things. Daddy could be difficult
 about money."
@@ -383,6 +396,10 @@ me. But I shouldn't be surprised."
 "Daddy was thirty years older than Sarah and never quite trusted
 that she'd stay. I don't think either of them was truly happy,
 if I'm honest. But that's marriage for you, isn't it?"
+
++arthur +arthur +(money/income/rich/poor/wealthy/fortune/prospects/job/work/occupation/profession/living)
+"Arthur's circumstances are his own affair, Inspector, and mine. I
+don't care what he has, and I'd thank you not to suggest I should."
 
 +(engagement/marriage) (millicent/you) arthur when | +arthur +(colonel/father) +(yes/agree/agreed/consent/permission/blessing)
 "Late yesterday afternoon, before dinner - Arthur came straight to find me.
@@ -405,7 +422,7 @@ been in, and I don't mean to."
 understand Arthur found the study door locked and broke in by the
 window. You would have to ask him or Billingsgate."
 
-+study -drinks (locked/sealed) door
++study -drinks (locked/sealed) anyone door
 "It doesn't make sense, does it? Both doors locked, the window
 broken from outside - I heard people saying it's impossible. I
 suppose that's why they needed a proper detective."
@@ -414,6 +431,10 @@ suppose that's why they needed a proper detective."
 "I gather Arthur broke the window himself, to get the room open. Rather
 resourceful of him, though I don't suppose it was easy, breaking in to
 find - well. I wasn't there to see it."
+
+intruder | +anyone +(outside/outdoors)
+"I never saw anyone who didn't belong here, Inspector. But I was in
+bed from 10:30 - how would I know who was about?"
 
 +(front/main/entrance) +(door/doors)
 "Daddy always bolted it himself when he went up - he never trusted anyone else

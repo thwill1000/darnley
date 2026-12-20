@@ -33,7 +33,7 @@ regardless at the word.@
 @
 "Mew?"
 
-cigarette cigar cheroot smoking smoked smokes
+(cigarette/cigar/cheroot/smoke)
 The cat wrinkles his nose at a stray drift of tobacco smoke from
 somewhere and turns pointedly away.@
 @
@@ -243,7 +243,7 @@ total innocence or total guilt. It is impossible to tell.@
 @
 "Meow?"
 
-+(motive/reason/would) why murder
++(motive/reason/would) why murder anyone | +enemy +enemy
 He begins washing a paw with total, infuriating unconcern.@
 @
 "Mrrp."

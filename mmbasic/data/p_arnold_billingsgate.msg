@@ -22,7 +22,7 @@ knife
 "I don't know anything about the knife. That is not a matter I would concern
 myself with, sir."
 
-cigarette cigar cheroot smoking smoked smokes
+(cigarette/cigar/cheroot/smoke)
 "I don't smoke. Colonel Darnley smoked cheroots - Burmah ones, sir."
 
 revolver
@@ -229,7 +229,7 @@ pipe
 "That would be Sir Redvers' pipe, sir. He has been put in the servants'
 quarters for the duration, and he mentioned having left it in his room."
 
-bookshelf books
+(bookshelf/books)
 "Those are my own books, sir. A modest collection, but I've had them
 a good many years and I'm rather fond of them. I don't know that
 there's anything remarkable to be found in them, though I dare say
@@ -303,6 +303,10 @@ matters."
 Then the kitchen for my own supper and the boots, and my pantry from
 shortly after 10:30 until Mr. Coniston woke me at 11:40."
 
++you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
+"Only when Mr. Coniston and I went round to the french window, sir.
+Otherwise I was indoors all evening."
+
 (dinner/supper/coffee)
 "I waited on the family, Sir Redvers and Mr. Coniston, sir - soup,
 roast pheasant and an apple charlotte. I served port in the billiard
@@ -329,6 +333,11 @@ before me; he broke a pane with a stone, and I put my hand through
 and found the catch fastened. Inside we found the Colonel on the
 rug, shot through the chest, and his keys in the locks of both
 doors."
+
++arrive +arrive
+"Mr. Coniston arrived yesterday in time for luncheon, sir, by
+arrangement with the Colonel. Sir Redvers arrived later in the
+afternoon, by cab from the station, quite unannounced."
 
 +(bang/bangs/shot/shots) (time/what/when) (hear/heard)
 "I was disturbed by a bang at about 10:30, sir - a door slamming, I
@@ -386,7 +395,11 @@ pantry - and I could vouch for that much. Once we had all fallen
 asleep, however, I could not swear to anyone's whereabouts - my own
 included."
 
-+(motive/reason/would) why murder
+(suicide/suicidal/accident/accidental/accidentally) | +himself +himself +(shoot/shot/murder)
+"No, sir. There was no weapon beside the Colonel when Mr. Coniston
+and I went in, and he was not a man to take his own life."
+
++(motive/reason/would) why murder anyone | +enemy +enemy
 "I couldn't begin to guess, sir. The Colonel was not universally
 loved, if I am honest, but I know of no one with cause enough to
 do... this."
@@ -410,6 +423,10 @@ letter was ever delivered, only that the master intended it."
 will say the Colonel was a generous husband, whatever else might be
 said of him."
 
++arthur +arthur +(money/income/rich/poor/wealthy/fortune/prospects/job/work/occupation/profession/living)
+"I could not say, sir. That is not a matter the family would discuss
+in front of the staff."
+
 +(engagement/marriage) millicent arthur when | +arthur +colonel +(yes/agree/agreed/consent/permission/blessing)
 "The Colonel gave his consent only yesterday afternoon, as I
 understand it. Miss Millicent seemed very happy about it indeed."
@@ -431,7 +448,7 @@ keys, but he said the keyhole was blocked by the Colonel's key on the inside,
 so they would have been of no use. We went round to the french window
 instead."
 
-+study -drinks (locked/sealed) door
++study -drinks (locked/sealed) anyone door
 "I have turned it over in my mind and I confess I cannot account
 for it, sir. I keep my own keys on me, as I told you, and the
 Colonel's was on his person. I do not see how anyone could have got
@@ -442,6 +459,12 @@ in or out."
 before me, and threw a stone through the pane. I put my hand through afterwards
 to test the lock. It was locked, I can tell you that for a certainty - I felt
 the catch myself before I turned it."
+
+intruder | +anyone +(outside/outdoors)
+"Not to my knowledge, sir. The front door is left on the latch until
+the Colonel retires, and the kitchen door is never locked, so it is
+possible, but I saw no-one. A tramp was about two days ago, but Mr.
+Mellors informs me he was seen off the grounds."
 
 +(front/main/entrance) +(door/doors)
 "The front door is left on the latch until the Colonel retires, sir - he
@@ -457,7 +480,7 @@ The bolt is rusted. We have to go the long way around."
 "Unlocked, sir, by long custom. I was cleaning boots in that kitchen until 10:30
 and it was not locked then."
 
-+pantry +(through/past/pass/passed/passing/walk/walked/cross/crossed/anyone/anybody/someone/somebody)
++pantry +(through/past/pass/passed/passing/walk/walked/cross/crossed/anyone)
 "I was asleep until Mr. Coniston woke me, sir. The pantry is a narrow room with
 three of us in it, and I do not see how anyone could have crossed it without
 disturbing one of us. Mrs. Goodbody tells me the shot had her awake and she

@@ -32,7 +32,7 @@ boots
 knife
 "knife response"
 
-cigarette cigar cheroot smoking smoked smokes
+(cigarette/cigar/cheroot/smoke)
 "smoking response"
 
 revolver
@@ -199,7 +199,7 @@ perfume
 pipe
 "pipe response"
 
-bookshelf books
+(bookshelf/books)
 "bookshelf response"
 
 +(correspondence/photographs/letters) servant
@@ -244,6 +244,9 @@ daimler car motor saloon garage
 +were +you +(in/on/at) -with +(room/study/lounge/hall/kitchen/pantry/terrace/pond/garden/grounds/outside/lawn/cottage)
 "were you in room response"
 
++you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
+"outside response"
+
 (dinner/supper/coffee)
 "dinner response"
 
@@ -253,6 +256,9 @@ daimler car motor saloon garage
 # "happened" deliberately scores 2
 -dinner events yesterday murder last happened happened statement
 "events response"
+
++arrive +arrive
+"arrival response"
 
 +why +(here/visiting/visit) | +here what brings
 "why here response"
@@ -297,7 +303,10 @@ daimler car motor saloon garage
 -thanks alone (confirm/confirmed) corroborate witness anyone time
 "alibi confirm response"
 
-+(motive/reason/would) why murder
+(suicide/suicidal/accident/accidental/accidentally) | +himself +himself +(shoot/shot/murder)
+"suicide response"
+
++(motive/reason/would) why murder anyone | +enemy +enemy
 "motive response"
 
 inheritance will estate money (left/leave)
@@ -311,6 +320,9 @@ inheritance will estate money (left/leave)
 
 +(remarriage/remarry/remarrying/marriage) again
 "sarah's remarriage response"
+
++arthur +arthur +(money/income/rich/poor/wealthy/fortune/prospects/job/work/occupation/profession/living)
+"arthur money response"
 
 +(engagement/marriage) millicent arthur when
 !requires x_letter
@@ -328,11 +340,14 @@ inheritance will estate money (left/leave)
 +arthur +study (ask/asked/open/door/window/key/keys/knock/knocked/broken/find/found/go/went/when)
 "arthur study response"
 
-+study -drinks (locked/sealed) door
++study -drinks (locked/sealed) anyone door
 "locked study response"
 
 +(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard)
 "broken window response"
+
+intruder | +anyone +(outside/outdoors)
+"intruder response"
 
 +(front/main/entrance) +(door/doors)
 "front door response"
@@ -343,7 +358,7 @@ inheritance will estate money (left/leave)
 +(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)
 "kitchen door response"
 
-+pantry +(through/past/pass/passed/passing/walk/walked/cross/crossed/anyone/anybody/someone/somebody)
++pantry +(through/past/pass/passed/passing/walk/walked/cross/crossed/anyone)
 "pantry passage response"
 
 +(body/colonel) where

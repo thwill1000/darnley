@@ -15,9 +15,13 @@ const DATA_DIR = join(dirname(fileURLToPath(import.meta.url)), '..', 'data');
 const ORCHARD = 'LOC002_ORCHARD';
 const TERRACE = 'LOC006_TERRACE';
 const STUDY = 'LOC007_COLONELS_STUDY';
+const HALL = 'LOC008_HALL';
+const KITCHEN = 'LOC009_KITCHEN';
 const PANTRY = 'LOC010_BUTLERS_PANTRY';
 const COTTAGE = 'LOC023_GAMEKEEPERS_COTTAGE';
+const SERVANTS = 'LOC026_SERVANTS_QUARTERS';
 const MASTER_BEDROOM = 'LOC027_MASTER_BEDROOM';
+const WEST_GUEST = 'LOC030_WEST_GUEST_ROOM';
 
 let locations, additionalExits, objects, replacements, clues, messages;
 
@@ -110,5 +114,26 @@ describe('cottage cigarette ends', () => {
     const state = createState(locations.length);
     for (const token of result.entry.provides) state.flags.add(token);
     expect(handleNewClue(state, clues)).toContain(`1 of ${clues.length} clues`);
+  });
+});
+
+describe('doors, keys, dust and letters', () => {
+  it.each([
+    [STUDY, 'examine doors', 'OBJ271_STUDY_DOORS'],
+    [STUDY, 'examine key', 'OBJ271_STUDY_DOORS'],
+    [STUDY, 'examine locked door', 'OBJ271_STUDY_DOORS'],
+    [KITCHEN, 'examine door', 'OBJ272_KITCHEN_DOOR'],
+    [KITCHEN, 'examine back door', 'OBJ272_KITCHEN_DOOR'],
+    [WEST_GUEST, 'examine dust', 'OBJ273_DUST'],
+    [SERVANTS, 'examine letters', 'OBJ219_CORRESPONDENCE'],
+    [HALL, 'examine door', 'OBJ270_FRONT_DOOR'],
+  ])('in %s, "%s" examines %s', (room, input, id) => {
+    const result = examine(room, input);
+    expect(result.success).toBe(true);
+    expect(result.object.id).toBe(id);
+  });
+
+  it('"examine outside" in the kitchen still suggests GO', () => {
+    expect(examine(KITCHEN, 'examine outside').message).toBe('Try `GO OUTSIDE`.');
   });
 });

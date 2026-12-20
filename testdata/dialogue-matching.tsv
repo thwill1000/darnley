@@ -740,6 +740,12 @@ motive-why	template	<no flags>	why would someone murder him	exact	motive respons
 motive-want-dead	template	<no flags>	why would anyone want him dead	exact	motive response
 motive-reason	template	<no flags>	what reason would someone have	exact	motive response
 motive-what	template	<no flags>	what would be the motive	exact	motive response
+motive-enemies	template	<no flags>	Did the Colonel have any enemies?	exact	motive response
+motive-threat	template	<no flags>	Did anyone threaten the Colonel?	exact	motive response
+motive-hated	template	<no flags>	Who hated the Colonel?	exact	motive response
+motive-grudge	template	<no flags>	Did anyone bear a grudge against him?	exact	motive response
+motive-enemies-redvers	redvers	<no flags>	Did the Colonel have any enemies?	prefix	Damned if I know. Man had his share of enemies in business
+motive-enemies-goodbody	goodbody	<no flags>	Did the Colonel have any enemies?	prefix	I couldn't say, dear. Folk don't usually tell the cook
 
 Who stands to inherit?
 inheritance-short	template	<no flags>	inheritance	exact	inheritance response
@@ -1073,7 +1079,6 @@ were-you-at-1030	template	<no flags>	Where were you at 10:30?	exact	alibi respon
 were-you-with-millicent	template	<no flags>	Were you with Millicent in the music room?	exact	vouch for millicent response
 were-you-hear-bang	template	<no flags>	Did you hear a bang in the music room?	exact	bang/shot timeline response
 were-you-arthur	template	<no flags>	Was Arthur in the music room?	exact	arthur response
-were-you-outside	template	<no flags>	Were you outside?	exact	unhandled question response
 were-you-terrace-millicent	template	<no flags>	Were you on the terrace with Millicent?	exact	vouch for millicent response
 were-you-arthur-pond	template	<no flags>	Were you with Arthur at the pond?	exact	vouch for arthur response
 were-you-last-night	template	<no flags>	Where were you last night?	exact	alibi response
@@ -1097,6 +1102,24 @@ were-you-bagsby-room	bagsby	<no flags>	Were you in the music room last night?	pr
 were-you-bagsby-pond	bagsby	<no flags>	Were you at the pond?	prefix	Only the kitchen, sir
 were-you-mellors-room	mellors	<no flags>	Were you in the music room last night?	prefix	Not the house.
 were-you-mellors-lawn	mellors	<no flags>	Were you on the lawn?	prefix	Not the house.
+
+Were you outside last night?
+were-you-outside	template	<no flags>	Were you outside?	exact	outside response
+were-you-outside-go	template	<no flags>	Did you go outside last night?	exact	outside response
+were-you-outside-out	template	<no flags>	Did you go out last night?	exact	outside response
+were-you-outside-house	template	<no flags>	Did you leave the house last night?	exact	outside response
+were-you-outside-step	template	<no flags>	Did you step outside for a smoke?	exact	outside response
+were-you-outside-see	template	<no flags>	Did you see anyone outside?	exact	intruder response
+were-you-outside-find	template	<no flags>	Did you find out who did it?	exact	who did it response
+were-you-outside-arthur	arthur	<no flags>	Were you outside?	prefix	Only when Billingsgate and I went round to the french window
+were-you-outside-sarah	sarah	<no flags>	Were you outside?	prefix	No, Inspector. I was in the lounge and then the morning room
+were-you-outside-millicent	millicent	<no flags>	Were you outside?	prefix	Not since Arthur and I came in from the garden
+were-you-outside-redvers	redvers	<no flags>	Were you outside?	prefix	Outside? Only from the cab to the front door
+were-you-outside-billingsgate	billingsgate	<no flags>	Were you outside?	prefix	Only when Mr. Coniston and I went round to the french window
+were-you-outside-goodbody	goodbody	<no flags>	Were you outside?	prefix	Not a step, dear - it was far too cold.
+were-you-outside-bagsby	bagsby	<no flags>	Were you outside?	prefix	No, sir. I never went further than the kitchen
+were-you-outside-mellors	mellors	<no flags>	Were you outside?	prefix	On my rounds at 8:00, same as every night.
+were-you-outside-constable	constable	<no flags>	Were you outside?	prefix	I've been out here on the drive since I came on this morning
 
 Did you see anything suspicious?
 suspicious-did-see	template	<no flags>	did you see anything suspicious	exact	suspicious response
@@ -1298,6 +1321,73 @@ servants-sleep-arthur	arthur	<no flags>	Where did the servants sleep?	prefix	I g
 servants-sleep-millicent	millicent	<no flags>	Where did the servants sleep?	prefix	Mrs. G. and Norah usually have the servants' quarters upstairs
 servants-sleep-sarah	sarah	<no flags>	Where did the servants sleep?	prefix	Mrs. Goodbody and Norah gave up their room
 servants-sleep-mellors	mellors	<no flags>	Where did the servants sleep?	prefix	Servants' sleeping's nothing to do with me
+
+Did you see a stranger?
+intruder-stranger	template	<no flags>	Did you see a stranger?	exact	intruder response
+intruder-intruder	template	<no flags>	Could an intruder have got in?	exact	intruder response
+intruder-outside	template	<no flags>	Could someone from outside have done it?	exact	intruder response
+intruder-burglar	template	<no flags>	Was there a burglar about?	exact	intruder response
+intruder-window	template	<no flags>	Did a stranger come in through the window?	exact	intruder response
+intruder-front-door	template	<no flags>	Did a stranger come through the front door?	exact	front door response
+intruder-arthur	arthur	<no flags>	Did you see a stranger?	prefix	Can't say I saw one, old boy
+intruder-sarah	sarah	<no flags>	Did you see a stranger?	prefix	A stranger? Not that I saw, Inspector.
+intruder-millicent	millicent	<no flags>	Did you see a stranger?	prefix	I never saw anyone who didn't belong here
+intruder-redvers	redvers	<no flags>	Did you see a stranger?	prefix	Damned if I know. I saw nobody but the household
+intruder-billingsgate	billingsgate	<no flags>	Did you see a stranger?	prefix	Not to my knowledge, sir. The front door is left on the latch
+intruder-goodbody	goodbody	<no flags>	Did you see a stranger?	prefix	Only that tramp two days ago, dear
+intruder-bagsby	bagsby	<no flags>	Did you see a stranger?	prefix	Oh, sir, I hope not!
+intruder-mellors	mellors	<no flags>	Did you see a stranger?	prefix	Nobody. Snow shows every track
+intruder-constable	constable	<no flags>	Did you see a stranger?	prefix	Nobody's come through this gate
+
+Does Arthur have any money?
+arthur-money	template	<no flags>	Does Arthur have any money?	exact	arthur money response
+arthur-money-living	template	<no flags>	What does Arthur do for a living?	exact	arthur money response
+arthur-money-rich	template	<no flags>	Is Arthur rich?	exact	arthur money response
+arthur-money-job	template	<no flags>	Does Coniston have a job?	exact	arthur money response
+arthur-money-marry	template	<no flags>	Did Arthur marry Millicent for her money?	exact	arthur money response
+arthur-money-love	template	<no flags>	Did Arthur marry Millicent for love?	exact	millicent's engagement response
+arthur-money-self	arthur	<no flags>	Do you have any money?	prefix	My affairs are perfectly respectable
+arthur-money-arthur	arthur	<no flags>	Does Arthur have any money?	prefix	My affairs are perfectly respectable
+arthur-money-sarah	sarah	<no flags>	Does Arthur have any money?	prefix	I really couldn't say, Inspector. I've never been quite sure
+arthur-money-millicent	millicent	<no flags>	Does Arthur have any money?	prefix	Arthur's circumstances are his own affair
+arthur-money-redvers	redvers	<no flags>	Does Arthur have any money?	prefix	No idea. I only met the fellow last night
+arthur-money-billingsgate	billingsgate	<no flags>	Does Arthur have any money?	prefix	I could not say, sir. That is not a matter the family would
+arthur-money-goodbody	goodbody	<no flags>	Does Arthur have any money?	prefix	I couldn't tell you what he has, dear.
+arthur-money-bagsby	bagsby	<no flags>	Does Arthur have any money?	prefix	I wouldn't know, sir. Gentlemen don't tell
+arthur-money-mellors	mellors	<no flags>	Does Arthur have any money?	prefix	Never asked and don't care.
+
+Did the Colonel kill himself?
+suicide-kill	template	<no flags>	Did the Colonel kill himself?	exact	suicide response
+suicide-shoot	template	<no flags>	Did he shoot himself?	exact	suicide response
+suicide-word	template	<no flags>	Was it suicide?	exact	suicide response
+suicide-accident	template	<no flags>	Was it an accident?	exact	suicide response
+suicide-why	template	<no flags>	Why would he kill himself?	exact	suicide response
+suicide-arthur	arthur	<no flags>	Did he kill himself?	prefix	Suicide? Good Lord, no, old boy.
+suicide-sarah	sarah	<no flags>	Did he kill himself?	prefix	Sebastian? Never, Inspector.
+suicide-millicent	millicent	<no flags>	Did he kill himself?	prefix	Daddy? Never.
+suicide-redvers	redvers	<no flags>	Did he kill himself?	prefix	Nonsense, man. Darnley wasn't the type.
+suicide-billingsgate	billingsgate	<no flags>	Did he kill himself?	prefix	No, sir. There was no weapon
+suicide-goodbody	goodbody	<no flags>	Did he kill himself?	prefix	Never, dear! Mr. B. says
+suicide-bagsby	bagsby	<no flags>	Did he kill himself?	prefix	Oh, sir, no! Mr. B. says
+suicide-mellors	mellors	<no flags>	Did he kill himself?	prefix	Not him. Wasn't in his nature.
+suicide-constable	constable	<no flags>	Did he kill himself?	prefix	Couldn't say, sir, but I'm told no weapon
+
+When did Redvers arrive?
+arrive-redvers	template	<no flags>	When did Redvers arrive?	exact	arrival response
+arrive-slingsby	template	<no flags>	When did Slingsby turn up?	exact	arrival response
+arrive-arthur	template	<no flags>	When did Arthur get here?	exact	arrival response
+arrive-yesterday	template	<no flags>	Who arrived yesterday?	exact	arrival response
+arrive-you	template	<no flags>	When did you arrive?	exact	arrival response
+arrive-unexpected	template	<no flags>	Did anyone arrive unexpectedly?	exact	arrival response
+arrive-arthur-says	arthur	<no flags>	When did Redvers arrive?	prefix	I came down yesterday, in time for luncheon
+arrive-sarah	sarah	<no flags>	When did Redvers arrive?	prefix	Arthur came down yesterday for luncheon
+arrive-millicent	millicent	<no flags>	When did Redvers arrive?	prefix	Arthur came for luncheon yesterday
+arrive-redvers-says	redvers	<no flags>	When did Redvers arrive?	prefix	Yesterday afternoon, by cab from the station
+arrive-billingsgate	billingsgate	<no flags>	When did Redvers arrive?	prefix	Mr. Coniston arrived yesterday in time for luncheon
+arrive-goodbody	goodbody	<no flags>	When did Redvers arrive?	prefix	Mr. Coniston came down for luncheon yesterday
+arrive-bagsby	bagsby	<no flags>	When did Redvers arrive?	prefix	Mr. Coniston came yesterday, sir
+arrive-mellors	mellors	<no flags>	When did Redvers arrive?	prefix	The young gentleman came for luncheon yesterday.
+arrive-constable	constable	<no flags>	When did Redvers arrive?	prefix	Couldn't say, sir. I only came on this morning.
 
 I accuse you! (but don't have all the clues)
 accuse-premature-short	template	<no flags>	accuse	exact	premature accusation response

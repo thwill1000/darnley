@@ -104,7 +104,7 @@ End Sub
 
 Sub show_help(new_screen%)
   If new_screen% Then con.clear()
-  print_message_or_fail("HELP_TEXT")
+  print_message_or_fail(Choice(con.WIDTH <= 40, "HELP_TEXT_40", "HELP_TEXT"))
   If new_screen% Then
     con.println()
     con.show_more_prompt(1)
@@ -116,7 +116,7 @@ Sub show_intro(new_screen%)
   Const v$ = "v" + sys.format_version$(VERSION)
   con.println("[[green:" + advent.title$ + " (" + v$ + ")]]")
   con.println()
-  print_message_or_fail("INTRO")
+  print_message_or_fail(Choice(con.WIDTH <= 40, "INTRO_40", "INTRO"))
   If new_screen% Then
     con.println()
     con.show_more_prompt(1)

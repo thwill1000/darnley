@@ -93,6 +93,11 @@ the gate, so I couldn't say what state it's in."
 "That's yours, sir, isn't it? I came up from the village on my bicycle -
 left it propped up behind the wall, sir."
 
++you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
+"I've been out here on the drive since I came on this morning, sir,
+which is what I'm posted for. Last night I was nowhere near the
+house."
+
 (suspicious/suspiciously/unusual/strange/peculiar/ordinary/odd)
 "Nothing I could tell you, sir. I only came on duty this morning, and
 since then it's been the household and yourself, nobody else through
@@ -102,6 +107,10 @@ the gate."
 "Can't help you there, sir. I only came on duty this morning when the
 call came in - whatever happened last night, it happened before my
 time."
+
++arrive +arrive
+"Couldn't say, sir. I only came on this morning. I'm told the tall
+gentleman arrived by cab yesterday afternoon, but that's all I know."
 
 +(bang/bangs/shot/shots) (time/what/when) (hear/heard)
 "Wasn't here last night, sir, so I couldn't say. You'd want someone
@@ -116,7 +125,10 @@ who was in the house."
 +mother +millicent (natural/real/birth/die) when | +wife +(first/previous) +colonel
 "Couldn't say, sir. I don't know the family."
 
-+(motive/reason/would) why murder
+(suicide/suicidal/accident/accidental/accidentally) | +himself +himself +(shoot/shot/murder)
+"Couldn't say, sir, but I'm told no weapon was found beside him."
+
++(motive/reason/would) why murder anyone | +enemy +enemy
 "Not my place to guess at that sort of thing, sir. I just mind the
 gate."
 
@@ -129,6 +141,10 @@ guess."
 doors being locked. I only came on duty this morning, so I couldn't
 speak to it firsthand - that'd be Mr. Coniston and Mr. Billingsgate's
 account, I believe."
+
+intruder | +anyone +(outside/outdoors)
+"Nobody's come through this gate but the household and yourself, sir,
+not since I came on this morning."
 
 +(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
 "Not been round that side, sir. I've kept to the drive."

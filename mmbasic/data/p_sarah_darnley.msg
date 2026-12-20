@@ -21,7 +21,7 @@ knife
 "A knife? I'm afraid I wouldn't know anything about it. I don't
 concern myself with kitchen matters."
 
-cigarette cigar cheroot smoking smoked smokes
+(cigarette/cigar/cheroot/smoke)
 "I can't imagine why you are asking me this question. Arthur
 Coniston smokes cigarettes."
 
@@ -244,10 +244,10 @@ weeks."
 
 pipe
 "I don't smoke a pipe myself, obviously. I couldn't tell you whose it
-is - I imagine it belongs to Sir Redvers who has been put up in the servants'
+is - I imagine it belongs to Sir Redvers, who has been put up in the servants'
 quarters."
 
-bookshelf books
+(bookshelf/books)
 "I'm afraid I couldn't say. I don't spend a great deal of time in the
 servants' rooms, as you might imagine."
 
@@ -313,6 +313,10 @@ I stayed there a few minutes after the noise at 10:30, then went upstairs
 to the morning room, where I played the piano on my own until about
 11:30."
 
++you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
+"No, Inspector. I was in the lounge and then the morning room all
+evening, and I never set foot outside."
+
 (dinner/supper/coffee)
 "We all dined together. Afterwards the men took port and billiards while
 Millicent and I had coffee in the lounge. Nobody said anything about
@@ -344,6 +348,12 @@ was time for bed.@
 I was getting changed when I heard Billingsgate rush upstairs to
 wake Sir Redvers, and Millicent came into my room from hers. And the
 rest you know."
+
++arrive +arrive
+"Arthur came down yesterday for luncheon, by arrangement - he had
+something to ask Sebastian. Sir Redvers arrived unannounced in the
+afternoon, in the middle of the snow, and Sebastian asked him to
+stay."
 
 +(bang/bangs/shot/shots) (time/what/when) (hear/heard)
 "There was a loud noise while I was still downstairs - about 10:30,
@@ -400,7 +410,11 @@ bed. I don't suppose it looks too good?"
 don't suppose the piano can testify on my behalf, more's the
 pity."
 
-+(motive/reason/would) why murder
+(suicide/suicidal/accident/accidental/accidentally) | +himself +himself +(shoot/shot/murder)
+"Sebastian? Never, Inspector. He was not that kind of man, and I
+understand nothing was found beside him."
+
++(motive/reason/would) why murder anyone | +enemy +enemy
 "I've asked myself that a hundred times since last night and I
 still can't answer it. Sebastian had his difficult side, but I
 never thought anyone hated him enough for this."
@@ -427,6 +441,11 @@ whatever anyone supposes."
 haven't the smallest intention of discussing my future, Inspector -
 not while my husband isn't yet in the ground."
 
++arthur +arthur +(money/income/rich/poor/wealthy/fortune/prospects/job/work/occupation/profession/living)
+"I really couldn't say, Inspector. I've never been quite sure how
+Arthur occupies himself, only that he dresses well and is always
+charming."
+
 +(engagement/marriage) (millicent/daughter) arthur when | +arthur +colonel +(yes/agree/agreed/consent/permission/blessing)
 "Sebastian only agreed to it yesterday afternoon. Millicent was
 positively glowing when she told me. Arthur asked us not to raise it
@@ -448,7 +467,7 @@ in to look, and I don't think I could."
 Billingsgate hurry up to wake Sir Redvers. I understood afterwards that
 Arthur had found the study locked and gone round to the window."
 
-+study -drinks (locked/sealed) door
++study -drinks (locked/sealed) anyone door
 "I still can't make sense of it. Both doors locked with his own
 keys, and that broken window - it's as though no one could possibly
 have got to him. And yet someone did."
@@ -457,6 +476,11 @@ have got to him. And yet someone did."
 "I'm told Arthur broke a pane to get in, since the doors wouldn't open.
 I wasn't there myself, of course - I only heard of it afterwards, same
 as everyone else."
+
+intruder | +anyone +(outside/outdoors)
+"A stranger? Not that I saw, Inspector. I'm told some tramp came
+begging at the kitchen door two days ago, but I never laid eyes on
+him."
 
 +(front/main/entrance) +(door/doors)
 "Sebastian always bolted it himself when he went up - a habit from his army

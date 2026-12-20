@@ -117,8 +117,8 @@ describe('parseAdditionalExits()', () => {
 });
 
 describe('parseObjects()', () => {
-  it('parses exactly 75 objects (including the 11 people)', () => {
-    expect(parseObjects(adventText)).toHaveLength(75);
+  it('parses exactly 78 objects (including the 11 people)', () => {
+    expect(parseObjects(adventText)).toHaveLength(78);
   });
 
   it('parses the first object, a person', () => {
@@ -165,8 +165,8 @@ describe('parseObjects()', () => {
 });
 
 describe('parseReplacements()', () => {
-  it('parses all 85 replacement lines from the game data', () => {
-    expect(parseReplacements(adventText)).toHaveLength(85);
+  it('parses all 89 replacement lines from the game data', () => {
+    expect(parseReplacements(adventText)).toHaveLength(89);
   });
 
   it('preserves file order and keeps repeated canonicals as separate entries', () => {
@@ -185,8 +185,8 @@ argue|row|quarrel
   it('parses the 2nd replacement entry, mapping aliases back to "argue"', () => {
     const replacements = parseReplacements(adventText);
     expect(replacements[1]).toEqual({
-      canonical: 'argue',
-      aliases: ['argued', 'argument', 'arguing', 'row', 'quarrel', 'quarrelled', 'quarrelling'],
+      canonical: 'anyone',
+      aliases: ['anybody', 'someone', 'somebody'],
     });
   });
 });
@@ -233,12 +233,12 @@ describe('parseClues()', () => {
 });
 
 describe('parseMessages()', () => {
-  it('parses 135 unique tags, 138 entries total (a few tags have more than one entry)', () => {
+  it('parses 140 unique tags, 143 entries total (a few tags have more than one entry)', () => {
     const messages = parseMessages(messagesText);
-    expect(messages.size).toBe(135);
+    expect(messages.size).toBe(140);
     let totalEntries = 0;
     for (const entries of messages.values()) totalEntries += entries.length;
-    expect(totalEntries).toBe(138);
+    expect(totalEntries).toBe(143);
   });
 
   it('parses INTRO as a single entry with no directives', () => {
@@ -277,10 +277,10 @@ describe('parseMessages()', () => {
       "  [[green:Millicent Darnley]]    - the deceased's daughter",
       '  [[green:Arthur Coniston]]      - fiance of Millicent',
       '  [[green:Sir Redvers Slingsby]] - friend of the deceased',
-      '  [[green:Arnold Billingsgate]]  - butler',
-      '  [[green:Mildred Goodbody]]     - cook',
-      '  [[green:Norah Bagsby]]         - housemaid',
-      '  [[green:Ronald Mellors]]       - gamekeeper',
+      '  [[green:Arnold Billingsgate]]  - the butler',
+      '  [[green:Mildred Goodbody]]     - the cook',
+      '  [[green:Norah Bagsby]]         - the housemaid',
+      '  [[green:Ronald Mellors]]       - the gamekeeper',
       '',
       "You are free to search the house and grounds and to question the suspects. Examination of the scene and skilful interrogation will yield sufficient information to solve the mystery. And mystery it is! The body of Colonel Darnley was found in his study, the doors and window of which were all locked from the inside. The only keys were in the possession of the Colonel and his faithful butler.",
       '',

@@ -18,7 +18,7 @@ knife
 "I never go near the knives, sir, that's not my part of the kitchen.
 Mrs. G. does all the cutting and I wouldn't want to."
 
-cigarette cigar cheroot smoking smoked smokes
+(cigarette/cigar/cheroot/smoke)
 "I don't smoke. Colonel Darnley smoked cigars."
 
 revolver
@@ -199,10 +199,10 @@ it as a girl."
 
 pipe
 "That's not mine, sir - I wouldn't know what to do with a pipe. I
-expect it belongs to Sir Redvers who's ended up sleeping in our
+expect it belongs to Sir Redvers, who's ended up sleeping in our
 room, on account of there not being anywhere else to put him."
 
-bookshelf books
+(bookshelf/books)
 "Those are Mr. Billingsgate's books, sir. He's ever so proud of them,
 though I couldn't tell you what's in most of them - I've never had
 call to look."
@@ -269,6 +269,10 @@ I haven't done the room yet this morning."
 Then Mr. B.'s pantry for bed. I don't go in the other rooms of an evening,
 honest I don't."
 
++you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
+"No, sir. I never went further than the kitchen and the lounge all
+evening, honest I didn't."
+
 (dinner/supper/coffee)
 "I helped Mrs. Goodbody with dinner, sir - there was pheasant, and an
 apple charlotte after - and served the ladies' coffee in
@@ -289,6 +293,11 @@ room.@
 @
 Last thing was I woke when Mr. Coniston woke Mr. B., but I stayed
 where I was."
+
++arrive +arrive
+"Mr. Coniston came yesterday, sir, and Sir Redvers after him - ever
+so sudden, in the afternoon. I had to move my things out of the
+servants' quarters for him."
 
 +(bang/bangs/shot/shots) (time/what/when) (hear/heard)
 "Just before we went to bed there was a bang - about
@@ -341,7 +350,11 @@ and Mrs. G. in the kitchen till the bang, and then in Mr. B.'s room."
 "I s'pose Mrs. G. and Mr. B. could say the same as me, sir, but
 once we was all asleep I couldn't swear to any of us, not really."
 
-+(motive/reason/would) why murder
+(suicide/suicidal/accident/accidental/accidentally) | +himself +himself +(shoot/shot/murder)
+"Oh, sir, no! Mr. B. says there was no gun by him when they found
+him. Somebody must have done it to him."
+
++(motive/reason/would) why murder anyone | +enemy +enemy
 "I don't know, sir, I really don't. The Colonel could be sharp with
 people. Maybe someone had a grudge, but I couldn't tell you who."
 
@@ -357,6 +370,10 @@ that, honest I don't."
 -again marriage (colonel/husband) (sarah/wife) happy get jealous
 "I don't like to gossip about my betters, sir. Mrs. Sarah always
 seemed a bit lonely to me, if you want my honest opinion."
+
++arthur +arthur +(money/income/rich/poor/wealthy/fortune/prospects/job/work/occupation/profession/living)
+"I wouldn't know, sir. Gentlemen don't tell the likes of me about
+their money."
 
 +(engagement/marriage) millicent arthur when | +arthur +colonel +(yes/agree/agreed/consent/permission/blessing)
 "Miss Millicent was over the moon, sir, when the Colonel said yes
@@ -376,7 +393,7 @@ didn't see it - I was asleep till all the commotion started."
 "I only woke when Mr. Coniston came for Mr. B., sir, and I stayed where
 I was on my camp bed. I never heard what he wanted, honest I didn't."
 
-+study -drinks (locked/sealed) door
++study -drinks (locked/sealed) anyone door
 "It frightens me something dreadful, sir, thinking about it. A
 locked room and nobody able to get in or out - it doesn't seem
 natural."
@@ -385,6 +402,10 @@ natural."
 "I heard Mr. Coniston broke the window, sir, to get in when the doors
 wouldn't open. I didn't see it happen myself - I was asleep till all the
 commotion started."
+
+intruder | +anyone +(outside/outdoors)
+"Oh, sir, I hope not! I never saw nobody strange, honest I didn't. It
+frightens me even to think of it."
 
 +(front/main/entrance) +(door/doors)
 "The master bolts it himself when he goes up, sir. I never saw it last night -
@@ -397,7 +418,7 @@ I was in bed before then, honest."
 "It's never locked, sir - Mrs. G. says there's no sense, with Mr. Mellors and
 the tradesmen in and out."
 
-+pantry +(through/past/pass/passed/passing/walk/walked/cross/crossed/anyone/anybody/someone/somebody)
++pantry +(through/past/pass/passed/passing/walk/walked/cross/crossed/anyone)
 "I was asleep, sir, so I couldn't say. Mrs. G. said afterwards nobody could have
 got through without treading on one of us. Only Mr. Coniston came in, to wake
 Mr. B."

@@ -24,7 +24,7 @@ knife
 "Never seen it before in my life. What the devil would I want with a
 kitchen knife?"
 
-cigarette cigar cheroot smoking smoked smokes
+(cigarette/cigar/cheroot/smoke)
 "I smoke a pipe and the occasional Havana cigar. My pipe is in my
 room."
 
@@ -111,7 +111,7 @@ until 9:30 or so. Tidying up after is the servants' business."
 the ashtrays."
 
 key
-"Never saw a key. I left by the hall door at half past ten and
+"Never saw a key. I left by the hall door at 10:30 and
 slammed it behind me - I didn't lock it, and I'd no cause to."
 
 handkerchief
@@ -229,7 +229,7 @@ pipe
 "Yes, that's mine. Pipe and the occasional Havana, that's my habit.
 Nothing sinister in a man smoking his own pipe in his own room."
 
-bookshelf books
+(bookshelf/books)
 "Whose books? I couldn't tell you, and I can't say I've had occasion to browse
 them. Not much of a reader myself, old man - give me a good paper and I'm
 satisfied."
@@ -292,6 +292,10 @@ than nobody at all, I suppose."
 hour, then Darnley's study from 10:00 to 10:30. After that the servants'
 quarters, where I went straight to bed. What the devil is this in aid of?"
 
++you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
+"Outside? Only from the cab to the front door when I arrived, man.
+Indoors the rest of the time, and damned glad of it in that weather."
+
 (dinner/supper/coffee)
 "Dinner with the family and young Coniston. Pheasant, a trifle dry.
 Afterwards port and a game of billiards, then the ladies in the lounge
@@ -317,6 +321,11 @@ I was sleeping in the servants' quarters and went to bed straight
 away. Having had a bit to drink I slept very soundly and heard
 nothing until Billingsgate woke me at midnight to tell me about
 this terrible business."
+
++arrive +arrive
+"Yesterday afternoon, by cab from the station - and in the middle of
+a snowstorm, damn it. No warning, I'll grant you, but it was business
+that couldn't wait."
 
 +why +(here/visiting/visit) | +here what brings
 "Business. Damned inconvenient business, arriving without warning like
@@ -375,7 +384,11 @@ take you if a fellow needs an alibi!"
 alibi signed and witnessed. I was asleep, damn it, and that's the
 end of the matter."
 
-+(motive/reason/would) why murder
+(suicide/suicidal/accident/accidental/accidentally) | +himself +himself +(shoot/shot/murder)
+"Nonsense, man. Darnley wasn't the type. And I hear no weapon was
+found beside him, so that settles it."
+
++(motive/reason/would) why murder anyone | +enemy +enemy
 "Damned if I know. Man had his share of enemies in business, I
 shouldn't wonder - he gave tips that didn't always pan out, and
 some fellows take that sort of thing badly."
@@ -393,6 +406,10 @@ couldn't tell you how he'd take it."
 -again marriage (colonel/husband) (sarah/wife) happy get jealous
 "I told Darnley he was a damned fool to marry a woman half his age,
 and I'll say it again now he's gone. She never suited him."
+
++arthur +arthur +(money/income/rich/poor/wealthy/fortune/prospects/job/work/occupation/profession/living)
+"No idea. I only met the fellow last night, and I don't make a habit
+of counting other men's money."
 
 +(engagement/marriage) millicent arthur when | +arthur +colonel +(yes/agree/agreed/consent/permission/blessing)
 "News to me. I only heard of it this morning, from the servants - I gather the
@@ -412,7 +429,7 @@ Not my concern where it ended up."
 "Couldn't tell you, man. I was asleep by 11:00 and heard nothing until
 Billingsgate woke me at midnight. Ask the young pup yourself."
 
-+study -drinks (locked/sealed) door
++study -drinks (locked/sealed) anyone door
 "I left by the hall door at 10:30 and heard it slam behind me -
 I certainly didn't lock it. If it was locked afterwards, someone
 did that after I'd gone, and I couldn't tell you who or how."
@@ -421,6 +438,10 @@ did that after I'd gone, and I couldn't tell you who or how."
 "Heard the young pup smashed a pane to get in, since the doors were
 locked. Sensible enough, I suppose, under the circumstances. Wasn't
 there myself, so you'll have to ask him or the butler for the details."
+
+intruder | +anyone +(outside/outdoors)
+"Damned if I know. I saw nobody but the household, and I wasn't
+looking for anyone else."
 
 +(front/main/entrance) +(door/doors)
 "Front door? Damned if I know. The butler let me in yesterday and I never gave

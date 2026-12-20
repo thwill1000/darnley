@@ -11,8 +11,9 @@ weekend."
 name, I'm afraid."
 
 slippers
-"These are my slippers. I was wearing them when Billingsgate and I
-broke into the study."
+"Those are my slippers. I was wearing them when Billingsgate and I
+broke into the study, and when I followed the bootprints round to the
+kitchen door - hence the mud."
 
 boots
 "Boots aren't really my department, old boy."
@@ -20,7 +21,7 @@ boots
 knife
 "Haven't the foggiest - kitchen's not somewhere I go poking about."
 
-cigarette cigar cheroot smoking smoked smokes
+(cigarette/cigar/cheroot/smoke)
 "I smoke expensive cigarettes made by Fribourg & Treyer in London. I enjoy
 those, and cigars or cheroots after dinner, the same as old Darnley. I would
 never smoke cheap cigarettes."
@@ -211,10 +212,10 @@ signify anything."
 this weather, I'm afraid - can't say it's occupied my thoughts."
 
 pipe
-"Not mine, old boy - I stick to cigarettes and the odd cigar. I should
+"Not mine, old boy - I stick to cigarettes, and a cheroot after dinner. I should
 think it's Slingsby's, since he's been billeted in the servants' quarters."
 
-bookshelf books
+(bookshelf/books)
 "Couldn't tell you, old boy. Never been much of a one for books
 myself - Millicent's the reader in this business, not me."
 
@@ -279,6 +280,11 @@ from about 10:00. She went up at 10:30 and I stayed on there with a cigar
 until 11:00. After that my own room, until I came down to the lounge at
 about 11:35."
 
++you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
+"Only when Billingsgate and I went round to the french window, old
+boy, and then when I followed the bootprints on to the kitchen door,
+in my slippers, as I told you. Otherwise I was indoors all evening."
+
 (dinner/supper/coffee)
 "Dinner with the family, and Slingsby. Pheasant, and a rather good apple
 charlotte. Afterwards a little billiards with the men, then coffee with
@@ -315,6 +321,11 @@ was right. We found Darnley on the floor, shot, and the Colonel's
 keys in the locks of both the other doors. I'd noticed bootprints
 outside, so I went out and followed them round to the kitchen door,
 in my slippers."
+
++arrive +arrive
+"I came down yesterday, in time for luncheon, old boy - by
+arrangement, to ask the Colonel about Millicent. Slingsby was the one
+who turned up out of the blue, after lunch."
 
 +why +(here/visiting/visit) | +here what brings
 "I was down for the weekend to ask the old boy for Millicent's hand,
@@ -376,7 +387,12 @@ my meaning."
 definition. Can't very well produce a witness for that without
 raising rather more awkward questions than I'd care to answer."
 
-+(motive/reason/would) why murder
+(suicide/suicidal/accident/accidental/accidentally) | +himself +himself +(shoot/shot/murder)
+"Suicide? Good Lord, no, old boy. Billingsgate and I saw the room,
+and there was no weapon by him - nothing in his hand, nothing on the
+rug. A man can't shoot himself and then make the gun vanish."
+
++(motive/reason/would) why murder anyone | +enemy +enemy
 "Haven't the foggiest, old boy. Darnley wasn't an easy man, but
 plenty of people find their relatives difficult without shooting
 them. Money's always worth a look, though - isn't it always?"
@@ -395,6 +411,11 @@ surprised, mind - fellow's got a face like a wet Sunday."
 "Not really my place to say. Darnley seemed fond enough of her, in
 his gruff way, but a young wife and an old husband - well, you can
 imagine the gossip."
+
++(arthur/you/your) +(arthur/you/your) +(money/income/rich/poor/wealthy/fortune/prospects/job/work/occupation/profession/living)
+"My affairs are perfectly respectable, old boy, and I'd marry
+Millicent if she hadn't a penny to her name. I rather resent the
+question."
 
 +(engagement/marriage) millicent arthur when | +arthur +colonel +(yes/agree/agreed/consent/permission/blessing)
 !requires x_letter
@@ -426,7 +447,7 @@ under the study door. Knocked, no answer, and the keyhole was blocked
 with the key on the inside. Billingsgate offered his own keys, but
 there was no point, so we went round to the french window."
 
-+study -drinks (locked/sealed) door
++study -drinks (locked/sealed) anyone door
 "Damned peculiar business. Billingsgate and I found both doors
 locked from the inside with the Colonel's own keys still in them.
 I broke the window pane myself to get us in - can't see how anyone
@@ -437,6 +458,11 @@ managed it, honestly."
 the pane myself. The doors were locked and no one was answering, so I figured
 we could slip the catch and climb through. Billingsgate put his hand in to try
 it - locked on the inside, he said."
+
+intruder | +anyone +(outside/outdoors)
+"Can't say I saw one, old boy - though those bootprints rather
+suggest somebody was about, don't they? I followed them round to
+the kitchen door myself."
 
 +(front/main/entrance) +(door/doors)
 "On the latch, I should think, old boy. Billingsgate and I went straight out by
@@ -451,7 +477,7 @@ rusted solid, she said it had been that way since the autumn."
 "Open, old boy - the bootprints led right up to it and I followed them in, in my
 slippers, as I told you."
 
-+pantry +(through/past/pass/passed/passing/walk/walked/cross/crossed/anyone/anybody/someone/somebody)
++pantry +(through/past/pass/passed/passing/walk/walked/cross/crossed/anyone)
 "I went in to wake Billingsgate, old boy. Cramped little place, three of them in
 it. Beyond that I couldn't say who else might have."
 

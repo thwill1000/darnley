@@ -18,7 +18,7 @@ knife
 brought a hare round before dinner - meant to collect it after, forgot.
 Doesn't mean I used it on anything but a hare, whatever you're thinking."
 
-cigarette cigar cheroot smoking smoked smokes
+(cigarette/cigar/cheroot/smoke)
 "I smoke cheap cigarettes. What of it? There's no law against it."
 
 revolver
@@ -185,7 +185,7 @@ pipe
 "Don't smoke a pipe. Don't know whose it is and don't much care.
 Ask up at the house."
 
-bookshelf books
+(bookshelf/books)
 "Never been past the kitchen door in the house. Couldn't tell you
 whose books they are or what's in 'em."
 
@@ -229,6 +229,10 @@ poking about other people's motors."
 "Not the house. I was in my cottage from 8:00 and in bed by 10:00. Never
 go past the kitchen door up there."
 
++you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
+"On my rounds at 8:00, same as every night. After that I was in my
+cottage until morning."
+
 (dinner/supper/coffee)
 "Wasn't at the house for dinner. I was at my cottage."
 
@@ -241,6 +245,10 @@ wasn't one on my rounds at 8:00. After that I was in my cottage."
 in the new snow. I spent the
 rest of the evening at home and went to bed at 10:00. I didn't hear any strange
 noises. It wasn't the weather for poachers."
+
++arrive +arrive
+"The young gentleman came for luncheon yesterday. The tall one turned
+up in the afternoon, in a black temper, in the snow."
 
 +(bang/bangs/shot/shots) (time/what/when) (hear/heard)
 "I heard nothing of the sort. I was in my cottage alone from 8:00
@@ -296,7 +304,11 @@ house, you won't find them."
 If you're waiting for someone to vouch for me, you'll be waiting a good while
 - that's how I live, not how I killed anybody."
 
-+(motive/reason/would) why murder
+(suicide/suicidal/accident/accidental/accidentally) | +himself +himself +(shoot/shot/murder)
+"Not him. Wasn't in his nature. And I'm told there was no gun by the
+body."
+
++(motive/reason/would) why murder anyone | +enemy +enemy
 "Not my place to guess. The Colonel wasn't an easy man to work for,
 but that's true of most gentlemen. I don't see it's my business to
 speculate further."
@@ -315,6 +327,9 @@ of one bad word from a man who'd had too much port."
 "None of my business what goes on in the big house between man and
 wife. I keep to my own affairs."
 
++arthur +arthur +(money/income/rich/poor/wealthy/fortune/prospects/job/work/occupation/profession/living)
+"Never asked and don't care."
+
 +(engagement/marriage) millicent arthur when | +arthur +colonel +(yes/agree/agreed/consent/permission/blessing)
 "Didn't hear about it till it was all round the house. Don't know
 the young gentleman well enough to say more than that."
@@ -331,7 +346,7 @@ he is."
 "Nothing to do with me. I was at my cottage all night and never went
 near the study."
 
-+study -drinks (locked/sealed) door
++study -drinks (locked/sealed) anyone door
 "Nothing to do with me. I don't go near the house of an evening
 unless I'm sent for. Whatever went on with locked doors, you'll not
 get an answer from me."
@@ -339,6 +354,10 @@ get an answer from me."
 +(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard)
 "Heard something about a window getting smashed to get in. Nothing to
 do with me - I was in my cottage the whole time."
+
+intruder | +anyone +(outside/outdoors)
+"Nobody. Snow shows every track and I saw none on my rounds at 8:00.
+Only the tramp two days back, and I ran him off."
 
 +(front/main/entrance) +(door/doors)
 "Never use it. Kitchen door's the only one I use up at the house."

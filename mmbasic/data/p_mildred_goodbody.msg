@@ -24,7 +24,7 @@ knife
 before dinner and left it on the board. He's not the only one who's used it,
 mind. I skinned the hare with it myself."
 
-cigarette cigar cheroot smoking smoked smokes
+(cigarette/cigar/cheroot/smoke)
 "I don't smoke. Colonel Darnley smoked cigars."
 
 revolver
@@ -34,8 +34,8 @@ wouldn't know one end of it from the other, mind."
 
 revolver
 !requires x_revolver
-"I couldn't tell you how a gun came to be in that pond, dear. Not my
-department at all."
+"I couldn't tell you how a gun came to be in that pond, dear. None of my
+business at all."
 
 revolver
 !requires x_gunrack
@@ -215,7 +215,7 @@ pipe
 "That's not mine, dear, nor Norah's neither - a lady doesn't keep a
 pipe. I'd hazard it belongs to Sir Redvers who's been put up in our room."
 
-bookshelf books
+(bookshelf/books)
 "Those'll be Mr. B.'s books, dear, not mine. He's always been one for
 his books and his Bible. I never have the time myself, what with the
 kitchen to run."
@@ -280,6 +280,10 @@ too much to see to in the kitchen this morning."
 - and Mr. B.'s pantry once we went to bed. I don't set foot in the grand
 rooms."
 
++you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
+"Not a step, dear - it was far too cold. I was in my kitchen all
+evening and then asleep in Mr. B.'s pantry."
+
 (dinner/supper/coffee)
 "I cooked, dear, and Norah and I washed up. It was clear soup, roast
 pheasant and an apple charlotte to follow, and I had to stretch it
@@ -302,6 +306,11 @@ I was woken up by a shot at 11:20 (according to my clock); the others
 were still asleep. I didn't bother 'cos I thought it was poachers.
 A while later Mr. Coniston turned up in his dressing gown and slippers
 and woke up Mr. B., but I couldn't hear what it was about."
+
++arrive +arrive
+"Mr. Coniston came down for luncheon yesterday, dear. Sir Redvers
+turned up without a word of warning in the afternoon, and I had to
+stretch the dinner for him."
 
 +(bang/bangs/shot/shots) (time/what/when) (hear/heard)
 "There was a loud bang about 10:30, dear, gave me quite a turn. Then
@@ -361,7 +370,11 @@ kitchen and then Mr. B.'s pantry - so I suppose we can vouch for each
 other up to a point. But once we were all asleep, I couldn't tell you
 who might've slipped out without the rest of us noticing."
 
-+(motive/reason/would) why murder
+(suicide/suicidal/accident/accidental/accidentally) | +himself +himself +(shoot/shot/murder)
+"Never, dear! Mr. B. says there was no gun by him when they found
+him, so somebody did it to him, plain as day."
+
++(motive/reason/would) why murder anyone | +enemy +enemy
 "I couldn't say, dear. Folk don't usually tell the cook their
 darkest secrets. The Colonel was a hard man to like, but I never heard
 of anyone threatening him."
@@ -382,6 +395,11 @@ with his position."
 what you'd call content. Still, that's their business and none of
 mine."
 
++arthur +arthur +(money/income/rich/poor/wealthy/fortune/prospects/job/work/occupation/profession/living)
+"I couldn't tell you what he has, dear. I always thought he was
+after Miss Millicent's money, but the Colonel said yes, so what do
+I know?"
+
 +(engagement/marriage) millicent arthur when | +arthur +colonel +(yes/agree/agreed/consent/permission/blessing)
 "Oh, Miss Millicent was thrilled when it was agreed yesterday. She
 came straight down to the kitchen to tell me, bless her."
@@ -400,7 +418,7 @@ study window. I wasn't there, mind. I was with young Norah in the pantry."
 while later Mr. Coniston came to wake Mr. B. in his dressing gown and
 slippers. I couldn't hear what it was about."
 
-+study -drinks (locked/sealed) door
++study -drinks (locked/sealed) anyone door
 "I don't understand it at all, dear. Locked doors, broken windows -
 sounds like something out of a novel, not something that happens in
 a respectable house."
@@ -409,6 +427,10 @@ a respectable house."
 "That'll be the study window, dear - Mr. Coniston broke it to get in,
 so I'm told, on account of the doors being locked fast. I heard all
 about it after, same as the rest of us."
+
+intruder | +anyone +(outside/outdoors)
+"Only that tramp two days ago, dear, and I sent him packing. I never
+saw anyone else, but I was never out of my kitchen."
 
 +(front/main/entrance) +(door/doors)
 "The master always bolted it himself when he went up, dear, and he never went up
@@ -422,7 +444,7 @@ Everyone has to go around the front."
 "Open, dear - the outside doors are left open all hours, I'll not have it said
 otherwise. We live in the country."
 
-+pantry +(through/past/pass/passed/passing/walk/walked/cross/crossed/anyone/anybody/someone/somebody)
++pantry +(through/past/pass/passed/passing/walk/walked/cross/crossed/anyone)
 "Nobody, dear. The shot woke me at 11:20 by my clock and I lay listening a good
 while after. With three of us sleeping in that room I'd have heard anyone
 crossing it. The only one who came in was Mr. Coniston, later on, to wake Mr. B."

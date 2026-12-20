@@ -1,61 +1,3 @@
-INTRO
-You have been summoned to Darnley Park one winter's day to
-investigate the murder of Colonel Sebastian Darnley at some time
-the previous evening.@
-@
-The suspects are:@
-@
-  [[green:Sarah Darnley]]        - the deceased's wife@
-  [[green:Millicent Darnley]]    - the deceased's daughter@
-  [[green:Arthur Coniston]]      - fiance of Millicent@
-  [[green:Sir Redvers Slingsby]] - friend of the deceased@
-  [[green:Arnold Billingsgate]]  - butler@
-  [[green:Mildred Goodbody]]     - cook@
-  [[green:Norah Bagsby]]         - housemaid@
-  [[green:Ronald Mellors]]       - gamekeeper@
-@
-You are free to search the house and grounds and to question the
-suspects. Examination of the scene and skilful interrogation will
-yield sufficient information to solve the mystery. And mystery it is!
-The body of Colonel Darnley was found in his study, the doors and
-window of which were all locked from the inside. The only keys were
-in the possession of the Colonel and his faithful butler.@
-@
-[[green:How could the sealed-room murder be committed?]]
-
-INTRO_WEB
-You have been summoned to Darnley Park one winter's day to
-investigate the murder of Colonel Sebastian Darnley at some time
-the previous evening.@
-@
-The suspects are:@
-@
-  [[green:Sarah Darnley]]@
-          - the deceased's wife@
-  [[green:Millicent Darnley]]@
-          - the deceased's daughter@
-  [[green:Arthur Coniston]]@
-          - fiance of Millicent@
-  [[green:Sir Redvers Slingsby]]@
-          - friend of the deceased@
-  [[green:Arnold Billingsgate]]@
-          - the butler@
-  [[green:Mildred Goodbody]]@
-          - the cook@
-  [[green:Norah Bagsby]]@
-          - the housemaid@
-  [[green:Ronald Mellors]]@
-          - the gamekeeper@
-@
-You are free to search the house and grounds and to question the
-suspects. Examination of the scene and skilful interrogation will
-yield sufficient information to solve the mystery. And mystery it is!
-The body of Colonel Darnley was found in his study, the doors and
-window of which were all locked from the inside. The only keys were
-in the possession of the Colonel and his faithful butler.@
-@
-[[green:How could the sealed-room murder be committed?]]
-
 LOC001_BATHROOM
 The bathroom contains an enamelled cast iron bath with claw feet
 and a toilet bearing a brass tablet calling it 'The Imperial Avenger'.
@@ -105,9 +47,9 @@ decanters stands on the
 table, and a [[green:letter]] rests upon the writing desk. Mounted on the wall
 there is a [[green:gun rack]] displaying sporting rifles and revolvers.
 A [[green:french window]] in the west wall bears a jagged hole;
-[[green:shattered glass]] litters the floor. A [[green:Paved terrace]] lies
-beyond the window, while doors lead to the [[green:Hall]] and the
-[[green:Lounge]].
+[[green:shattered glass]] litters the floor. A [[green:paved terrace]] lies
+beyond the window, while [[green:doors]] lead to the [[green:hall]] and the
+[[green:lounge]].
 
 LOC008_HALL
 A heavy oak [[green:front door]] stands at one end of
@@ -127,11 +69,11 @@ kitchen passage stands blocked by [[green:stacked furniture]].
 
 LOC009_KITCHEN
 Game birds hang from the ceiling of this kitchen. On the sink's
-draining-board lies a [[green:knife]]. By the outside door stands a
+draining-board lies a [[green:knife]]. By the [[green:outside door]] stands a
 line of [[green:boots]] and cleaning brushes. The cook,
 [[green:Mildred Goodbody]], oversees the work here. Doors lead to the
-[[green:Kitchen garden]], [[green:Butler's pantry]] and through a
-passageway to the [[green:Hall]].
+[[green:kitchen garden]], [[green:butler's pantry]] and through a
+passageway to the [[green:hall]].
 
 LOC010_BUTLERS_PANTRY
 A small sitting room featuring a bed tucked behind a [[green:curtain]] - apparently the
@@ -288,8 +230,9 @@ and pens. The only door leads back into the [[green:Morning room]].
 LOC030_WEST_GUEST_ROOM
 This room is being redecorated. Dust sheets cover what little furniture
 remains, old wallpaper hangs in strips from the walls, and a ladder leans
-beside a pasting table stacked with rolls of new paper. Dust lies thick on
-the bare floorboards. The only door leads back to the [[green:Upstairs landing]].
+beside a pasting table stacked with rolls of new paper. [[green:Dust]] lies
+thick on the bare floorboards. The only door leads back to the
+[[green:upstairs landing]].
 
 P_SARAH_DARNLEY
 Colonel Darnley's wife. Aged 27. Fair-haired and beautiful, with the kind of
@@ -307,7 +250,7 @@ who generally gets what she wants and has thought carefully about how to get it.
 Grief, if she feels it, is kept well in hand.
 
 P_ARTHUR_CONISTON
-Millicent Darnley's fiance. Aged 25. Average height, very good looking, and
+Millicent Darnley's fiance. Aged 25. Average height, very good-looking, and
 thoroughly aware of both facts. He dresses fashionably and wears black patent
 shoes that seem faintly incongruous in a house where a murder has just occurred.
 His manner is open and friendly in the way that practised charm always is - easy
@@ -753,7 +696,24 @@ foot down.
 
 OBJ270_FRONT_DOOR
 A heavy oak door with polished brass fittings, closed but not locked. The bolt
-at the top has been drawn back, and the door opens easily onto the drive.
+at the top has been drawn back, and the door opens easily onto the
+[[green:drive]].
+
+OBJ271_STUDY_DOORS
+Two heavy mahogany doors lead out of the study, one to the
+[[green:hall]] and one to the [[green:lounge]]. Both are unlocked now,
+but a brass key still stands in the lock of each, on the study side.
+Neither door nor lock shows any sign of forcing or tampering.
+
+OBJ272_KITCHEN_DOOR
+A plain, solid door of weathered planks, fitted with a latch and a
+heavy iron bolt. The bolt is drawn back and stiff with disuse, and the
+door is closed but not locked. It opens onto the [[green:kitchen garden]].
+
+OBJ273_DUST
+The dust lies thick and even across the bare floorboards. There are no
+recent footprints in it, no drag marks and no trails of any kind between the
+door and the walls.
 
 WHAT_REALLY_HAPPENED
 [[green:What really happened at Darnley Park?]]@
@@ -803,7 +763,9 @@ Colonel would lock himself in his study and drink, and not come up to bed.
 Sarah then slipped out of the
 house and hurried down to the summer house to meet Mellors.@
 @
-At 11:00 pm Coniston left the music room and tried the study door. Finding it
+At 11:00 pm Coniston left the music room and tried the study door. The Colonel
+had done what he always did after a quarrel and locked both door from the
+inside, leaving the keys in the locks. Finding it
 locked, he guessed the Colonel was inside drinking alone and judged the moment
 had come. Having stolen a revolver from the study earlier that day, he went
 upstairs - passing through the morning room, where the gramophone played to an
@@ -816,8 +778,7 @@ afternoon walk with Millicent that the orchard gate was rusted shut. Because the
 boots were too large for him, they left flat-footed prints in the snow. From the
 terrace, Coniston peered into the study, saw the Colonel drinking, and tapped on
 the glass. At 11:20 pm, as Darnley stood and turned toward him, Coniston fired,
-killing him
-instantly. Needing to act quickly to hide the weapon, disguise the bullet hole,
+killing him instantly. Needing to act quickly to hide the weapon
 and return the boots, Coniston hurried to the pond. Using a fallen branch, he
 broke through the thin crust of ice that had reformed where a tramp had broken
 it two days earlier, and dropped the gun in beside the statue; the cheroot he
@@ -904,56 +865,6 @@ What was the motive for the murder?
 CHEAT_TEXT
 [[cyan:You rotter - cheat mode enabled.]]
 
-HELP_TEXT
-The game accepts the following commands:@
-@
-  [[green:GO]] [[cyan:location]]@
-    - go to a visible location@
-  [[green:EXAMINE]] [[cyan:object]]@
-    - get additional detail about an object@
-  [[green:LOOK]]@
-    - redescribe current location@
-  [[green:SAY]] [[cyan:conversation topic]]@
-    - talk to a suspect, e.g.@
-      [[green:SAY what happened last night?]]@
-      [[green:SAY you are guilty!]]@
-  [[green:FONT]] [[cyan:DEFAULT]]|[[cyan:SERIF]]|[[cyan:SMALL]]@
-    - change the font@
-  [[green:HELP]]@
-    - show this text@
-  [[green:RECAP]]@
-    - show the game introduction@
-  [[green:RECORD]] [[cyan:ON]]|[[cyan:OFF]] and [[green:REPLAY]]@
-    - record or replay script of your inputs@
-  [[green:SAVE]] and [[green:RESTORE]]@
-    - save and restore game progress@
-  [[green:QUIT]]@
-    - restart or exit the game
-
-HELP_TEXT_WEB
-The game accepts the following commands:@
-@
-  [[green:GO]] [[cyan:location]]@
-          - go to a visible location@
-  [[green:EXAMINE]] [[cyan:object]]@
-          - get additional detail about an object@
-  [[green:LOOK]]@
-          - redescribe current location@
-  [[green:SAY]] [[cyan:conversation topic]]@
-          - talk to a suspect, e.g.@
-            [[green:SAY what happened last night?]]@
-            [[green:SAY you are guilty!]]@
-  [[green:HELP]]@
-          - show this text@
-  [[green:RECAP]]@
-          - show the game introduction@
-  [[green:SAVE]] and [[green:RESTORE]]@
-          - save and restore game progress@
-  [[green:DOWNLOAD]]@
-          - download a transcript of your commands@
-  [[green:RESTART]]@
-          - restart the game
-
 ACCUSE_TEXT
 There are questions you must answer to press your accusation:
 
@@ -1018,3 +929,172 @@ There are several `people` here, try:@
   [[green:SAY ]][[cyan:suspect]][[green:,]] [[cyan:conversation topic]]@
 e.g.@
   [[green:SAY policeman, tell me about the murder]]
+
+HELP_TEXT
+The game accepts the following commands:@
+@
+  [[green:GO]] [[cyan:location]]@
+    - go to a visible location@
+  [[green:EXAMINE]] [[cyan:object]]@
+    - get additional detail about an object@
+  [[green:LOOK]]@
+    - redescribe current location@
+  [[green:SAY]] [[cyan:conversation topic]]@
+    - talk to a suspect, e.g.@
+      [[green:SAY what happened last night?]]@
+      [[green:SAY you are guilty!]]@
+  [[green:FONT]] [[cyan:DEFAULT]]|[[cyan:SERIF]]|[[cyan:SMALL]]@
+    - change the font@
+  [[green:HELP]]@
+    - show this text@
+  [[green:RECAP]]@
+    - show the game introduction@
+  [[green:RECORD]] [[cyan:ON]]|[[cyan:OFF]] and [[green:REPLAY]]@
+    - record or replay script of your inputs@
+  [[green:SAVE]] and [[green:RESTORE]]@
+    - save and restore game progress@
+  [[green:QUIT]]@
+    - restart or exit the game
+
+HELP_TEXT_40
+The game accepts the following commands:@
+@
+  [[green:GO]] [[cyan:location]]@
+    - go to a visible location@
+  [[green:EXAMINE]] [[cyan:object]]@
+    - get additional detail about an@
+      object@
+  [[green:LOOK]]@
+    - redescribe current location@
+  [[green:SAY]] [[cyan:conversation topic]]@
+    - talk to a suspect, e.g.@
+      [[green:SAY what happened last night?]]@
+      [[green:SAY you are guilty!]]@
+  [[green:FONT]] [[cyan:DEFAULT]]|[[cyan:SERIF]]|[[cyan:SMALL]]@
+    - change the font@
+  [[green:HELP]]@
+    - show this text@
+  [[green:RECAP]]@
+    - show the game introduction@
+  [[green:RECORD]] [[cyan:ON]]|[[cyan:OFF]] and [[green:REPLAY]]@
+    - record or replay script of your@
+      inputs@
+  [[green:SAVE]] and [[green:RESTORE]]@
+    - save and restore game progress@
+  [[green:QUIT]]@
+    - restart or exit the game
+
+HELP_TEXT_WEB
+The game accepts the following commands:@
+@
+  [[green:GO]] [[cyan:location]]@
+          - go to a visible location@
+  [[green:EXAMINE]] [[cyan:object]]@
+          - get additional detail about an object@
+  [[green:LOOK]]@
+          - redescribe current location@
+  [[green:SAY]] [[cyan:conversation topic]]@
+          - talk to a suspect, e.g.@
+            [[green:SAY what happened last night?]]@
+            [[green:SAY you are guilty!]]@
+  [[green:HELP]]@
+          - show this text@
+  [[green:RECAP]]@
+          - show the game introduction@
+  [[green:SAVE]] and [[green:RESTORE]]@
+          - save and restore game progress@
+  [[green:DOWNLOAD]]@
+          - download a transcript of your commands@
+  [[green:RESTART]]@
+          - restart the game
+
+INTRO
+You have been summoned to Darnley Park one winter's day to
+investigate the murder of Colonel Sebastian Darnley at some time
+the previous evening.@
+@
+The suspects are:@
+@
+  [[green:Sarah Darnley]]        - the deceased's wife@
+  [[green:Millicent Darnley]]    - the deceased's daughter@
+  [[green:Arthur Coniston]]      - fiance of Millicent@
+  [[green:Sir Redvers Slingsby]] - friend of the deceased@
+  [[green:Arnold Billingsgate]]  - the butler@
+  [[green:Mildred Goodbody]]     - the cook@
+  [[green:Norah Bagsby]]         - the housemaid@
+  [[green:Ronald Mellors]]       - the gamekeeper@
+@
+You are free to search the house and grounds and to question the
+suspects. Examination of the scene and skilful interrogation will
+yield sufficient information to solve the mystery. And mystery it is!
+The body of Colonel Darnley was found in his study, the doors and
+window of which were all locked from the inside. The only keys were
+in the possession of the Colonel and his faithful butler.@
+@
+[[green:How could the sealed-room murder be committed?]]
+
+INTRO_40
+You have been summoned to Darnley Park one winter's day to
+investigate the murder of Colonel Sebastian Darnley at some time
+the previous evening.@
+@
+The suspects are:@
+@
+  [[green:Sarah Darnley]]@
+    - the deceased's wife@
+  [[green:Millicent Darnley]]@
+    - the deceased's daughter@
+  [[green:Arthur Coniston]]@
+    - fiance of Millicent@
+  [[green:Sir Redvers Slingsby]]@
+    - friend of the deceased@
+  [[green:Arnold Billingsgate]]@
+    - the butler@
+  [[green:Mildred Goodbody]]@
+    - the cook@
+  [[green:Norah Bagsby]]@
+    - the housemaid@
+  [[green:Ronald Mellors]]@
+    - the gamekeeper@
+@
+You are free to search the house and grounds and to question the
+suspects. Examination of the scene and skilful interrogation will
+yield sufficient information to solve the mystery. And mystery it is!
+The body of Colonel Darnley was found in his study, the doors and
+window of which were all locked from the inside. The only keys were
+in the possession of the Colonel and his faithful butler.@
+@
+[[green:How could the sealed-room murder be committed?]]
+
+INTRO_WEB
+You have been summoned to Darnley Park one winter's day to
+investigate the murder of Colonel Sebastian Darnley at some time
+the previous evening.@
+@
+The suspects are:@
+@
+  [[green:Sarah Darnley]]@
+          - the deceased's wife@
+  [[green:Millicent Darnley]]@
+          - the deceased's daughter@
+  [[green:Arthur Coniston]]@
+          - fiance of Millicent@
+  [[green:Sir Redvers Slingsby]]@
+          - friend of the deceased@
+  [[green:Arnold Billingsgate]]@
+          - the butler@
+  [[green:Mildred Goodbody]]@
+          - the cook@
+  [[green:Norah Bagsby]]@
+          - the housemaid@
+  [[green:Ronald Mellors]]@
+          - the gamekeeper@
+@
+You are free to search the house and grounds and to question the
+suspects. Examination of the scene and skilful interrogation will
+yield sufficient information to solve the mystery. And mystery it is!
+The body of Colonel Darnley was found in his study, the doors and
+window of which were all locked from the inside. The only keys were
+in the possession of the Colonel and his faithful butler.@
+@
+[[green:How could the sealed-room murder be committed?]]
