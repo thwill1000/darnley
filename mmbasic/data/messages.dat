@@ -359,6 +359,7 @@ OBJ209_BOOTS
 All these boots are polished clean except for a large mud-stained pair.
 
 OBJ212_FOOTPRINTS_KG
+!provides x_footprints_kg new_clue
 Flat-footed bootprints and slipper prints can be seen going to and from the
 kitchen and the outhouses.
 

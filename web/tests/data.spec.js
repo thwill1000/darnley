@@ -211,8 +211,8 @@ describe('parseQuestions()', () => {
 });
 
 describe('parseClues()', () => {
-  it('parses exactly 11 clues', () => {
-    expect(parseClues(adventText)).toHaveLength(11);
+  it('parses exactly 12 clues', () => {
+    expect(parseClues(adventText)).toHaveLength(12);
   });
 
   it('parses the clue tokens in file order', () => {
@@ -228,6 +228,7 @@ describe('parseClues()', () => {
       'x_gunrack',
       'x_stone',
       'x_cigarette_ends_gc',
+      'x_footprints_kg',
     ]);
   });
 });

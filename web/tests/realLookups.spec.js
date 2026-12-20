@@ -103,7 +103,7 @@ describe('the pantry curtain and beds', () => {
 describe('cottage cigarette ends', () => {
   it('is one of the clues', () => {
     expect(clues).toContain('x_cigarette_ends_gc');
-    expect(clues).toHaveLength(11);
+    expect(clues).toHaveLength(12);
   });
 
   it('examining them provides the flag and new_clue, and the count is announced', () => {

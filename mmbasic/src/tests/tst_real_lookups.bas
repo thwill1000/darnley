@@ -219,6 +219,6 @@ Sub test_cottage_ends_clue()
 End Sub
 
 Sub test_clue_count_and_list()
-  assert_int_equals(11, NUM_CLUES%)
+  assert_int_equals(12, NUM_CLUES%)
   assert_int_equals(1, words.find_first%(clues$(), "x_cigarette_ends_gc") <> -1)
 End Sub

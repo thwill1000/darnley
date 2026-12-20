@@ -44,6 +44,7 @@ go avenue
 go maze
 go outhouses
 go kitchen garden
+examine footprints
 go kitchen
 examine boots
 say mildred, who owns the muddy boots
