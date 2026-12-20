@@ -160,6 +160,7 @@ export class UI {
     this._scrollAnchor = null; // element that must not scroll off the top on the next readLine()
     this._promptAnchor = null; // anchor in force for the currently pending prompt
     this._promptScrollEnabled = true;
+    this._captureScrollAnchor = false;
 
     // The soft keyboard resizes the visual viewport after focus(); redo the scroll
     // after viewport-driven layout changes so it is computed against the visible
@@ -452,6 +453,7 @@ export class UI {
           const fullLine = escapeHtml(promptText + line);
           this.printHtml(`<span class="colour-yellow">${fullLine}</span>`);
         }
+        this._captureScrollAnchor = true;
         resolve(line);
       };
     });
@@ -470,6 +472,10 @@ export class UI {
 
   _append(el) {
     this.transcriptEl.appendChild(el);
+    if (this._captureScrollAnchor) {
+      this._scrollAnchor = el;
+      this._captureScrollAnchor = false;
+    }
     this._updateScrollButton();
   }
 
@@ -499,6 +505,7 @@ export class UI {
     this._scrollAnchor = null;
     this._promptAnchor = null;
     this._promptScrollEnabled = true;
+    this._captureScrollAnchor = false;
     this._updateScrollButton();
   }
 
@@ -515,10 +522,9 @@ export class UI {
       return;
     }
     const anchor = this._promptAnchor;
-    // scrollTop is clamped to the maximum, so this is "the bottom, unless that
-    // would push the anchor above the top of the view".
-    this.transcriptEl.scrollTop = anchor
-      ? Math.min(this.transcriptEl.scrollHeight, anchor.offsetTop)
+    const maxScroll = this.transcriptEl.scrollHeight - this.transcriptEl.clientHeight;
+    this.transcriptEl.scrollTop = anchor && maxScroll > anchor.offsetTop
+      ? anchor.offsetTop
       : this.transcriptEl.scrollHeight;
     this._updateScrollButton();
   }

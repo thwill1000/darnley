@@ -748,6 +748,22 @@ describe('UI scroll anchor', () => {
     expect(transcript.scrollTop).toBe(500);
   });
 
+  it('keeps the first response line visible after a submitted command', async () => {
+    const { ui, transcript, input } = makeUI();
+    const command = ui.readLine('> ');
+    input.value = 'events yesterday';
+    pressEnter(input);
+    await command;
+
+    transcript.clientHeight = 300;
+    transcript.scrollHeight = 800;
+    const response = ui.printHtml('A long response');
+    response.offsetTop = 120;
+    ui.readLine('> ');
+
+    expect(transcript.scrollTop).toBe(120);
+  });
+
   describe('UI scroll-to-bottom button', () => {
     it('offsets the controls by the measured transcript scrollbar width', () => {
       const { ui, transcript, doc } = makeUI();
