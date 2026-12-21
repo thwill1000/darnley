@@ -92,7 +92,7 @@ Sub init_darnley()
   If script$ <> "" Then nogfx% = 1
   Const data_file$ = adv.game_root$ + "data/advent.dat"
 
-  If script$ = "" Then
+  If script$ = "" And Not nogfx% Then
     Option Console Both
     If InStr(Mm.Device$, "PicoMite") Then
       If InStr(Mm.Device$, "VGA") Then
