@@ -91,6 +91,10 @@ billiards bookcase port (glass/glasses)
 and Arthur - while Sarah and I had coffee in the lounge. I never went into
 the billiard room, so I couldn't tell you whose port glasses those are."
 
++(ashtray/ashtrays) (cigar/cheroot)
+"The brass one on the piano? I never use it, Inspector - Daddy and his
+guests do. I couldn't tell you whose stub that is."
+
 key
 "Daddy kept his study keys on him always - he was fussy about it. I
 believe Billingsgate has a set of his own, but I couldn't tell you
@@ -417,7 +421,7 @@ proof, is it? Just a feeling."
 suppose it must still be lying in there somewhere. I haven't
 been in, and I don't mean to."
 
-+arthur +study (ask/asked/open/door/window/key/keys/knock/knocked/broken/find/found/go/went/when)
++arthur +study (ask/asked/open/door/window/key/knock/knocked/broken/find/found/go/went/when)
 "I was asleep until the racket started, so I couldn't say. I
 understand Arthur found the study door locked and broke in by the
 window. You would have to ask him or Billingsgate."

@@ -114,6 +114,10 @@ billiards bookcase port (glass/glasses)
 Redvers and Mr. Coniston - and withdrew a little after 9:00. I have not been
 in there since."
 
++(ashtray/ashtrays) (cigar/cheroot)
+"The ashtrays are the housemaid's department, sir. I could not say
+whose stub that is."
+
 key
 "The Colonel kept the study keys on his person, sir, and I keep mine on
 me. Last night I slept in the same room as Mrs. Goodbody and young
@@ -272,6 +276,10 @@ room and shared my pantry."
 
 +arthur +(sleep/stay/stayed/staying)
 "Mr. Coniston has the east guest room, sir."
+
++dressing +gown | +dressinggown
+"Mr. Coniston was in his dressing gown and slippers when he woke me at
+11:40, sir. I thought nothing of it at the time, given the hour."
 
 +servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
 "Mrs. Goodbody and young Norah have the servants' quarters upstairs as a rule,
@@ -441,7 +449,7 @@ are ever told, above stairs or below."
 afterwards to try the catch. Beyond that I couldn't tell you anything - I never
 saw where it came from, nor where it landed."
 
-+arthur +study (ask/asked/open/door/window/key/keys/knock/knocked/broken/find/found/go/went/when)
++arthur +study (ask/asked/open/door/window/key/knock/knocked/broken/find/found/go/went/when)
 "Mr. Coniston woke me at about 11:40, sir. He said he had come down for a smoke,
 seen a light under the study door and could get no answer. I offered to fetch my
 keys, but he said the keyhole was blocked by the Colonel's key on the inside,

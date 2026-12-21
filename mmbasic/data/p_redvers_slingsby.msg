@@ -60,11 +60,11 @@ business, not mine."
 gossip, not really my concern."
 
 gramophone | (record/records)
-"The Darnleys have a gramophone in the morning room."
+"Couldn't say, old man. Ask the family - I only arrived yesterday."
 
 piano
-"The Darnleys have two pianos, one in the music room and one in the
-morning room."
+"There was a piano in the music room when I last stayed here, years
+ago. Couldn't tell you about any others."
 
 chopin
 "Chopin? I'm no judge of music, old man, and I heard none last night.
@@ -425,7 +425,7 @@ of his, watchful sort of fellow. But that's guesswork, mind."
 "Heard the young pup used a stone on the window. Sensible enough.
 Not my concern where it ended up."
 
-+arthur +study (ask/asked/open/door/window/key/keys/knock/knocked/broken/find/found/go/went/when)
++arthur +study (ask/asked/open/door/window/key/knock/knocked/broken/find/found/go/went/when)
 "Couldn't tell you, man. I was asleep by 11:00 and heard nothing until
 Billingsgate woke me at midnight. Ask the young pup yourself."
 

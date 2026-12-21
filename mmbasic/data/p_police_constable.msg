@@ -43,8 +43,8 @@ crossing the drive since I was posted here."
 crossing the drive since I was posted here."
 
 +arthur opinion
-"Young gentleman in the dark overcoat? He's been in and out past me
-a time or two this morning, sir, nothing more I can tell you."
+"Young gentleman staying at the house, sir, so I'm told. I've not
+spoken to him - only seen him about the place since I came on."
 
 +redvers opinion
 "A tall gentleman, very put out about something, sir. Arrived by cab from

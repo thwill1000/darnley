@@ -380,8 +380,8 @@ morning room. Later she came into my room from hers while Billingsgate
 was waking Sir Redvers."
 
 +sarah -affair +(confirm/corroborate/vouch/alibi/with) you | +sarah -affair +where +was
-"Vouch for myself? I was quite alone the whole evening, Inspector, so
-I'm afraid there's no-one but me to ask."
+"Vouch for myself? Apart from a word with Millicent on the landing, I was quite 
+alone after 10:00, Inspector, so I'm afraid there's no-one but me to ask."
 
 +redvers +(confirm/corroborate/vouch/alibi/with) you | +redvers +where +was
 "I've no idea what Sir Redvers did after he left the study. I didn't
@@ -437,9 +437,9 @@ happy enough, in our own way. He was strict, and older than me. I loved him,
 whatever anyone supposes."
 
 +(remarriage/remarry/remarrying/marriage) again
-"I can't imagine why you would ask me that, today of all days. I
-haven't the smallest intention of discussing my future, Inspector -
-not while my husband isn't yet in the ground."
+"I can't imagine why you would ask me that today of all days. I haven't the
+smallest intention of discussing my future with my husband not yet in the
+ground."
 
 +arthur +arthur +(money/income/rich/poor/wealthy/fortune/prospects/job/work/occupation/profession/living)
 "I really couldn't say, Inspector. I've never been quite sure how
@@ -462,7 +462,7 @@ don't like to say more than that."
 "I'm told Arthur threw a stone through the pane. I haven't been
 in to look, and I don't think I could."
 
-+arthur +study (ask/asked/open/door/window/key/keys/knock/knocked/broken/find/found/go/went/when)
++arthur +study (ask/asked/open/door/window/key/knock/knocked/broken/find/found/go/went/when)
 "I wasn't there, Inspector. I was upstairs changing when I heard
 Billingsgate hurry up to wake Sir Redvers. I understood afterwards that
 Arthur had found the study locked and gone round to the window."

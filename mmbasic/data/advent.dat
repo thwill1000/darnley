@@ -90,7 +90,7 @@ OBJ225_FRENCH_WINDOW_TERRACE|french window|french window|LOC006_TERRACE|0|100
 OBJ226_FOOTPRINTS_TERRACE|footprints|footprints bootprints shoeprints prints|LOC006_TERRACE|0|100
 OBJ228_PORT_GLASS|port glass|port glass|LOC007_COLONELS_STUDY|1|1
 OBJ229_TANTALUS|tantalus of port|tantalus port|LOC007_COLONELS_STUDY|1|1
-OBJ230_LETTER|letter|letter|LOC007_COLONELS_STUDY|1|1
+OBJ230_LETTER|letter|letter desk|LOC007_COLONELS_STUDY|1|1
 OBJ231_GUN_RACK|gun rack|gun revolver rack cabinet|LOC007_COLONELS_STUDY|0|100
 OBJ232_FRENCH_WINDOW_STUDY|french window|french window hole|LOC007_COLONELS_STUDY|0|100
 # "glass" keyword repeated twice so "examine glass" matches here, not OBJ228_PORT_GLASS

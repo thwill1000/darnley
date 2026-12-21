@@ -21,7 +21,7 @@ outside doors are left open all hours - we live in the country."
 
 knife
 "That's Mr. Mellors' knife, for the game - he brought it round with a hare
-before dinner and left it on the board. He's not the only one who's used it,
+around 5:00 pm and left it on the board. He's not the only one who's used it,
 mind. I skinned the hare with it myself."
 
 (cigarette/cigar/cheroot/smoke)
@@ -174,8 +174,8 @@ but I've nothing to hide and no reason to mince my words now."
 on the next. I'm fond of her, mind."
 
 +(mellors/gamekeeper) opinion
-"Not a nice man. Not to be trusted. Colonel Darnley talked of giving
-him his notice; he'd already given him a warning letter."
+"Not a nice man. Not to be trusted. Mr. B. says Colonel Darnley meant
+to give him his notice, and had already written him a warning."
 
 +(cat/chester/ginger) opinion
 "Chester, you mean? Cheeky old thing - always down at my kitchen door
@@ -251,6 +251,10 @@ so me and Norah mucked in with Mr. B. in his pantry."
 
 +arthur +(sleep/stay/stayed/staying)
 "In the east guest room, dear - the blue one."
+
++dressing +gown | +dressinggown
+"Mr. Coniston, dear? Yes - he turned up at the pantry in his dressing
+gown and slippers when he came to wake Mr. B. That's all I saw of him."
 
 +servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
 "Me and Norah have the servants' quarters upstairs, dear, but Sir Redvers had it
@@ -413,7 +417,7 @@ what you will."
 "A stone, dear? So I'm told - Mr. Coniston threw it through the
 study window. I wasn't there, mind. I was with young Norah in the pantry."
 
-+arthur +study (ask/asked/open/door/window/key/keys/knock/knocked/broken/find/found/go/went/when)
++arthur +study (ask/asked/open/door/window/key/knock/knocked/broken/find/found/go/went/when)
 "I couldn't tell you, dear. A bang woke me at 11:20 by my clock, and a
 while later Mr. Coniston came to wake Mr. B. in his dressing gown and
 slippers. I couldn't hear what it was about."

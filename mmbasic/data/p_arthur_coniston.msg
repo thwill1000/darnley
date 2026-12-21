@@ -252,6 +252,11 @@ room and the west one's all dust sheets."
 +arthur +(sleep/stay/stayed/staying)
 "The east guest room, old boy. You reach it through the morning room."
 
++dressing +gown | +dressinggown
+"My dressing gown? I'd turned in and couldn't sleep, old boy - hence
+the slippers too. I came down for a cigar and never expected to end up
+out in the snow."
+
 +servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
 "I gather they doubled up in Billingsgate's pantry to make room for Slingsby,
 old boy - camp beds and a curtain, from what I saw when I went in to wake him.
@@ -420,14 +425,14 @@ question."
 +(engagement/marriage) millicent arthur when | +arthur +colonel +(yes/agree/agreed/consent/permission/blessing)
 !requires x_letter
 "I don't know what you're getting at, old boy - the Colonel gave his blessing
-yesterday afternoon, and said he'd announce it himself, which is why we said
-nothing to him. If he'd had second thoughts he'd have told me to my face, not
-put them in some half-finished letter to goodness knows whom. Slingsby, I should
-think. Well, we shall never know now."
+yesterday afternoon, in the study, and said he'd announce it himself, which is
+why we said nothing to him. If he'd had second thoughts he'd have told me to my
+face, not put them in some half-finished letter to goodness knows whom.
+Slingsby, I should think. Well, we shall never know now."
 
 +(engagement/marriage) millicent arthur when | +arthur +colonel +(yes/agree/agreed/consent/permission/blessing)
 "Happiest news of my life, old boy! The Colonel gave his blessing
-yesterday afternoon - on the understanding that he'd announce it
+yesterday afternoon, in the study - on the understanding that he'd announce it
 himself, so I asked Millicent and Sarah to say nothing to him until he
 did. Well, he won't be announcing anything now. I still can't quite
 believe my luck, or my misfortune, I suppose."
@@ -441,7 +446,7 @@ last night. But don't quote me, old boy."
 "That's the one I used, old boy - picked it up from the edge of the terrace.
 Not that big, but it did the job. Can't think it matters where it ended up."
 
-+(arthur/you) +study (ask/asked/open/door/window/key/keys/knock/knocked/broken/find/found/go/went/when)
++(arthur/you) +study (ask/asked/open/door/window/key/knock/knocked/broken/find/found/go/went/when)
 "About 11:35, old boy - I came down for a cigar and noticed a light
 under the study door. Knocked, no answer, and the keyhole was blocked
 with the key on the inside. Billingsgate offered his own keys, but

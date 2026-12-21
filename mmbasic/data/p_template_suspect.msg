@@ -223,6 +223,9 @@ stacked furniture
 +arthur +(sleep/stay/stayed/staying)
 "arthur sleeping response"
 
++dressing +gown | +dressinggown
+"dressing gown response"
+
 +servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
 "servants sleeping response"
 
@@ -337,7 +340,7 @@ inheritance will estate money (left/leave)
 +(stone/rock)
 "stone response"
 
-+arthur +study (ask/asked/open/door/window/key/keys/knock/knocked/broken/find/found/go/went/when)
++arthur +study (ask/asked/open/door/window/key/knock/knocked/broken/find/found/go/went/when)
 "arthur study response"
 
 +study -drinks (locked/sealed) anyone door

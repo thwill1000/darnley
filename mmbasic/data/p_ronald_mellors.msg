@@ -15,7 +15,7 @@ boots
 
 knife
 "That's my knife, for the game. Forgot it on the draining board after I
-brought a hare round before dinner - meant to collect it after, forgot.
+brought a hare round late afternoon - meant to collect it after, forgot.
 Doesn't mean I used it on anything but a hare, whatever you're thinking."
 
 (cigarette/cigar/cheroot/smoke)
@@ -342,7 +342,7 @@ he is."
 +(stone/rock)
 "Don't know about any stone. I was at my cottage all night."
 
-+arthur +study (ask/asked/open/door/window/key/keys/knock/knocked/broken/find/found/go/went/when)
++arthur +study (ask/asked/open/door/window/key/knock/knocked/broken/find/found/go/went/when)
 "Nothing to do with me. I was at my cottage all night and never went
 near the study."
 
@@ -367,7 +367,7 @@ Only the tramp two days back, and I ran him off."
 winter - there's not a mark in the snow against it."
 
 +(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)
-"Never locked, far as I've seen. I took a hare round before dinner and walked
+"Never locked, far as I've seen. I took a hare round late afternoon and walked
 straight in as always."
 
 +(body/colonel) where

@@ -636,7 +636,7 @@ records-template-question	template	<no flags>	Who played records in the morning 
 records-sarah	sarah	<no flags>	records	prefix	The gramophone?
 records-millicent	millicent	<no flags>	records	prefix	We have a gramophone in the morning room.
 records-arthur	arthur	<no flags>	records	prefix	When I went to bed at 11:00
-records-redvers	redvers	<no flags>	records	prefix	The Darnleys have a gramophone
+records-redvers	redvers	<no flags>	records	prefix	Couldn't say, old man.
 
 Who had drinks in the study?
 study-drinks-colonel	template	<no flags>	Did the Colonel drink?	exact	study drinks response
@@ -676,6 +676,8 @@ ashtray-cheroot-stub	template	<no flags>	Tell me about the cheroot stub in the a
 ashtray-whose	template	<no flags>	Whose is the stub in the ashtray?	exact	ashtray response
 ashtray-arthur	arthur	<no flags>	Whose is the stub in the ashtray?	prefix	The brass one in the music room?
 ashtray-redvers	redvers	<no flags>	Whose is the stub in the ashtray?	prefix	I smoke my pipe and the occasional Havana.
+ashtray-millicent	millicent	<no flags>	Whose is the stub in the ashtray?	prefix	The brass one on the piano?
+ashtray-billingsgate	billingsgate	<no flags>	Whose is the stub in the ashtray?	prefix	The ashtrays are the housemaid's department
 
 Can you corroborate Arthur's alibi?
 vouch-arthur-short	template	<no flags>	confirm arthur	exact	vouch for arthur response
@@ -980,7 +982,6 @@ master-bedroom-coverlet	template	<no flags>	What about the coverlet?	exact	maste
 master-bedroom-nightshirt	template	<no flags>	Whose nightshirt is on the pillow?	exact	master bedroom response
 master-bedroom-slept	template	<no flags>	Who slept in the bed?	exact	master bedroom response
 master-bedroom-wardrobe	template	<no flags>	wardrobe	exact	wildcard response
-master-bedroom-dressing-gown	template	<no flags>	dressing gown	exact	wildcard response
 master-bedroom-sarah	sarah	<no flags>	Tell me about the master bedroom	prefix	I don't see what my bedroom has to do with anything
 master-bedroom-sarah-husband	sarah	<no flags>	What about your husband's bedroom?	prefix	I don't see what my bedroom has to do with anything
 master-bedroom-millicent	millicent	<no flags>	Tell me about the master bedroom	prefix	I don't often go into Daddy's room,
@@ -1388,6 +1389,13 @@ arrive-goodbody	goodbody	<no flags>	When did Redvers arrive?	prefix	Mr. Coniston
 arrive-bagsby	bagsby	<no flags>	When did Redvers arrive?	prefix	Mr. Coniston came yesterday, sir
 arrive-mellors	mellors	<no flags>	When did Redvers arrive?	prefix	The young gentleman came for luncheon yesterday.
 arrive-constable	constable	<no flags>	When did Redvers arrive?	prefix	Couldn't say, sir. I only came on this morning.
+
+Was Arthur wearing a dressing gown?
+dressing-gown-alone	template	<no flags>	dressing gown	exact	dressing gown response
+dressing-gown-template	template	<no flags>	Was Arthur wearing a dressing gown?	exact	dressing gown response
+dressing-gown-goodbody	goodbody	<no flags>	Was Arthur wearing a dressing gown?	prefix	Mr. Coniston, dear?
+dressing-gown-billingsgate	billingsgate	<no flags>	Was Arthur wearing a dressing gown?	prefix	Mr. Coniston was in his dressing gown
+dressing-gown-arthur	arthur	<no flags>	Were you wearing a dressing gown?	prefix	My dressing gown?
 
 I accuse you! (but don't have all the clues)
 accuse-premature-short	template	<no flags>	accuse	exact	premature accusation response
