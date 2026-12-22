@@ -119,12 +119,11 @@ in there since."
 whose stub that is."
 
 key
-"The Colonel kept the study keys on his person, sir, and I keep mine on
+"Usually the Colonel kept the study keys on his person, sir, as I keep mine on
 me. Last night I slept in the same room as Mrs. Goodbody and young
 Norah, so nobody could have taken them without waking one of us. When
-Mr. Coniston and I went in by the window, the Colonel's own keys were in
-the locks of both doors, on the inside, which is why mine would have
-been of no use."
+Mr. Coniston and I went in by the window, the Colonel's keys were in
+the locks of both doors, on the inside, which is why mine were of no use."
 
 handkerchief
 "I don't know anything about it."
@@ -177,7 +176,7 @@ has not stayed at Darnley Park for some time. A very hot-tempered man. He
 arrived by cab from the station yesterday afternoon, quite unannounced."
 
 +(billingsgate/butler) opinion | yourself
-"I have been butler here since I was a young footman, more years
+"I have served here since I was a young footman, more years
 ago than I care to count. I hope I have always given satisfaction.
 It is my place to see the household run smoothly and to be of
 service to the family, in their hour of need as in any other."
@@ -187,7 +186,7 @@ service to the family, in their hour of need as in any other."
 never sent up a poor dinner. Honest as the day is long."
 
 +(bagsby/maid) opinion
-"A decent-enough girl, sir, though a little lazy and inclined to flutter
+"A decent enough girl, sir, though a little lazy and inclined to flutter
 if spoken to sharply."
 
 +(mellors/gamekeeper) opinion
@@ -435,6 +434,10 @@ said of him."
 +arthur +arthur +(money/income/rich/poor/wealthy/fortune/prospects/job/work/occupation/profession/living)
 "I could not say, sir. That is not a matter the family would discuss
 in front of the staff."
+
++(engagement/marriage) +(announce/mention/nobody/secret/quiet) millicent arthur dinner
+"I understood the Colonel wished to make the announcement himself, sir. It was
+not my place to anticipate him."
 
 +(engagement/marriage) millicent arthur when | +arthur +colonel +(yes/agree/agreed/consent/permission/blessing)
 "The Colonel gave his consent only yesterday afternoon, as I

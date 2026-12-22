@@ -144,7 +144,7 @@ the master since before dinner was served."
 Miss Millicent came straight down to tell me."
 
 +colonel -who opinion
-"A hard man both in his business dealings and with his family."
+"A hard man, dear, both in his business dealings and with his family."
 
 +sarah -affair opinion
 "Far too young to have married the Colonel and not very happy."
@@ -404,6 +404,10 @@ mine."
 "I couldn't tell you what he has, dear. I always thought he was
 after Miss Millicent's money, but the Colonel said yes, so what do
 I know?"
+
++(engagement/marriage) +(announce/mention/nobody/secret/quiet) millicent arthur dinner
+"Miss Millicent told me, dear, but not a word was to be said till the master
+gave it out himself. So I saved my congratulations."
 
 +(engagement/marriage) millicent arthur when | +arthur +colonel +(yes/agree/agreed/consent/permission/blessing)
 "Oh, Miss Millicent was thrilled when it was agreed yesterday. She

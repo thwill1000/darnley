@@ -118,7 +118,7 @@ him and his guests is nothing to do with me."
 "Never saw the two of them together. Not my business."
 
 +colonel -who opinion
-"Strict but fair. I've said all I'm goin' to say about him."
+"Strict but fair. I've said all I'm going to say about him."
 
 +sarah -affair opinion
 "Mrs. Darnley is a fine woman. That's all I'm saying."

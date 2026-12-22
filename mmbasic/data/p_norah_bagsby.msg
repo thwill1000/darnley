@@ -375,6 +375,9 @@ seemed a bit lonely to me, if you want my honest opinion."
 "I wouldn't know, sir. Gentlemen don't tell the likes of me about
 their money."
 
++(engagement/marriage) +(announce/mention/nobody/secret/quiet) millicent arthur dinner
+"Mrs. G. said we wasn't to let on, sir, not till the master said it himself."
+
 +(engagement/marriage) millicent arthur when | +arthur +colonel +(yes/agree/agreed/consent/permission/blessing)
 "Miss Millicent was over the moon, sir, when the Colonel said yes
 yesterday. First happy thing to happen in this house in a while, I

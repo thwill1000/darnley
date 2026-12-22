@@ -411,6 +411,10 @@ and I'll say it again now he's gone. She never suited him."
 "No idea. I only met the fellow last night, and I don't make a habit
 of counting other men's money."
 
++(engagement/marriage) +(announce/mention/nobody/secret/quiet) millicent arthur dinner
+"First I heard of any engagement was this morning, from the servants.
+Nobody breathed a word of it last night."
+
 +(engagement/marriage) millicent arthur when | +arthur +colonel +(yes/agree/agreed/consent/permission/blessing)
 "News to me. I only heard of it this morning, from the servants - I gather the
 Colonel only agreed to it yesterday. Can't say I know the young fellow well

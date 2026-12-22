@@ -55,6 +55,10 @@ him. I never heard whether he did."
 "Someone - I forget who - told me that a beggar had pushed it into
 the pond. Out of spite I suppose."
 
+schubert
+"Schubert? No, it was Chopin I heard last night, the same phrase again and
+again. I didn't hear any Schubert."
+
 gramophone | (record/records)
 "We have a gramophone in the morning room."
 
@@ -209,7 +213,7 @@ winter and always looks rather bleak this time of year, I'm afraid."
 
 pipe
 "That'll be Sir Redvers', I should think - he's the one put up in
-the servants, and I seem to recall him with a pipe rather than
+the servants' quarters, and I seem to recall him with a pipe rather than
 cigars. Not the sort of thing I pay close attention to, but there's
 hardly anyone else it could belong to."
 
@@ -404,6 +408,11 @@ if I'm honest. But that's marriage for you, isn't it?"
 +arthur +arthur +(money/income/rich/poor/wealthy/fortune/prospects/job/work/occupation/profession/living)
 "Arthur's circumstances are his own affair, Inspector, and mine. I
 don't care what he has, and I'd thank you not to suggest I should."
+
++(engagement/marriage) +(announce/mention/nobody/secret/quiet) (millicent/you/your) arthur dinner
+"Arthur said Daddy wanted to announce it himself, and would take it badly if
+anyone got in first. So I held my tongue, and kept waiting for him to stand up
+and say it."
 
 +(engagement/marriage) (millicent/you) arthur when | +arthur +(colonel/father) +(yes/agree/agreed/consent/permission/blessing)
 "Late yesterday afternoon, before dinner - Arthur came straight to find me.

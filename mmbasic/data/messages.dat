@@ -200,7 +200,7 @@ portraits of the Darnley ancestors. Doors lead to the [[green:morning room]],
 into the [[green:hall]].
 
 LOC026_SERVANTS_QUARTERS
-A single room with two single beds, a rail for clothes behind a curtain, a
+One room with two single beds, a rail for clothes behind a curtain, a
 washstand and chest of drawers. On the chest rest a bundle of
 [[green:correspondence]] and framed [[green:photographs]]. A gentleman's
 [[green:country suit]] hangs among the dresses, and a [[green:pipe]] rests on
@@ -334,7 +334,7 @@ one.
 
 OBJ205_FOOTPRINTS_POND
 Only one set of footprints can be made out in the snow: flat-footed bootprints
-coming to and from the terrace.
+going to and from the terrace.
 
 OBJ206_SLIPPERS
 The slippers are slightly damp and stained with mud. The mud appears fresh and
@@ -528,7 +528,7 @@ remains of three cigars - one Havana and two cheroots.
 OBJ243_FOOTPRINTS_DRIVE
 Flat-footed bootprints go east and west along the gravel path in front of the
 house. Slipper prints come from the house and head east and west along the path.
-Men's shoeprints come from the house and go west. Lady's shoeprints head to and
+Men's shoeprints come from the house and go west. Lady's shoeprints go to and
 from the front door and the tennis court. At the gate end of the drive hobnailed
 bootprints go between the west lawn and the stables.
 
@@ -837,11 +837,11 @@ Where did the murderer hide the gun?
 
 Q_5
 When did the murder occur (type letter)?@
- a) 10:05 - 10:35 pm@
- b) 10:35 - 11:05 pm@
- c) 11:05 - 11:35 pm@
- d) 11:35 - 12:05 am@
- e) 12:05 - 12:35 am@
+ a) 10:05 pm - 10:35 pm@
+ b) 10:35 pm - 11:05 pm@
+ c) 11:05 pm - 11:35 pm@
+ d) 11:35 pm - 12:05 am@
+ e) 12:05 am - 12:35 am@
 
 Q_6
 Which door did the murderer leave the kitchen by?
@@ -881,9 +881,9 @@ the other side is blocked with furniture from the west guest room. Go round
 through the pantry, if you don't mind."]]
 
 HALL_TO_KITCHEN
-The door that would lead through to the kitchen passage is blocked by
-the stacked furniture from the west guest room. You will have to go
-round through the dining room and the butler's pantry.
+The door that would lead through to the kitchen passage is blocked by a stack
+of furniture. You will have to go round through the dining room and the
+butler's pantry.
 
 ORCHARD_TO_TERRACE
 A weathered gate in the old stone wall leads through to the terrace, but it

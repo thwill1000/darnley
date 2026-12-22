@@ -165,8 +165,8 @@ describe('parseObjects()', () => {
 });
 
 describe('parseReplacements()', () => {
-  it('parses all 90 replacement lines from the game data', () => {
-    expect(parseReplacements(adventText)).toHaveLength(90);
+  it('parses all 93 replacement lines from the game data', () => {
+    expect(parseReplacements(adventText)).toHaveLength(93);
   });
 
   it('preserves file order and keeps repeated canonicals as separate entries', () => {
@@ -185,8 +185,8 @@ argue|row|quarrel
   it('parses the 2nd replacement entry, mapping aliases back to "argue"', () => {
     const replacements = parseReplacements(adventText);
     expect(replacements[1]).toEqual({
-      canonical: 'anyone',
-      aliases: ['anybody', 'someone', 'somebody'],
+      canonical: 'announce',
+      aliases: ['announces', 'announced', 'announcing', 'announcement'],
     });
   });
 });

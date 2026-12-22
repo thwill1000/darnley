@@ -327,6 +327,9 @@ inheritance will estate money (left/leave)
 +arthur +arthur +(money/income/rich/poor/wealthy/fortune/prospects/job/work/occupation/profession/living)
 "arthur money response"
 
++(engagement/marriage) +(announce/mention/nobody/secret/quiet) millicent arthur dinner
+"announcement response"
+
 +(engagement/marriage) millicent arthur when
 !requires x_letter
 "millicent's engagement given letter response"

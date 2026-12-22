@@ -293,7 +293,7 @@ keys-who	template	<no flags>	who had the keys to the study	exact	key response
 keys-billingsgate	template	<no flags>	did billingsgate have keys	exact	key response
 keys-lock	template	<no flags>	whose key was in the lock	exact	key response
 keys-study-locked	template	<no flags>	how was the study locked	exact	locked study response
-keys-billingsgate-answer	billingsgate	<no flags>	tell me about the keys	prefix	The Colonel kept the study keys on his person, sir
+keys-billingsgate-answer	billingsgate	<no flags>	tell me about the keys	prefix	Usually the Colonel kept the study keys on his person, sir
 keys-arthur-answer	arthur	<no flags>	tell me about the keys	prefix	Billingsgate has a set of his own
 
 Who dropped this handkerchief?
@@ -608,6 +608,7 @@ schubert-short	template	<no flags>	schubert	exact	schubert response
 schubert-sheet-music	template	<no flags>	What about the Schubert sheet music on the upstairs piano?	exact	schubert response
 schubert-on-piano	template	<no flags>	What is the schubert on the piano?	exact	schubert response
 schubert-sarah	sarah	<no flags>	What about the Schubert sheet music on the upstairs piano?	prefix	Schubert? I played Chopin, Inspector
+schubert-millicent	millicent	<no flags>	What about the Schubert?	prefix	Schubert? No, it was Chopin
 
 Who played duets on the piano?
 duets	template	<no flags>	duets	exact	wildcard response
@@ -804,6 +805,11 @@ remarry	template	<no flags>	remarry	exact	sarah's remarriage response
 remarrying	template	<no flags>	remarrying	exact	sarah's remarriage response
 marry-again	template	<no flags>	marry again	exact	sarah's remarriage response
 remarry-question	template	<no flags>	Have you considered remarrying?	exact	sarah's remarriage response
+
+Why did nobody mention the engagement?
+announcement-why	template	<no flags>	Why did nobody mention the engagement?	exact	announcement response
+announcement-when	template	<no flags>	When was the engagement going to be announced?	exact	announcement response
+announcement-letter	template	x_letter	Why wasn't the engagement announced?	exact	announcement response
 
 When did Arthur and Millicent get engaged?
 engagement-tell	template	<no flags>	tell me about the engagement	exact	millicent's engagement response

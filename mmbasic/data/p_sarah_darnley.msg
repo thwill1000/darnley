@@ -177,7 +177,7 @@ thinks. I don't expect you to understand a marriage from outside
 looking in."
 
 +(millicent/daughter) opinion
-"Her father spoiled her so she got used to having her own way.
+"Her father spoiled her, so she got used to having her own way.
 Sebastian probably agreed to Arthur Coniston's proposal for fear of
 what Millicent would do if he refused. I can't see him crossing
 Millicent on a matter like that."
@@ -445,6 +445,10 @@ ground."
 "I really couldn't say, Inspector. I've never been quite sure how
 Arthur occupies himself, only that he dresses well and is always
 charming."
+
++(engagement/marriage) +(announce/mention/nobody/secret/quiet) millicent arthur dinner
+"Arthur told us Sebastian meant to announce it himself. I know better than to
+spoil one of my husband's announcements. I supposed he was choosing his moment."
 
 +(engagement/marriage) (millicent/daughter) arthur when | +arthur +colonel +(yes/agree/agreed/consent/permission/blessing)
 "Sebastian only agreed to it yesterday afternoon. Millicent was

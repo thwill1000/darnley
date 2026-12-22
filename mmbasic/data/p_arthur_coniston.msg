@@ -208,7 +208,7 @@ than a nod with him on my way past the gate."
 signify anything."
 
 (pond/ice/frozen)
-"The pond? Frozen stiff, poor thing. Not much fun for anything in
+"The pond? Frozen stiff. Not much fun for anything in
 this weather, I'm afraid - can't say it's occupied my thoughts."
 
 pipe
@@ -421,6 +421,10 @@ imagine the gossip."
 "My affairs are perfectly respectable, old boy, and I'd marry
 Millicent if she hadn't a penny to her name. I rather resent the
 question."
+
++(engagement/marriage) +(announce/mention/nobody/secret/quiet) millicent (arthur/you/your) dinner
+"The old boy wanted to announce it himself, so I asked Millicent and Sarah not
+to raise it with him. One doesn't steal a man's thunder."
 
 +(engagement/marriage) millicent arthur when | +arthur +colonel +(yes/agree/agreed/consent/permission/blessing)
 !requires x_letter
