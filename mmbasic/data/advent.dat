@@ -94,7 +94,7 @@ OBJ230_LETTER|letter|letter desk|LOC007_COLONELS_STUDY|1|1
 OBJ231_GUN_RACK|gun rack|gun revolver rack cabinet|LOC007_COLONELS_STUDY|0|100
 OBJ232_FRENCH_WINDOW_STUDY|french window|french window hole|LOC007_COLONELS_STUDY|0|100
 # "glass" keyword repeated twice so "examine glass" matches here, not OBJ228_PORT_GLASS
-OBJ233_SHATTERED_GLASS|shattered glass|broken glass glass pane|LOC007_COLONELS_STUDY|0|100
+OBJ233_SHATTERED_GLASS|shattered glass|broken glass glass|LOC007_COLONELS_STUDY|0|100
 OBJ234_GRAMOPHONE|gramophone|gramophone|LOC028_MORNING_ROOM|0|100
 OBJ235_PIANO_MORNING|piano|piano|LOC028_MORNING_ROOM|0|100
 OBJ236_DISPLAY_CASE|display case|display case|LOC008_HALL|0|100
@@ -133,6 +133,7 @@ OBJ270_FRONT_DOOR|front door|front main entrance door|LOC008_HALL|0|100
 OBJ271_STUDY_DOORS|doors|door doors lock locked key keys keyhole|LOC007_COLONELS_STUDY|0|100
 OBJ272_KITCHEN_DOOR|outside door|door back|LOC009_KITCHEN|0|100
 OBJ273_DUST|dust|dust floor floorboards|LOC030_WEST_GUEST_ROOM|0|100
+OBJ274_BOOKCASE|bookcase|bookcase shelves books|LOC016_BILLIARD_ROOM|0|100
 
 !replacements
 affair|lovers|lover|going on between
@@ -144,7 +145,7 @@ billiards|billiard
 billingsgate servant|billingsgate|billingsgates|arnold|arnolds
 boots|boot
 broken|broke|break|breaks|breaking|smashed|shattered
-business|shares|debt|debts|invest|invested|loan|lend|lent|borrow|borrowed|ruin
+business|shares|debt|debts|invest|invested|investment|investments|loan|lend|lent|borrow|borrowed|ruin
 butler servant|butler|butlers
 chopin|chopins|nocturne|nocturnes
 cigar|cigars
@@ -177,7 +178,7 @@ marriage|marry|married|marrying
 mellors|mellorss|ronald|ronalds
 meet|meets|met|meeting|introduce|introduced|known each other|know each other|knew each other
 millicent|milicent|millicents|milicents
-mining|peru
+mining|peru|mines|silver|rio plata
 money|finance|finances|financial
 mother|mothers
 murder|murdered|kill|killed
@@ -224,6 +225,7 @@ footprints|footprint|foot prints|foot print
 shoeprints|shoeprint|shoes prints|shoes print
 bootprints|bootprint|boots prints|boots print
 mellors dismissal|give mellors notice
+womens shoes|muddy shoes|damp shoes|wet shoes|stained shoes
 
 !questions
 # id | result matches...

@@ -1,5 +1,5 @@
 LOC001_BATHROOM
-The bathroom contains an enamelled cast iron bath with claw feet
+The bathroom contains an enamelled cast-iron bath with claw feet
 and a toilet bearing a brass tablet calling it 'The Imperial Avenger'.
 A marble-topped washstand stands beside a pedestal washbowl to complete
 the ensemble. A heavy mahogany door leads back out to the
@@ -120,7 +120,7 @@ Several chairs, a music stand, and a large harp complete the room.
 LOC016_BILLIARD_ROOM
 A full-size billiard table commands the centre. A board on the wall records a
 recent game. Shelves hold magazines and novels by Conan Doyle and Buchan. Three
-[[green:port glasses]] and an [[green:ashtray]] rest atop the bookcase.
+[[green:port glasses]] and an [[green:ashtray]] rest atop the [[green:bookcase]].
 [[green:Sir Redvers Slingsby]] stands here. Doors lead to the
 [[green:dining room]] and [[green:music room]].
 
@@ -715,6 +715,10 @@ OBJ273_DUST
 The dust lies thick and even across the bare floorboards. There are no
 recent footprints in it, no drag marks and no trails of any kind between the
 door and the walls.
+
+OBJ274_BOOKCASE
+The shelves are packed with magazines and novels, Conan Doyle and Buchan
+among them, well thumbed and in no particular order.
 
 WHAT_REALLY_HAPPENED
 [[green:What really happened at Darnley Park?]]@

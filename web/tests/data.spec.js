@@ -117,8 +117,8 @@ describe('parseAdditionalExits()', () => {
 });
 
 describe('parseObjects()', () => {
-  it('parses exactly 78 objects (including the 11 people)', () => {
-    expect(parseObjects(adventText)).toHaveLength(78);
+  it('parses exactly 79 objects (including the 11 people)', () => {
+    expect(parseObjects(adventText)).toHaveLength(79);
   });
 
   it('parses the first object, a person', () => {
@@ -165,8 +165,8 @@ describe('parseObjects()', () => {
 });
 
 describe('parseReplacements()', () => {
-  it('parses all 89 replacement lines from the game data', () => {
-    expect(parseReplacements(adventText)).toHaveLength(89);
+  it('parses all 90 replacement lines from the game data', () => {
+    expect(parseReplacements(adventText)).toHaveLength(90);
   });
 
   it('preserves file order and keeps repeated canonicals as separate entries', () => {
@@ -234,12 +234,12 @@ describe('parseClues()', () => {
 });
 
 describe('parseMessages()', () => {
-  it('parses 140 unique tags, 143 entries total (a few tags have more than one entry)', () => {
+  it('parses 141 unique tags, 144 entries total (a few tags have more than one entry)', () => {
     const messages = parseMessages(messagesText);
-    expect(messages.size).toBe(140);
+    expect(messages.size).toBe(141);
     let totalEntries = 0;
     for (const entries of messages.values()) totalEntries += entries.length;
-    expect(totalEntries).toBe(143);
+    expect(totalEntries).toBe(144);
   });
 
   it('parses INTRO as a single entry with no directives', () => {

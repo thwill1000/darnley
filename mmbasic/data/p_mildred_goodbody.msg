@@ -19,7 +19,7 @@ pile of boots in the kitchen after dinner, Sir Redvers' among them
 I believe, but I couldn't swear which pair is which. Mind you, the
 outside doors are left open all hours - we live in the country."
 
-knife
+knife | hare
 "That's Mr. Mellors' knife, for the game - he brought it round with a hare
 around 5:00 pm and left it on the board. He's not the only one who's used it,
 mind. I skinned the hare with it myself."
@@ -29,7 +29,7 @@ mind. I skinned the hare with it myself."
 
 revolver
 !requires x_revolver x_gunrack
-"That's the one missing from the master's own rack, dear, so I'm told. Still
+"That's the one missing from the master's own rack, dear, so I'm told. I
 wouldn't know one end of it from the other, mind."
 
 revolver
@@ -62,8 +62,9 @@ lane myself. How'd he get at the master's gun in a locked study?"
 go creeping about shooting gentlemen."
 
 poacher
-"I thought the shot at 11:20 was poachers, dear, and went back to sleep. Not
-unheard of in the country, I'm told. Mr. Mellors is the one to ask."
+"I thought the shot at 11:20 was poachers, dear, and paid it no mind, though
+I lay awake a good while after. If you want to know who's prowling, have a word
+with Mr. Mellors."
 
 +(statue/statues) +(missing/sunken/fourth/gone)
 "Mr. B. told me a tramp threw it into the pond. There was a smelly
@@ -329,7 +330,7 @@ it for a door slamming, and so did Mr. B., but I couldn't tell you
 which door."
 
 -you +(when/time) +(die/murder)
-"I couldn't tell you, dear. A bang woke me at 11:20 by my clock and I
+"I couldn't tell you, dear. A shot woke me at 11:20 by my clock and I
 thought it was poachers. Mr. Coniston turned up a while later."
 
 +arthur +(confirm/corroborate/vouch/alibi/with) you | +arthur +where +was
@@ -352,7 +353,7 @@ that night, nowhere near him."
 +servant +(confirm/corroborate/vouch/alibi/with) you | +servant +where +was
 "We was all three together, dear - me, Norah and Mr. B., in the kitchen
 and then in his pantry, from 9:30. Course, we was asleep not long after
-10:30, so I couldn't swear to any of us after that."
+10:30, so I couldn't swear to any of us till the shot woke me at 11:20."
 
 +(mellors/gamekeeper) +(confirm/corroborate/vouch/alibi/with) you | +(mellors/gamekeeper) +where +was
 "Nothing to do with me, dear. Mr. Mellors keeps to his cottage of an
@@ -363,10 +364,10 @@ evening, same as always. I couldn't vouch for him one way or another."
 told. Poor mite."
 
 -thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +(bed/retire/retired/sleep) +you
-"We was all three together, me, Norah and Mr. B. - in the kitchen from
-9:30 until the bang at 10:30, and in Mr. B.'s pantry soon after. Of
-course we was asleep at 11:30 so I suppose any of us could have slipped out
-without the others noticing."
+"We was all three together - me, Norah and Mr. B. - in the kitchen from 9:30
+until the bang at 10:30, then in Mr. B.'s pantry soon after. We was asleep by
+10:45, but the shot at 11:20 woke me, and I lay awake after - neither of them
+stirred till Mr. Coniston came."
 
 -thanks alone (confirm/confirmed) corroborate witness anyone time
 "Well, there was the three of us together that evening, dear - the
@@ -507,7 +508,7 @@ care to guess at."
 family that the two of them were shut up in the study a good while,
 talking business."
 
--constable +(police/scotland/yard/inspector/detective) investigation opinion here
+-policeman +(police/scotland/yard/inspector/detective) investigation opinion here
 "Well, someone's got to sort this out, haven't they? You ask what
 you need to, dear, I've nothing to hide. Can't say the same for
 everyone in this house, mind."

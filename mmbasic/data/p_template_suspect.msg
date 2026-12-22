@@ -427,7 +427,7 @@ clues evidence found discovered proof
 +(money/mining/business/much) ask troubles redvers colonel
 "finance response"
 
--constable +(police/scotland/yard/inspector/detective) investigation opinion here
+-policeman +(police/scotland/yard/inspector/detective) investigation opinion here
 "investigation response"
 
 +(cold/snow/snowing/snowed/snowfall/weather) yesterday (evening/last/night)

@@ -101,6 +101,7 @@ alibi-yesterday-evening-where	template	<no flags>	Where were you yesterday eveni
 alibi-bedtime	template	<no flags>	When did you go to bed?	exact	alibi response
 alibi-billingsgate	billingsgate	<no flags>	Where were you at 10:30?	prefix	I was with Mrs. Goodbody and young Norah, in the kitchen
 alibi-goodbody	goodbody	<no flags>	Where were you at the time of the murder?	prefix	We was all three together
+alibi-goodbody-awake	goodbody	<no flags>	alibi	contains	lay awake after
 
 Can anyone confirm your alibi?
 alibi-confirm	template	<no flags>	Can anyone confirm your alibi?	exact	alibi confirm response
@@ -155,6 +156,8 @@ knife-ask	template	<no flags>	ask about the knife	exact	knife response
 knife-kitchen	template	<no flags>	what about the kitchen knife	exact	knife response
 knife-bloody	template	<no flags>	tell me about the bloody knife	exact	knife response
 knife-whose	template	<no flags>	whose knife is this	exact	knife response
+knife-hare-mellors	mellors	<no flags>	hare	prefix	That's my knife
+knife-hare-goodbody	goodbody	<no flags>	hare	prefix	That's Mr. Mellors' knife
 
 Who smokes cigarettes?
 smoking-cheroot	template	<no flags>	cheroot	exact	smoking response
@@ -893,6 +896,9 @@ finance-how-much	template	<no flags>	How much did you lose?	exact	finance respon
 finance-how-much-ask	template	<no flags>	How much money did you ask for?	exact	finance response
 finance-sarah	sarah	<no flags>	Tell me about your husbands finances	prefix	I really couldn't say.
 finance-millicent	millicent	<no flags>	Tell me about your fathers finances	prefix	I really don't know anything about finance.
+finance-silver	template	<no flags>	Tell me about the silver mines	exact	finance response
+finance-rio	template	<no flags>	What do you know about Rio Plata?	exact	finance response
+finance-investments	template	<no flags>	Tell me about his investments	exact	finance response
 
 Tell me about the Colonel's finances (after the newspaper is found)
 finance-found-colonel	template	x_newspaper	tell me about the colonel's finances	exact	finance response
@@ -969,7 +975,7 @@ time-death-found	template	<no flags>	When was he found dead?	exact	time of death
 time-death-last-night	template	<no flags>	What time did he die last night?	exact	time of death response
 time-death-billingsgate	billingsgate	<no flags>	When did the colonel die?	prefix	I couldn't say, sir. Mr. Coniston woke me
 time-death-arthur	arthur	<no flags>	When did the colonel die?	prefix	Couldn't say exactly, old boy
-time-death-goodbody	goodbody	<no flags>	When did the colonel die?	prefix	I couldn't tell you, dear. A bang woke me at 11:20
+time-death-goodbody	goodbody	<no flags>	When did the colonel die?	prefix	I couldn't tell you, dear. A shot woke me at 11:20
 
 Tell me about the master bedroom
 master-bedroom-tell	template	<no flags>	Tell me about the master bedroom	exact	master bedroom response
@@ -1044,6 +1050,8 @@ shoes-tell	template	<no flags>	Tell me about your shoes	exact	shoes wear respons
 shoes-boots	template	<no flags>	What boots do you wear?	exact	shoes wear response
 shoes-wear-arthur	arthur	<no flags>	Do you always wear those shoes?	prefix	Eights, old boy - black patent. A fellow dresses for dinner.
 shoes-size-billingsgate	billingsgate	<no flags>	What size shoes do you wear?	prefix	Nines, sir, in plain black shoes kept polished as the position requires.
+shoes-muddy	template	<no flags>	muddy shoes	exact	ladys shoes response
+shoes-damp	template	<no flags>	Whose damp shoes are these?	exact	ladys shoes response
 
 Did you slam the door?
 door-slam	template	<no flags>	Did you slam the door?	exact	door slam response
@@ -1180,7 +1188,7 @@ where-were-you-1030	template	<no flags>	where were you at 10:30	exact	alibi resp
 Where is the suspect themselves? (self answer)
 where-self-arthur	arthur	<no flags>	where is arthur	prefix	Right here, old boy.
 where-self-mellors	mellors	<no flags>	where is mellors	prefix	Where d'you think? My cottage.
-where-self-millicent	millicent	<no flags>	where is your stepmother	prefix	Upstairs in the morning room, I believe.
+where-self-millicent	millicent	<no flags>	where is your stepmother	prefix	Upstairs in the morning room, I expect.
 
 Billingsgate knows where everyone is
 where-billingsgate-sarah	billingsgate	<no flags>	where is sarah	exact	Mrs. Darnley is in the morning room, sir.

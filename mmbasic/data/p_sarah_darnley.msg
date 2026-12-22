@@ -259,7 +259,7 @@ seems rather an intrusion to go asking after other people's letters."
 "I don't know anything about it."
 
 +suit servant
-"Sir Redvers' suit I should think. He arrived out of the blue and there
+"Sir Redvers' suit, I should think. He arrived out of the blue and there
 was nowhere left for him but the servants' quarters, what with Arthur
 already installed in the guest room, and the other guest room being
 turned out for redecoration besides. Rather awkward for a man of his
@@ -301,7 +301,7 @@ daimler car motor saloon garage
 sits idle out there."
 
 +police +(car/saloon)
-"It seems dreadfully out of place doesn't it. I suppose it had to come,
+"It seems dreadfully out of place, doesn't it? I suppose it had to come,
 but I wish it hadn't."
 
 +(master/colonel/husband) +bedroom | -perfume +dressing +table | (bed/coverlet/nightshirt)
@@ -545,7 +545,7 @@ realise it was quite so serious until now."
 +(money/mining/business/much) ask troubles redvers (colonel/husband)
 "I really couldn't say. Sebastian didn't discuss financial business with me."
 
--constable +(police/scotland/yard/inspector/detective) investigation opinion here
+-policeman +(police/scotland/yard/inspector/detective) investigation opinion here
 "I want to know who did this as much as anyone, Inspector - more,
 perhaps. Ask whatever you must. I only hope it's over soon, for all
 our sakes."

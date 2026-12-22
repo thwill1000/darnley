@@ -13,7 +13,7 @@ slippers
 boots
 "Clear off! I'm not showing anyone my boots."
 
-knife
+knife | hare
 "That's my knife, for the game. Forgot it on the draining board after I
 brought a hare round late afternoon - meant to collect it after, forgot.
 Doesn't mean I used it on anything but a hare, whatever you're thinking."
@@ -23,7 +23,7 @@ Doesn't mean I used it on anything but a hare, whatever you're thinking."
 
 revolver
 !requires x_revolver x_gunrack
-"So that's the Colonel's missing one, is it. Still don't own a revolver
+"So that's the Colonel's missing one, is it. I don't own a revolver
 myself - I use a shotgun."
 
 revolver
@@ -413,7 +413,7 @@ thank you to do the same."
 know is Sir Redvers came up the drive in a black temper yesterday
 afternoon."
 
--constable +(police/scotland/yard/inspector/detective) investigation opinion here
+-policeman +(police/scotland/yard/inspector/detective) investigation opinion here
 "Don't much care for coppers poking round my cottage, if that's
 what you're asking. But get on with your job. I've nothing to hide
 from you or anyone else."

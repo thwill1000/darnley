@@ -23,7 +23,7 @@ Mrs. G. does all the cutting and I wouldn't want to."
 
 revolver
 !requires x_revolver x_gunrack
-"Oh - that's the missing one, sir, from the master's rack? I still couldn't
+"Oh - that's the missing one, sir, from the master's rack? I couldn't
 tell you how it ended up in the pond, honest I couldn't."
 
 revolver
@@ -475,7 +475,7 @@ that, honest I don't."
 when he arrived. Mrs. G. said it was something to do with business, but I don't
 know more than that."
 
--constable +(police/scotland/yard/inspector/detective) investigation opinion here
+-policeman +(police/scotland/yard/inspector/detective) investigation opinion here
 "Oh, it does put the wind up me, having a proper detective in the
 house. I haven't done anything wrong, sir, honest I haven't - I just
 get nervous with all the questions."

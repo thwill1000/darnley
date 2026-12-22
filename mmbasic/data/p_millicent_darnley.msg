@@ -462,7 +462,7 @@ to, if I can help it."
 and I haven't been in to see."
 
 +where +(sarah/mother/stepmother) -(bedroom/room)
-"Upstairs in the morning room, I believe. I haven't seen her since this morning."
+"Upstairs in the morning room, I expect. We haven't spoken since Daddy was shot."
 
 +where +(millicent/you) -(bedroom/room)
 "I'm here, Inspector. In the lounge, as you can see."
@@ -509,7 +509,7 @@ gentlemen are always fussing over investments."
 "I really don't know anything about finance. That's
 not the sort of thing anyone discusses with me."
 
--constable +(police/scotland/yard/inspector/detective) investigation opinion here
+-policeman +(police/scotland/yard/inspector/detective) investigation opinion here
 "I suppose you have to suspect all of us equally, don't you? It's a
 horrid feeling, being looked at that way in one's own home. But I
 want whoever did this caught, so ask what you must."

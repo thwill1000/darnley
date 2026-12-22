@@ -245,8 +245,9 @@ photographs of family, I believe. I shouldn't think there's anything
 in them to concern you, but you're welcome to ask her yourself."
 
 +(cheroot/cigar) +pond
-"As far as I've seen, sir, only the Colonel smoked cheroots. But he was a
-most particular man and would never throw a butt into the pond."
+"The Colonel was partial to cheroots, sir, though I would not swear he was
+the only one to smoke them. But he was a most particular man and would never
+throw a butt into the pond."
 
 +suit servant
 "That suit belongs to Sir Redvers, sir. He arrived unexpectedly and, Mr.
@@ -561,7 +562,7 @@ listen at doors. I will say Sir Redvers arrived rather suddenly
 yesterday, without prior arrangement, which struck me as unusual for
 a gentleman of his standing."
 
--constable +(police/scotland/yard/inspector/detective) investigation opinion here
+-policeman +(police/scotland/yard/inspector/detective) investigation opinion here
 "I have every confidence you will get to the bottom of it, sir. The
 household will give you whatever assistance it can - you have my
 word on that, at least."

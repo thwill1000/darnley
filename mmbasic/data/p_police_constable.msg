@@ -166,7 +166,7 @@ I wasn't here at the time."
 +where +(sarah/millicent/arthur/redvers/servant/mellors/gamekeeper/chester/cat/policeman) -(bedroom/room/pantry/cottage)
 "Couldn't say, sir. I've not left the gate."
 
--constable +(police/scotland/yard/inspector/detective) investigation opinion here
+-policeman +(police/scotland/yard/inspector/detective) investigation opinion here
 "Glad to have you here, sir. I'll keep the drive clear and pass
 along anyone who needs to come through."
 

@@ -141,8 +141,8 @@ the general direction of the house.@
 "Mrrrow."
 
 +(billingsgate/butler) opinion
-He perks up at the name - the butler lives beside the kitchen, and the kitchen
-door is where he has learned to beg.@
+The cat perks up at the name - the butler lives beside the kitchen,
+and the cat has learned to beg at the kitchen door.@
 @
 "Meow. Meow. MEOW."
 
@@ -271,7 +271,7 @@ The cat gives a slow blink and declines to say where anyone is.@
 @
 "Mrow."
 
--constable +(police/scotland/yard/inspector/detective) investigation opinion here
+-policeman +(police/scotland/yard/inspector/detective) investigation opinion here
 He sniffs your trouser leg, decides you'll do, and headbutts your
 shin companionably.@
 @

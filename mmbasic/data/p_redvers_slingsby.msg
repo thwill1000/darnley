@@ -31,7 +31,7 @@ room."
 revolver
 !requires x_revolver x_gunrack
 "The missing one from Darnley's own gun rack, is it? Damned odd place to find
-it. Still never seen the thing before in my life."
+it. Never seen the thing before in my life."
 
 revolver
 !requires x_revolver
@@ -506,7 +506,7 @@ you make of it."
 "My business affairs are my own concern, and none of yours unless
 you can show otherwise."
 
--constable +(police/scotland/yard/inspector/detective) investigation opinion here
+-policeman +(police/scotland/yard/inspector/detective) investigation opinion here
 "About time too. Damned unpleasant business, having one's private
 affairs picked over, but I'd rather have it done properly than not
 at all. Get on with it, man."

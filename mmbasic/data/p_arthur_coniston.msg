@@ -28,12 +28,12 @@ never smoke cheap cigarettes."
 
 revolver
 !requires x_revolver x_gunrack
-"So it's the missing one from the study rack, is it. I still don't recognise
+"So it's the missing one from the study rack, is it. I don't recognise
 it, old boy - not the sort of thing I go poking through."
 
 revolver
 !requires x_revolver
-"Still don't recognise it, I'm afraid."
+"Can't say I recognise it, I'm afraid."
 
 revolver
 !requires x_gunrack
@@ -365,7 +365,7 @@ playing duets. I'd stake my life on that much."
 on my way up and didn't linger to watch her play."
 
 +redvers +(confirm/corroborate/vouch/alibi/with) you | +redvers +where +was
-"Haven't the foggest, old boy. Last I saw of him he was heading into
+"Haven't the foggiest, old boy. Last I saw of him he was heading into
 the study with Darnley - after that he's a closed book to me."
 
 +servant +(confirm/corroborate/vouch/alibi/with) you | +servant +where +was
@@ -460,7 +460,7 @@ managed it, honestly."
 
 +(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard) | +(get/got/enter/entered/broken) +study how
 "That was me, old boy - picked up a stone from the terrace and put it through
-the pane myself. The doors were locked and no one was answering, so I figured
+the pane myself. The doors were locked and no one was answering, so I thought
 we could slip the catch and climb through. Billingsgate put his hand in to try
 it - locked on the inside, he said."
 
@@ -546,7 +546,7 @@ understandable."
 "Couldn't tell you. Money matters aren't really the sort of thing
 a fellow discusses over billiards."
 
--constable +(police/scotland/yard/inspector/detective) investigation opinion here
+-policeman +(police/scotland/yard/inspector/detective) investigation opinion here
 "Rather glad they sent someone who knows what he's doing, if I'm
 honest. This house needs answers, and quickly, before everyone's
 nerves give out entirely."
@@ -613,13 +613,10 @@ behind the grey walls of the county gaol.]]
 # Response after accusation questions have been answered incorrectly
 accuse_fail
 !requires accuse_fail
-No. Somewhere in your account of events the facts do not add up.@
+Coniston watches you flounder, the ghost of a smile playing about his lips.@
 @
-"Steady on," Coniston says, watching you flounder with the ghost of
-a smile playing about his lips.@
-@
-"You can't go about making accusations without a shred of proof to back
-them up."@
+"Steady on," he says. "That isn't how it happened at all, and I rather think
+you know it. Somewhere your facts don't add up."@
 @
 Go back over your questioning and look again.
 
