@@ -18,11 +18,11 @@ boots
 size twelves. He gave them to me yesterday afternoon and I cleaned them in the
 kitchen after dinner, and left them there."
 
-knife
+knife | rm | +r +m
 "I don't know anything about the knife. That is not a matter I would concern
 myself with, sir."
 
-(cigarette/cigar/cheroot/smoke)
+(cigarette/cigar/cheroot/smoke/humidor)
 "I don't smoke. Colonel Darnley smoked cheroots - Burmah ones, sir."
 
 revolver
@@ -81,7 +81,7 @@ piano
 "Two, sir: one in the music room and one in the morning room. I have
 no particular knowledge of either."
 
-chopin
+chopin | +music -room | +music +morning
 "I heard no music last night, sir. I was in the kitchen and then my
 pantry, both on the ground floor. I could not say who in the household
 favours Chopin."
@@ -367,8 +367,8 @@ Colonel then. I heard a bang at about 10:30, but I took it for a door."
 I cannot vouch for his whereabouts in between."
 
 +millicent +(confirm/corroborate/vouch/alibi/with) you | +millicent +where +was
-"I saw nothing of Miss Millicent after I withdrew from the drawing
-room, sir. I regret I cannot assist you there."
+"I saw nothing of Miss Millicent after dinner, sir. I regret I cannot assist you
+there."
 
 +sarah -affair +(confirm/corroborate/vouch/alibi/with) you | +sarah -affair +where +was
 "I saw nothing of Mrs. Darnley after dinner, sir. I could not say
@@ -455,9 +455,9 @@ saw where it came from, nor where it landed."
 
 +arthur +study (ask/asked/open/door/window/key/knock/knocked/broken/find/found/go/went/when)
 "Mr. Coniston woke me at about 11:40, sir. He said he had come down for a smoke,
-seen a light under the study door and could get no answer. I offered to fetch my
-keys, but he said the keyhole was blocked by the Colonel's key on the inside,
-so they would have been of no use. We went round to the french window
+seen a light under the study door and could get no answer. I offered to try my
+own keys, but he said the keyhole was blocked by the Colonel's key on the
+inside, so they would have been of no use. We went round to the french window
 instead."
 
 +study -drinks (locked/sealed) anyone door
@@ -466,7 +466,7 @@ for it, sir. I keep my own keys on me, as I told you, and the
 Colonel's was on his person. I do not see how anyone could have got
 in or out."
 
-+(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard) | +(get/got/enter/entered/broken) +study how
++(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard) | +bullet +hole | +(get/got/enter/entered/broken) +study how
 "Mr. Coniston broke it, sir - he ran on ahead and was there a couple of seconds
 before me, and threw a stone through the pane. I put my hand through afterwards
 to test the lock. It was locked, I can tell you that for a certainty - I felt

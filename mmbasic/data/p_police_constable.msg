@@ -136,7 +136,7 @@ gate."
 "That's your department, sir, not mine. I wouldn't like to hazard a
 guess."
 
-+(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard)
++(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard) | +bullet +hole
 "I'm told the window was broken to gain entry, sir, on account of the
 doors being locked. I only came on duty this morning, so I couldn't
 speak to it firsthand - that'd be Mr. Coniston and Mr. Billingsgate's

@@ -27,13 +27,13 @@ experimental swipe at the laces.@
 @
 "Prrp."
 
-knife
+knife | rm | +r +m
 He has no opinion on the knife, not having seen it, but perks up
 regardless at the word.@
 @
 "Mew?"
 
-(cigarette/cigar/cheroot/smoke)
+(cigarette/cigar/cheroot/smoke/humidor)
 The cat wrinkles his nose at a stray drift of tobacco smoke from
 somewhere and turns pointedly away.@
 @
@@ -68,7 +68,7 @@ could.@
 @
 "Mrf."
 
-chopin
+chopin | +music -room | +music +morning
 The cat's ears twitch at the word, then flatten. Music is not among
 his interests, and nothing of it carries to the stables.@
 @
@@ -254,7 +254,7 @@ perfectly well and simply isn't telling.@
 @
 "Mrrrrow."
 
-+(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard)
++(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard) | +bullet +hole
 The cat shows no interest whatsoever in broken glass, being some
 distance from where it happened.@
 @

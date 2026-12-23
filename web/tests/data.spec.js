@@ -248,7 +248,7 @@ describe('parseMessages()', () => {
     expect(entries).toHaveLength(1);
     expect(entries[0].requires).toEqual([]);
     expect(entries[0].provides).toEqual([]);
-    expect(entries[0].body).toHaveLength(23);
+    expect(entries[0].body).toHaveLength(22);
   });
 
   it('advertises RESTART, not QUIT, in HELP text', () => {
@@ -270,7 +270,7 @@ describe('parseMessages()', () => {
     const [entry] = messages.get('INTRO');
 
     const expected = [
-      "You have been summoned to Darnley Park one winter's day to investigate the murder of Colonel Sebastian Darnley at some time the previous evening.",
+      "You have been summoned to Darnley Park one winter's day to investigate the murder of Colonel Sebastian Darnley, shot some time the previous evening.",
       '',
       'The suspects are:',
       '',

@@ -44,7 +44,7 @@ LOC007_COLONELS_STUDY
 The body of [[green:Colonel Darnley]] lies upon an Afghan rug, a
 [[green:port glass]] lying on its side beside it. A [[green:tantalus]] of
 decanters stands on the
-table, and a [[green:letter]] rests upon the writing desk. Mounted on the wall
+table, and a [[green:letter]] rests upon the writing desk. Mounted on the wall,
 there is a [[green:gun rack]] displaying sporting rifles and revolvers.
 A [[green:french window]] in the west wall bears a jagged hole;
 [[green:shattered glass]] litters the floor. A [[green:paved terrace]] lies
@@ -409,7 +409,7 @@ OBJ221_SUIT
 This gentleman's country suit is made of Scotch tweed in a dark green and brown
 pattern, well tailored. It hangs on the clothes rail among the servants' dresses
 and aprons. A [[green:newspaper]] is folded in the jacket's outer pocket, and
-sewn inside the jacket a label reads "Hawes & Curtis, Piccadilly."
+a label sewn inside the jacket reads "Hawes & Curtis, Piccadilly."
 
 OBJ222_NEWSPAPER
 !requires x_suit
@@ -859,7 +859,7 @@ Q_10
 How did the murderer hide the bullet hole in the french window?
 
 Q_11
-Who was the letter written by Colonel Darnley addressed to?
+Who was the unfinished letter on the Colonel's desk addressed to?
 
 Q_12
 Who had a pressing financial motive to quarrel with Colonel Darnley?
@@ -1014,9 +1014,8 @@ The game accepts the following commands:@
           - restart the game
 
 INTRO
-You have been summoned to Darnley Park one winter's day to
-investigate the murder of Colonel Sebastian Darnley at some time
-the previous evening.@
+You have been summoned to Darnley Park one winter's day to investigate the
+murder of Colonel Sebastian Darnley, shot some time the previous evening.@
 @
 The suspects are:@
 @
@@ -1039,9 +1038,8 @@ in the possession of the Colonel and his faithful butler.@
 [[green:How could the sealed-room murder be committed?]]
 
 INTRO_40
-You have been summoned to Darnley Park one winter's day to
-investigate the murder of Colonel Sebastian Darnley at some time
-the previous evening.@
+You have been summoned to Darnley Park one winter's day to investigate the
+murder of Colonel Sebastian Darnley, shot some time the previous evening.@
 @
 The suspects are:@
 @
@@ -1072,9 +1070,8 @@ in the possession of the Colonel and his faithful butler.@
 [[green:How could the sealed-room murder be committed?]]
 
 INTRO_WEB
-You have been summoned to Darnley Park one winter's day to
-investigate the murder of Colonel Sebastian Darnley at some time
-the previous evening.@
+You have been summoned to Darnley Park one winter's day to investigate the
+murder of Colonel Sebastian Darnley, shot some time the previous evening.@
 @
 The suspects are:@
 @

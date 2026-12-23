@@ -20,13 +20,12 @@ boots
 and put them out for Billingsgate to clean. I certainly didn't wear
 them after dinner."
 
-knife
+knife | rm | +r +m
 "Never seen it before in my life. What the devil would I want with a
 kitchen knife?"
 
-(cigarette/cigar/cheroot/smoke)
-"I smoke a pipe and the occasional Havana cigar. My pipe is in my
-room."
+(cigarette/cigar/cheroot/smoke/humidor)
+"I smoke a pipe and the occasional Havana cigar. My pipe is in my room."
 
 revolver
 !requires x_revolver x_gunrack
@@ -66,8 +65,8 @@ piano
 "There was a piano in the music room when I last stayed here, years
 ago. Couldn't tell you about any others."
 
-chopin
-"Chopin? I'm no judge of music, old man, and I heard none last night.
+chopin | +music -room | +music +morning
+"Music? I'm no judge of it, old man, and I heard none last night.
 I was asleep by 11:00."
 
 +womens shoes
@@ -151,8 +150,8 @@ last I saw of him."
 time last night."
 
 +colonel -who opinion
-"A hard man but very fair. Twenty years I've known him, and I've never had cause
-to complain of him."
+"A hard man, but very fair. Twenty years I've known him, and I've never had
+cause to complain of him."
 
 +sarah -affair opinion
 "Darnley should never have married her. I told him so at the time but he wouldn't
@@ -164,8 +163,7 @@ needs a wife who knows her place."
 shouldn't like to get on her wrong side."
 
 +arthur opinion
-"Last night was the first time I met him but he seemed a decent
-fellow."
+"Last night was the first time I met him, but he seemed a decent fellow."
 
 +redvers opinion | yourself
 "Myself? An old friend of Darnley's, twenty years now - that's the whole of it.
@@ -438,7 +436,7 @@ Billingsgate woke me at midnight. Ask the young pup yourself."
 I certainly didn't lock it. If it was locked afterwards, someone
 did that after I'd gone, and I couldn't tell you who or how."
 
-+(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard)
++(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard) | +bullet +hole
 "Heard the young pup smashed a pane to get in, since the doors were
 locked. Sensible enough, I suppose, under the circumstances. Wasn't
 there myself, so you'll have to ask him or the butler for the details."

@@ -13,12 +13,12 @@ slippers
 boots
 "Clear off! I'm not showing anyone my boots."
 
-knife | hare
+knife | rm | +r +m | hare
 "That's my knife, for the game. Forgot it on the draining board after I
 brought a hare round late afternoon - meant to collect it after, forgot.
 Doesn't mean I used it on anything but a hare, whatever you're thinking."
 
-(cigarette/cigar/cheroot/smoke)
+(cigarette/cigar/cheroot/smoke/humidor)
 "I smoke cheap cigarettes. What of it? There's no law against it."
 
 revolver
@@ -66,7 +66,7 @@ gramophone | (record/records)
 piano
 "I don't know anything about any bloody piano."
 
-chopin
+chopin | +music -room | +music +morning
 "Never heard it, and I'd not know it from a hymn if I did. I was at
 my cottage - you can't hear the big house from there."
 
@@ -230,8 +230,8 @@ poking about other people's motors."
 go past the kitchen door up there."
 
 +you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
-"On my rounds at 8:00, same as every night. After that I was in my
-cottage until morning."
+"On my rounds at 8:00, same as every night, out in the coverts. After that I was
+in my cottage until morning."
 
 (dinner/supper/coffee)
 "Wasn't at the house for dinner. I was at my cottage."
@@ -241,8 +241,8 @@ cottage until morning."
 wasn't one on my rounds at 8:00. After that I was in my cottage."
 
 -dinner events yesterday murder last happened happened statement
-"Last night I did my last rounds at 8:00. I saw nothing suspicious and no tracks
-in the new snow. I spent the
+"Last night I did my last rounds at 8:00, out through the coverts behind my
+cottage. I saw nothing suspicious and no tracks in the new snow. I spent the
 rest of the evening at home and went to bed at 10:00. I didn't hear any strange
 noises. It wasn't the weather for poachers."
 
@@ -351,7 +351,7 @@ near the study."
 unless I'm sent for. Whatever went on with locked doors, you'll not
 get an answer from me."
 
-+(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard)
++(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard) | +bullet +hole
 "Heard something about a window getting smashed to get in. Nothing to
 do with me - I was in my cottage the whole time."
 

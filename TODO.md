@@ -9,4 +9,3 @@
 - Support more than one wildcard response
 - Switch times in dialogue and messages to conventional spoken form instead of
   digits, e.g. 7:00 => seven
-- Explain lack of gamekeeper tracks in the snow

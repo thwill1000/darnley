@@ -17,13 +17,13 @@ embroidery than that, if it comes to it."
 boots
 "Certainly not. I have never worn a man's boot in my life, Inspector."
 
-knife
+knife | rm | +r +m
 "A knife? I'm afraid I wouldn't know anything about it. I don't
 concern myself with kitchen matters."
 
-(cigarette/cigar/cheroot/smoke)
-"I can't imagine why you are asking me this question. Arthur
-Coniston smokes cigarettes."
+(cigarette/cigar/cheroot/smoke/humidor)
+"I can't imagine why you are asking me this question. Arthur Coniston smokes
+cigarettes."
 
 revolver
 !requires x_revolver x_gunrack
@@ -77,7 +77,7 @@ gramophone | (record/records)
 11:30 playing Chopin nocturnes on the piano. It's possible I played a record,
 but I don't remember doing so."
 
-piano | chopin
+piano | chopin | +music -room | +music +morning
 "If you mean the morning room piano, I was playing Chopin nocturnes on it from
 about 10:40 until I heard the bang at 11:30. I was on my own throughout
 and no-one else came into the room."
@@ -476,7 +476,7 @@ Arthur had found the study locked and gone round to the window."
 keys, and that broken window - it's as though no one could possibly
 have got to him. And yet someone did."
 
-+(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard)
++(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard) | +bullet +hole
 "I'm told Arthur broke a pane to get in, since the doors wouldn't open.
 I wasn't there myself, of course - I only heard of it afterwards, same
 as everyone else."

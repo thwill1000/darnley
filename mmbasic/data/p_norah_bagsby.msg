@@ -14,11 +14,11 @@ slippers
 boots
 "Mr. B. cleaned boots after dinner."
 
-knife
+knife | rm | +r +m
 "I never go near the knives, sir, that's not my part of the kitchen.
 Mrs. G. does all the cutting and I wouldn't want to."
 
-(cigarette/cigar/cheroot/smoke)
+(cigarette/cigar/cheroot/smoke/humidor)
 "I don't smoke. Colonel Darnley smoked cigars."
 
 revolver
@@ -63,7 +63,7 @@ piano
 "There's one in the music room and one in the morning room, sir.
 I only dust them, honest."
 
-chopin
+chopin | +music -room | +music +morning
 "I never heard any music, sir, honest. We were all down in Mr. B.'s
 pantry and I was asleep before long."
 
@@ -129,14 +129,15 @@ wash up."
 Mrs. G. said."
 
 +colonel -who opinion
-"Very strict. I didn't like him."
+"Ever so strict, sir. If I'm honest, I didn't much like him."
 
 +sarah -affair opinion
-"If you ask me she didn't like the Colonel. He was too old for her."
+"I don't think she liked the master much, sir, if you ask me. He was ever so old
+for her."
 
 +millicent opinion
-"A determined young woman. It's lucky for the Colonel that he agreed
-to let Miss Millicent marry Mr. Coniston."
+"Miss Millicent knows what she wants, sir. It's a good job the master said she
+could marry Mr. Coniston."
 
 +arthur opinion
 "A very nice gentleman, sir - he always says good morning. Mrs. G. says
@@ -401,7 +402,7 @@ I was on my camp bed. I never heard what he wanted, honest I didn't."
 locked room and nobody able to get in or out - it doesn't seem
 natural."
 
-+(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard)
++(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard) | +bullet +hole
 "I heard Mr. Coniston broke the window, sir, to get in when the doors
 wouldn't open. I didn't see it happen myself - I was asleep till all the
 commotion started."

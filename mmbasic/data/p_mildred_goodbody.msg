@@ -19,12 +19,12 @@ pile of boots in the kitchen after dinner, Sir Redvers' among them
 I believe, but I couldn't swear which pair is which. Mind you, the
 outside doors are left open all hours - we live in the country."
 
-knife | hare
+knife | rm | +r +m | hare
 "That's Mr. Mellors' knife, for the game - he brought it round with a hare
 around 5:00 pm and left it on the board. He's not the only one who's used it,
 mind. I skinned the hare with it myself."
 
-(cigarette/cigar/cheroot/smoke)
+(cigarette/cigar/cheroot/smoke/humidor)
 "I don't smoke. Colonel Darnley smoked cigars."
 
 revolver
@@ -78,7 +78,7 @@ piano
 "There's two, dear - one in the music room and one in the
 morning room. We're all down this end, so I never hear either."
 
-chopin
+chopin | +music -room | +music +morning
 "Music, dear? We were down in the kitchen and then asleep in Mr. B.'s
 pantry, and not a note reached us there."
 
@@ -319,7 +319,7 @@ stretch the dinner for him."
 
 +(bang/bangs/shot/shots) (time/what/when) (hear/heard)
 "There was a loud bang about 10:30, dear, gave me quite a turn. Then
-I was woken again by another one at 11:20 by the clock - I
+I was woken by another one at 11:20 by the clock - I
 remember looking straight at it. Didn't think much of either at the
 time, what with the hour and the season - you do get all sorts of
 bangs and pops on a cold night like that."
@@ -432,7 +432,7 @@ slippers. I couldn't hear what it was about."
 sounds like something out of a novel, not something that happens in
 a respectable house."
 
-+(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard)
++(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard) | +bullet +hole
 "That'll be the study window, dear - Mr. Coniston broke it to get in,
 so I'm told, on account of the doors being locked fast. I heard all
 about it after, same as the rest of us."
@@ -524,7 +524,7 @@ larder fresh at least. Silver linings, as they say."
 
 +meet +(arthur/millicent/they/them/fiance/fiancee) (how/where/when)
 "At a London dance last spring, dear. Miss Millicent came straight down to the
-kitchen full of it the morning after."
+kitchen full of it when she got home."
 
 +(goodbye/bye/farewell/thanks/thank) very
 "Off you go then, dear. Mind you eat something - you look like you

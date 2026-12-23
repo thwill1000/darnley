@@ -16,11 +16,11 @@ slippers
 boots
 "I don't know anything about these boots."
 
-knife
+knife | rm | +r +m
 "A knife? I really couldn't say. I don't go poking about the kitchen,
 that's hardly my concern."
 
-(cigarette/cigar/cheroot/smoke)
+(cigarette/cigar/cheroot/smoke/humidor)
 "I don't smoke. My father smoked cigars."
 
 revolver
@@ -62,7 +62,7 @@ again. I didn't hear any Schubert."
 gramophone | (record/records)
 "We have a gramophone in the morning room."
 
-piano | duets | chopin
+piano | duets | chopin | +music -room | +music +morning
 "Which piano? Arthur and I played duets on the music room piano for a
 while after dinner. I remember that later, Sarah said she intended
 to play the morning room piano. I woke up at about 11:15 and heard
@@ -197,7 +197,7 @@ one is expected to notice?"
 slipper print."
 
 +mens +(shoeprints/footprints/prints) shoes
-"That is rather beyond me I'm afraid. Aren't you the detective?"
+"That is rather beyond me, I'm afraid. Aren't you the detective?"
 
 +womens +(shoeprints/footprints/prints) shoes
 "I might recognise my own shoes, but I couldn't tell you whose prints these are
@@ -440,7 +440,7 @@ window. You would have to ask him or Billingsgate."
 broken from outside - I heard people saying it's impossible. I
 suppose that's why they needed a proper detective."
 
-+(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard)
++(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard) | +bullet +hole
 "I gather Arthur broke the window himself, to get the room open. Rather
 resourceful of him, though I don't suppose it was easy, breaking in to
 find - well. I wasn't there to see it."
@@ -471,7 +471,7 @@ to, if I can help it."
 and I haven't been in to see."
 
 +where +(sarah/mother/stepmother) -(bedroom/room)
-"Upstairs in the morning room, I expect. We haven't spoken since Daddy was shot."
+"Upstairs in the morning room, I expect. We've hardly spoken this morning."
 
 +where +(millicent/you) -(bedroom/room)
 "I'm here, Inspector. In the lounge, as you can see."

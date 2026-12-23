@@ -29,10 +29,10 @@ slippers
 boots
 "boots response"
 
-knife
+knife | rm | +r +m
 "knife response"
 
-(cigarette/cigar/cheroot/smoke)
+(cigarette/cigar/cheroot/smoke/humidor)
 "smoking response"
 
 revolver
@@ -78,7 +78,7 @@ gramophone | (record/records)
 piano
 "piano response"
 
-chopin
+chopin | +music -room | +music +morning
 "chopin response"
 
 +womens shoes
@@ -349,7 +349,7 @@ inheritance will estate money (left/leave)
 +study -drinks (locked/sealed) anyone door
 "locked study response"
 
-+(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard)
++(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard) | +bullet +hole
 "broken window response"
 
 intruder | +anyone +(outside/outdoors)

@@ -18,10 +18,10 @@ kitchen door - hence the mud."
 boots
 "Boots aren't really my department, old boy."
 
-knife
+knife | rm | +r +m
 "Haven't the foggiest - kitchen's not somewhere I go poking about."
 
-(cigarette/cigar/cheroot/smoke)
+(cigarette/cigar/cheroot/smoke/humidor)
 "I smoke expensive cigarettes made by Fribourg & Treyer in London. I enjoy
 those, and cigars or cheroots after dinner, the same as old Darnley. I would
 never smoke cheap cigarettes."
@@ -55,9 +55,9 @@ banging, and thought no more of it."
 +(statue/statues) +(missing/sunken/fourth/gone)
 "I don't know what you're talking about."
 
-gramophone | (chopin/record/records)
+gramophone | (chopin/record/records) | +music -room | +music +morning
 "When I went to bed at 11:00, the gramophone was playing a Chopin
-nocturne. Otherwise the morning room was empty. Later the record
+nocturne. The morning room was otherwise empty. Later the record
 appeared to be stuck. It was still playing when I went downstairs
 shortly after 11:30."
 
@@ -462,7 +462,7 @@ locked from the inside with the Colonel's own keys still in them.
 I broke the window pane myself to get us in - can't see how anyone
 managed it, honestly."
 
-+(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard) | +(get/got/enter/entered/broken) +study how
++(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard) | +bullet +hole | +(get/got/enter/entered/broken) +study how
 "That was me, old boy - picked up a stone from the terrace and put it through
 the pane myself. The doors were locked and no one was answering, so I thought
 we could slip the catch and climb through. Billingsgate put his hand in to try

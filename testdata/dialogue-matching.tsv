@@ -158,6 +158,7 @@ knife-bloody	template	<no flags>	tell me about the bloody knife	exact	knife resp
 knife-whose	template	<no flags>	whose knife is this	exact	knife response
 knife-hare-mellors	mellors	<no flags>	hare	prefix	That's my knife
 knife-hare-goodbody	goodbody	<no flags>	hare	prefix	That's Mr. Mellors' knife
+knife-rm	template	<no flags>	Who is R.M.?	exact	knife response
 
 Who smokes cigarettes?
 smoking-cheroot	template	<no flags>	cheroot	exact	smoking response
@@ -172,6 +173,7 @@ smoking-who-cheroots	template	<no flags>	Who smokes cheroots?	exact	smoking resp
 smoking-family	template	<no flags>	Who in the family smoked?	exact	smoking response
 smoking-do-you-smoke	template	<no flags>	Do you smoke?	exact	smoking response
 smoking-does-he	template	<no flags>	Does he smoke?	exact	smoking response
+smoking-humidor	template	<no flags>	humidor	exact	smoking response
 
 What guns are there in the house?
 guns-revolver	template	<no flags>	revolver	exact	guns in the house response
@@ -626,12 +628,14 @@ chopin-sarah	sarah	<no flags>	Chopin	prefix	If you mean the morning room piano
 nocturne-sarah	sarah	<no flags>	nocturne	prefix	If you mean the morning room piano
 chopin-millicent	millicent	<no flags>	Chopin	prefix	Which piano?
 chopin-arthur	arthur	<no flags>	Chopin	prefix	When I went to bed
-chopin-redvers	redvers	<no flags>	Chopin	prefix	Chopin? I'm no judge of music
+chopin-redvers	redvers	<no flags>	Chopin	prefix	Music? I'm no judge of it
 chopin-billingsgate	billingsgate	<no flags>	Chopin	prefix	I heard no music last night, sir
 chopin-goodbody	goodbody	<no flags>	Chopin	prefix	Music, dear?
 chopin-bagsby	bagsby	<no flags>	Chopin	prefix	I never heard any music, sir
 chopin-mellors	mellors	<no flags>	Chopin	prefix	Never heard it
 chopin-chester	chester	<no flags>	Chopin	prefix	The cat's ears twitch at the word
+music-hear	template	<no flags>	Did you hear any music?	exact	chopin response
+music-morning-room	template	<no flags>	What was the music from the morning room?	exact	chopin response
 
 Who played records in the morning room?
 records-template-record	template	<no flags>	record	exact	gramophone response
@@ -851,6 +855,7 @@ broken-window-arthur	arthur	<no flags>	tell me about the broken window	prefix	Th
 broken-window-kitchen	template	<no flags>	Was the kitchen window open?	exact	unhandled question response
 broken-window-getin-arthur	arthur	<no flags>	How did you get into the study?	prefix	That was me, old boy
 broken-window-getin-billingsgate	billingsgate	<no flags>	How did you get into the study?	prefix	Mr. Coniston broke it
+bullet-hole	template	<no flags>	What about the bullet hole?	exact	broken window response
 
 Who threw the stone through the study window?
 stone-short	template	<no flags>	stone	exact	stone response
@@ -1133,7 +1138,7 @@ were-you-outside-redvers	redvers	<no flags>	Were you outside?	prefix	Outside? On
 were-you-outside-billingsgate	billingsgate	<no flags>	Were you outside?	prefix	Only when Mr. Coniston and I went round to the french window
 were-you-outside-goodbody	goodbody	<no flags>	Were you outside?	prefix	Not a step, dear - it was far too cold.
 were-you-outside-bagsby	bagsby	<no flags>	Were you outside?	prefix	No, sir. I never went further than the kitchen
-were-you-outside-mellors	mellors	<no flags>	Were you outside?	prefix	On my rounds at 8:00, same as every night.
+were-you-outside-mellors	mellors	<no flags>	Were you outside?	prefix	On my rounds at 8:00, same as every night
 were-you-outside-constable	constable	<no flags>	Were you outside?	prefix	I've been out here on the drive since I came on this morning
 
 Did you see anything suspicious?
