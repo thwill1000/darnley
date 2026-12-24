@@ -124,7 +124,7 @@ enough to a lady's dressing table to know one bottle from another."
 perfume
 "Scent, old boy? Millicent's department, not mine."
 
-+colonel +argue
++(colonel/hear) +(argue/shout/voices)
 "Good lord, no - quite the opposite, old boy. He gave his blessing
 for Millicent and me that very afternoon. Can't think why I'd have
 picked a fight with the man on the happiest day of my life."
@@ -252,6 +252,18 @@ room and the west one's all dust sheets."
 +arthur +(sleep/stay/stayed/staying)
 "The east guest room, old boy. You reach it through the morning room."
 
++(arthur/you) +(bed/retire/retired)
+"About eleven, old boy. I had a cigar in the music room first."
+
++millicent +(bed/retire/retired)
+"Half past ten. I stayed on in the music room."
+
++sarah +(bed/retire/retired)
+"Couldn't tell you, old boy. You'd have to ask her."
+
++redvers +(bed/retire/retired)
+"No idea. Last I saw, he was heading into the study with Darnley."
+
 +dressing +gown | +dressinggown
 "My dressing gown? I'd turned in and couldn't sleep, old boy - hence
 the slippers too. I came down for a cigar and never expected to end up
@@ -285,7 +297,7 @@ from about ten o'clock. She went up at half past ten and I stayed on there with 
 until eleven o'clock. After that my own room, until I came down to the lounge at
 about twenty-five to twelve."
 
-+you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
++you +(outside/outdoors) -(see/hear/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
 "Only when Billingsgate and I went round to the french window, old
 boy, and then when I followed the bootprints on to the kitchen door,
 in my slippers, as I told you. Otherwise I was indoors all evening."
@@ -321,7 +333,7 @@ light under the study door. It was locked and nobody answered, and
 the keyhole was blocked by a key on the other side. So I got
 Billingsgate and we went round to the french window. It was locked
 too, so I broke a pane with a stone, and Billingsgate put his hand
-through and tried the catch - locked on the inside, and damn me, he
+through and tried the catch - locked on the inside, he said, and damn me, he
 was right. We found Darnley on the floor, shot, and the Colonel's
 keys in the locks of both the other doors. I'd noticed bootprints
 outside, so I went out and followed them round to the kitchen door,
@@ -337,7 +349,7 @@ who turned up out of the blue, after lunch."
 actually. Worked up my nerve all afternoon before I finally asked him
 - and he said yes, would you believe it."
 
-+(bang/bangs/shot/shots) (time/what/when) (hear/heard)
++(bang/bangs/shot) (time/what/when) hear
 "Let me think. There was a bang at about half past ten, while
 Millicent and I were in the music room - door slamming, I assumed - and then
 another, later, around half past eleven, when I was lying awake in my room. Can't say I
@@ -541,10 +553,9 @@ lately. Best not read too much into that, though."
 
 +redvers +(money/mining/business/much) ask troubles colonel
 !requires x_newspaper
-"Ah - so you've found that, have you. Darnley did mention old
-Slingsby had come a cropper over some mining shares. Seemed rather
-keen to keep it quiet, if I'm honest, which I suppose is
-understandable."
+"Ah - so you've found that, have you. Darnley mentioned yesterday that he'd
+put old Slingsby on to some Peruvian shares shares. Seemed rather keen to keep it quiet,
+if I'm honest, which I suppose is understandable."
 
 +(money/mining/business/much) ask troubles redvers colonel
 "Couldn't tell you. Money matters aren't really the sort of thing

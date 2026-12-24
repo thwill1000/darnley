@@ -215,7 +215,7 @@ the stables the whole night, as usual.@
 @
 "Meow."
 
-+(bang/bangs/shot/shots) (time/what/when) (hear/heard)
++(bang/bangs/shot) (time/what/when) hear
 The cat's ear flicks once at the word `bang,` but he shows no
 other sign of comprehension.@
 @

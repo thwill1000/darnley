@@ -148,7 +148,7 @@ perfume
 "That is mine, Inspector. I can't think why you would ask about a bottle of
 scent."
 
-+(colonel/husband) +argue
++(colonel/husband/hear) +(argue/shout/voices)
 "I heard raised voices from the study, Sebastian and Sir Redvers, but
 I couldn't tell you what it was about. I didn't think anything of it
 at the time - gentlemen do quarrel over their business."
@@ -184,7 +184,7 @@ Millicent on a matter like that."
 
 +arthur opinion
 "A charmer. I was suspicious of his motives for marrying Millicent, but
-Arthur said that when he asked Sebastian my husband agreed, so I am
+Arthur said that when he asked Sebastian, my husband agreed, so I am
 probably mistaken."
 
 +redvers opinion
@@ -283,6 +283,18 @@ else."
 +arthur +(sleep/stay/stayed/staying)
 "In the east guest room, I believe."
 
++arthur +(bed/retire/retired)
+"I couldn't say. Millicent told me she'd left him in the music room."
+
++(millicent/daughter) +(bed/retire/retired)
+"Soon after half past ten. She told me on the landing she was going."
+
++(sarah/you) +(bed/retire/retired)
+"Not until after half past eleven, when I'd finished at the piano."
+
++redvers +(bed/retire/retired)
+"I couldn't say. I only know Billingsgate had to wake him later."
+
 +servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
 "Mrs. Goodbody and Norah gave up their room for Sir Redvers, and Billingsgate
 had camp beds put up in his pantry. I authorised it myself, Inspector - there
@@ -313,7 +325,7 @@ I stayed there a few minutes after the noise at half past ten, then went upstair
 to the morning room, where I played the piano on my own until about
 half past eleven."
 
-+you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
++you +(outside/outdoors) -(see/hear/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
 "No, Inspector. I was in the lounge and then the morning room all
 evening, and I never set foot outside."
 
@@ -355,7 +367,7 @@ something to ask Sebastian. Sir Redvers arrived unannounced in the
 afternoon, in the middle of the snow, and Sebastian asked him to
 stay."
 
-+(bang/bangs/shot/shots) (time/what/when) (hear/heard)
++(bang/bangs/shot) (time/what/when) hear
 "There was a loud noise while I was still downstairs - about half past ten,
 I should think - which I took for Sir Redvers leaving the study none
 too gently. Then later, around half past eleven, I heard something else while I

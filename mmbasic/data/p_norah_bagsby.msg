@@ -113,7 +113,7 @@ perfume
 "I dust that table, sir, but I never touch the bottles. That one's Mrs. Sarah's,
 I think."
 
-+colonel +argue
++(colonel/hear) +(argue/shout/voices)
 "I never heard anything like that, sir. I don't go where the gentlemen
 are of an evening, that's not my part of the house."
 
@@ -241,6 +241,9 @@ Mr. B.'s pantry on account of it."
 +arthur +(sleep/stay/stayed/staying)
 "In the east guest room, sir. It was the only habitable spare room."
 
++(arthur/millicent/sarah/redvers) +(bed/retire/retired)
+"I don't know, sir. I was on my camp bed by then."
+
 +servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
 "Me and Mrs. G. have the servants' quarters, sir, but Sir Redvers had it, so we
 slept on camp beds in Mr. B.'s pantry. He has his own bed behind the curtain.
@@ -270,7 +273,7 @@ I haven't done the room yet this morning."
 Then Mr. B.'s pantry for bed. I don't go in the other rooms of an evening,
 honest I don't."
 
-+you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
++you +(outside/outdoors) -(see/hear/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
 "No, sir. I never went further than the kitchen and the lounge all
 evening, honest I didn't."
 
@@ -300,7 +303,7 @@ where I was."
 so sudden, in the afternoon. I had to move my things out of the
 servants' quarters for him."
 
-+(bang/bangs/shot/shots) (time/what/when) (hear/heard)
++(bang/bangs/shot) (time/what/when) hear
 "Just before we went to bed there was a bang - about
 half past ten, I think. Mrs. G. said it was a door. I didn't hear anything
 after that, sir, I was asleep."

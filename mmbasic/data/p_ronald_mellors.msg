@@ -14,8 +14,8 @@ boots
 "Clear off! I'm not showing anyone my boots."
 
 knife | rm | +r +m | hare
-"That's my knife, for the game. Forgot it on the draining board after I
-brought a hare round late afternoon - meant to collect it after, forgot.
+"That's my knife, for the game. Left it on the draining board after I
+brought a hare round late afternoon - meant to collect it after, and forgot.
 Doesn't mean I used it on anything but a hare, whatever you're thinking."
 
 (cigarette/cigar/cheroot/smoke/humidor)
@@ -104,7 +104,7 @@ perfume
 perfume
 "Do I look like I'd know anything about scent?"
 
-+colonel +argue
++(colonel/hear) +(argue/shout/voices)
 "Wasn't at the house of an evening, was I. Whatever went on between
 him and his guests is nothing to do with me."
 
@@ -112,7 +112,8 @@ him and his guests is nothing to do with me."
 "Shot. That's what I was told. I wasn't there."
 
 +last +(see/speak) +(colonel/him) -(night/evening/yesterday)
-"Not yesterday evening, that's certain - I was at my cottage from eight o'clock."
+"Not yesterday evening, that's certain - I was at my cottage after my
+eight o'clock rounds."
 
 +colonel +arthur +opinion
 "Never saw the two of them together. Not my business."
@@ -206,6 +207,9 @@ stacked furniture
 "Never been inside the big house past the kitchen, let alone
 upstairs. Couldn't tell you the first thing about it."
 
++(arthur/millicent/sarah/redvers) +(bed/retire/retired)
+"How would I know? I was at my cottage."
+
 +servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
 "Servants' sleeping's nothing to do with me - I've my own bed at the cottage.
 Never been past the kitchen, so don't ask me how they fitted themselves in."
@@ -226,10 +230,10 @@ inch thick on that tarpaulin, if you care to look."
 poking about other people's motors."
 
 +were +you +(in/on/at) -with +(room/study/lounge/hall/kitchen/pantry/terrace/pond/garden/grounds/outside/lawn/cottage)
-"Not the house. I was in my cottage from eight o'clock and in bed by ten o'clock. Never
-go past the kitchen door up there."
+"Not the house. I was in my cottage after my eight o'clock rounds and in bed by
+ten o'clock. Never go past the kitchen door up there."
 
-+you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
++you +(outside/outdoors) -(see/hear/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
 "On my rounds at eight o'clock, same as every night, out in the coverts. After that I was
 in my cottage until morning."
 
@@ -250,9 +254,9 @@ noises. It wasn't the weather for poachers."
 "The young gentleman came for luncheon yesterday. The tall one turned
 up in the afternoon, in a black temper, in the snow."
 
-+(bang/bangs/shot/shots) (time/what/when) (hear/heard)
-"I heard nothing of the sort. I was in my cottage alone from eight o'clock
-and in bed by ten o'clock. Whatever bangs or shots you're on about,
++(bang/bangs/shot) (time/what/when) hear
+"I heard nothing of the sort. I was in my cottage alone after my eight o'clock
+rounds and in bed by ten o'clock. Whatever bangs or shots you're on about,
 they didn't reach me out there - or if they did, I slept through
 the lot."
 

@@ -118,7 +118,7 @@ perfume
 "I don't go into that room often, but any scent on that dressing table would be
 Sarah's, I assume. One generally knows when she has come into a room."
 
-+(colonel/father) +argue
++(colonel/father/hear) +(argue/shout/voices)
 "Not that I heard, but I was in the music room with Arthur most of
 the evening. Daddy could be sharp with people when he chose to be -
 I shouldn't be at all surprised if someone had crossed him."
@@ -213,8 +213,8 @@ winter and always looks rather bleak this time of year, I'm afraid."
 
 pipe
 "That'll be Sir Redvers', I should think - he's the one put up in
-the servants' quarters, and I seem to recall him with a pipe rather than
-cigars. Not the sort of thing I pay close attention to, but there's
+the servants' quarters, and I seem to recall him with a pipe.
+Not the sort of thing I pay close attention to, but there's
 hardly anyone else it could belong to."
 
 (bookshelf/books)
@@ -252,6 +252,18 @@ up to bed."
 +arthur +(sleep/stay/stayed/staying)
 "In the east guest room - the blue one."
 
++arthur +(bed/retire/retired)
+"I couldn't say. He was still in the music room when I went up."
+
++(millicent/you) +(bed/retire/retired)
+"About half past ten, straight after that first noise."
+
++(sarah/mother/stepmother) +(bed/retire/retired)
+"I don't know. She was going to play the piano when I left her on the landing."
+
++redvers +(bed/retire/retired)
+"I saw him going into the servants' quarters as I came up, about half past ten."
+
 +servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
 "Mrs. G. and Norah usually have the servants' quarters upstairs, but Sir Redvers
 was put in there, so I suppose they must have doubled up with Billingsgate
@@ -284,7 +296,7 @@ even last night."
 then in the music room with Arthur, playing duets, until about half past ten. After
 that I went up to my bedroom and stayed there."
 
-+you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
++you +(outside/outdoors) -(see/hear/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
 "Not since Arthur and I came in from the garden yesterday afternoon,
 before the snow started. I've been indoors ever since."
 
@@ -299,7 +311,7 @@ servants' quarters, and later Sarah kept playing the same piano passage
 over and over, but that's all."
 
 -dinner events yesterday murder last happened happened statement
-"Last night we all ate together until coffee, which Sarah and I took
+"Last night we all dined together, and afterwards Sarah and I took coffee
 in the lounge. The men joined us for half an hour, and then Arthur
 and I went into the music room and played duets.@
 @
@@ -325,7 +337,7 @@ the door of the servants' quarters."
 arrived in the afternoon, quite unannounced - he hasn't stayed here
 in years, so it was a surprise to us all."
 
-+(bang/bangs/shot/shots) (time/what/when) (hear/heard)
++(bang/bangs/shot) (time/what/when) hear
 "There was a noise at about half past ten - I assumed a poacher, and rather
 hoped Mellors would catch him. Then I woke again around quarter past eleven and
 heard Sarah still at the piano, and a few minutes after that there was another

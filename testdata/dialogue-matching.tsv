@@ -75,7 +75,7 @@ events-arthur-slippers	arthur	<no flags>	what happened last night	contains	in my
 events-billingsgate-start	billingsgate	<no flags>	what happened last night	prefix	Last night I waited on the family
 events-billingsgate-ahead	billingsgate	<no flags>	what happened last night	contains	a couple of seconds before me
 events-sarah-start	sarah	<no flags>	what happened last night	prefix	Last night we all dined together
-events-millicent-start	millicent	<no flags>	what happened last night	prefix	Last night we all ate together
+events-millicent-start	millicent	<no flags>	what happened last night	prefix	Last night we all dined together
 
 Why are you here?
 why-here	template	<no flags>	why are you here	exact	why here response
@@ -297,6 +297,7 @@ keys-lock	template	<no flags>	whose key was in the lock	exact	key response
 keys-study-locked	template	<no flags>	how was the study locked	exact	locked study response
 keys-billingsgate-answer	billingsgate	<no flags>	tell me about the keys	prefix	Usually the Colonel kept the study keys on his person, sir
 keys-arthur-answer	arthur	<no flags>	tell me about the keys	prefix	Billingsgate has a set of his own
+keys-keyhole	template	<no flags>	What about the keyhole?	exact	key response
 
 Who dropped this handkerchief?
 handkerchief-ask	template	<no flags>	ask about the handkerchief	exact	handkerchief response
@@ -951,6 +952,8 @@ argument-sarah	sarah	<no flags>	did you argue with your husband	prefix	I heard r
 argument-millicent	millicent	<no flags>	did you argue with your father	prefix	Not that I heard
 argument-redvers	redvers	<no flags>	did you argue with the colonel	prefix	Argue? Good God, no.
 argument-redvers-argument	redvers	<no flags>	did you have an argument with the colonel	prefix	Argue? Good God, no.
+argument-hear	template	<no flags>	Did you hear an argument?	exact	argument with colonel response
+argument-shouting	template	<no flags>	Did you hear any shouting?	exact	argument with colonel response
 
 Did you argue with the colonel? (after the newspaper is found)
 argument-found-colonel	template	x_newspaper	did you argue with the colonel	exact	argument with colonel given newspaper response
@@ -1261,9 +1264,15 @@ bedtime-what-time	template	<no flags>	What time did you go to bed?	exact	alibi r
 bedtime-when	template	<no flags>	When did you go to bed?	exact	alibi response
 bedtime-early	template	<no flags>	Did you go to bed early?	exact	alibi response
 bedtime-retire	template	<no flags>	What time did you retire?	exact	alibi response
-bedtime-arthur	arthur	<no flags>	What time did you go to bed?	prefix	Millicent and I were together in the music room at half past ten, and I turned in
-bedtime-sarah	sarah	<no flags>	What time did you go to bed?	prefix	At half past ten I was reading
+bedtime-arthur	arthur	<no flags>	What time did you go to bed?	prefix	About eleven, old boy
+bedtime-sarah	sarah	<no flags>	What time did you go to bed?	prefix	Not until after half past eleven
 bedtime-mellors	mellors	<no flags>	What time did you go to bed?	prefix	I was in my cottage alone all evening, and in bed by ten o'clock
+
+When did <suspect> go to bed?
+bedtime-other-arthur	template	<no flags>	When did Arthur go to bed?	exact	arthur bedtime response
+bedtime-other-millicent	template	<no flags>	When did Millicent go to bed?	exact	millicent bedtime response
+bedtime-other-sarah	template	<no flags>	What time did Sarah go to bed?	exact	sarah bedtime response
+bedtime-other-redvers	template	<no flags>	When did Redvers retire?	exact	redvers bedtime response
 
 Did anyone come through the pantry?
 pantry-passage-question	template	<no flags>	Did anyone come through the pantry?	exact	pantry passage response

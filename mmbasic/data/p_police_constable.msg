@@ -81,6 +81,9 @@ long as you need me to."
 to the edges of the drive since I arrived, for whatever good that will do you
 now."
 
++(arthur/millicent/sarah/redvers) +(bed/retire/retired)
+"Couldn't say, sir. I only came on this morning."
+
 horse | +bay +hunter
 "I haven't seen the animal, sir - the stables are round the side and I've not
 left the gate."
@@ -93,7 +96,7 @@ the gate, so I couldn't say what state it's in."
 "That's yours, sir, isn't it? I came up from the village on my bicycle -
 left it propped up behind the wall, sir."
 
-+you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
++you +(outside/outdoors) -(see/hear/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
 "I've been out here on the drive since I came on this morning, sir,
 which is what I'm posted for. Last night I was nowhere near the
 house."
@@ -112,7 +115,7 @@ time."
 "Couldn't say, sir. I only came on this morning. I'm told the tall
 gentleman arrived by cab yesterday afternoon, but that's all I know."
 
-+(bang/bangs/shot/shots) (time/what/when) (hear/heard)
++(bang/bangs/shot) (time/what/when) hear
 "Wasn't here last night, sir, so I couldn't say. You'd want someone
 who was in the house."
 

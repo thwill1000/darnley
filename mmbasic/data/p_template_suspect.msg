@@ -126,11 +126,11 @@ perfume
 perfume
 "perfume response"
 
-+colonel +argue
++(colonel/hear) +(argue/shout/voices)
 !requires x_newspaper
 "argument with colonel given newspaper response"
 
-+colonel +argue
++(colonel/hear) +(argue/shout/voices)
 "argument with colonel response"
 
 +(die/bullet/bullets/wound/cause) | +how +murder
@@ -223,6 +223,18 @@ stacked furniture
 +arthur +(sleep/stay/stayed/staying)
 "arthur sleeping response"
 
++arthur +(bed/retire/retired)
+"arthur bedtime response"
+
++millicent +(bed/retire/retired)
+"millicent bedtime response"
+
++sarah +(bed/retire/retired)
+"sarah bedtime response"
+
++redvers +(bed/retire/retired)
+"redvers bedtime response"
+
 +dressing +gown | +dressinggown
 "dressing gown response"
 
@@ -247,7 +259,7 @@ daimler car motor saloon garage
 +were +you +(in/on/at) -with +(room/study/lounge/hall/kitchen/pantry/terrace/pond/garden/grounds/outside/lawn/cottage)
 "were you in room response"
 
-+you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
++you +(outside/outdoors) -(see/hear/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
 "outside response"
 
 (dinner/supper/coffee)
@@ -266,7 +278,7 @@ daimler car motor saloon garage
 +why +(here/visiting/visit) | +here what brings
 "why here response"
 
-+(bang/bangs/shot/shots) when (hear/heard)
++(bang/bangs/shot) when hear
 "bang/shot timeline response"
 
 +door +(slam/slammed/slamming/slams)

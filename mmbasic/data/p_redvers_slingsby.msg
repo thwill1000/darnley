@@ -123,7 +123,7 @@ perfume
 perfume
 "Scent? I've no use for it, and no notion who wears what in this house."
 
-+colonel +argue
++(colonel/hear) +(argue/shout/voices)
 !requires x_newspaper
 He exhales slowly, some of the bluster gone out of him.@
 @
@@ -132,7 +132,7 @@ we argued - about my Peruvian silver, and what Darnley's own advice
 had cost me. I asked him for a loan to cover it. Heated, I'll grant
 you, but a damned sight short of murder."
 
-+colonel +argue
++(colonel/hear) +(argue/shout/voices)
 "Argue? Good God, no. We talked business, as old friends do, and Darnley always
 did talk at the top of his voice. If someone heard raised voices, that's all it
 was."
@@ -265,6 +265,12 @@ what I'm used to."
 "The young pup has the east guest room. Got there before I did, which
 is why I ended up bunking with the servants."
 
++(arthur/millicent/sarah) +(bed/retire/retired)
+"No idea. I left them to it at ten and went into the study."
+
++(redvers/you) +(bed/retire/retired)
+"Straight after I left Darnley at half past ten. Asleep by eleven."
+
 +servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
 "Ask the butler. I gather the staff doubled up in his pantry to make room for me
 - nobody consulted me, and I'd have taken a sofa and been damned glad of it."
@@ -290,7 +296,7 @@ than nobody at all, I suppose."
 hour, then Darnley's study from ten o'clock to half past ten. After that the servants'
 quarters, where I went straight to bed. What the devil is this in aid of?"
 
-+you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
++you +(outside/outdoors) -(see/hear/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
 "Outside? Only from the cab to the front door when I arrived, man.
 Indoors the rest of the time, and damned glad of it in that weather."
 
@@ -330,7 +336,7 @@ that couldn't wait."
 this, but it couldn't wait. I'd rather not go into the particulars -
 suffice it to say Darnley and I had matters to discuss."
 
-+(bang/bangs/shot/shots) (time/what/when) (hear/heard)
++(bang/bangs/shot) (time/what/when) hear
 "There was only the one bang so far as I heard, and I'll tell you
 what caused it - I left Darnley's study at half past ten and the door slammed behind me.
 Heavy door, stiff spring. If someone heard a second noise later, it's news to

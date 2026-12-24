@@ -136,7 +136,7 @@ say what a handkerchief smells of."
 perfume
 "The ladies' toilet articles are not a matter for me, sir."
 
-+colonel +argue
++(colonel/hear) +(argue/shout/voices)
 "It is not my place to comment on the family's private business, sir.
 I will say the atmosphere at dinner was not entirely comfortable, and
 I withdrew once the port had been served in the billiard room."
@@ -277,6 +277,9 @@ room and shared my pantry."
 +arthur +(sleep/stay/stayed/staying)
 "Mr. Coniston has the east guest room, sir."
 
++(arthur/millicent/sarah/redvers) +(bed/retire/retired)
+"I could not say, sir. I had retired to my pantry shortly after half past ten."
+
 +dressing +gown | +dressinggown
 "Mr. Coniston was in his dressing gown and slippers when he woke me at
 twenty to midnight, sir. I thought nothing of it at the time, given the hour."
@@ -311,7 +314,7 @@ matters."
 Then the kitchen for my own supper and the boots, and my pantry from
 shortly after half past ten until Mr. Coniston woke me at twenty to midnight."
 
-+you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
++you +(outside/outdoors) -(see/hear/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
 "Only when Mr. Coniston and I went round to the french window, sir.
 Otherwise I was indoors all evening."
 
@@ -347,7 +350,7 @@ doors."
 arrangement with the Colonel. Sir Redvers arrived later in the
 afternoon, by cab from the station, quite unannounced."
 
-+(bang/bangs/shot/shots) (time/what/when) (hear/heard)
++(bang/bangs/shot) (time/what/when) hear
 "I was disturbed by a bang at about half past ten, sir - a door slamming, I
 assumed, given the tempers on display that evening - and thought no
 more of it. I heard nothing further myself; I was woken directly by
@@ -462,9 +465,8 @@ instead."
 
 +study -drinks (locked/sealed) anyone door
 "I have turned it over in my mind and I confess I cannot account
-for it, sir. I keep my own keys on me, as I told you, and the
-Colonel's was on his person. I do not see how anyone could have got
-in or out."
+for it, sir. I keep my own keys on me, and the Colonel's were in the locks,
+on the inside. I do not see how anyone could have got in or out."
 
 +(window/glass) +(broken/hole/locked/study) -(stone/rock/kitchen/gate/orchard) | +bullet +hole | +(get/got/enter/entered/broken) +study how
 "Mr. Coniston broke it, sir - he ran on ahead and was there a couple of seconds

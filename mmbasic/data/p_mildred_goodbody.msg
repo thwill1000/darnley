@@ -126,7 +126,7 @@ bottles on dressing tables, ask Norah - she does the bedrooms."
 perfume
 "Upstairs business, dear. Ask Norah, she does the bedrooms."
 
-+colonel +argue
++(colonel/hear) +(argue/shout/voices)
 "Not that I saw, dear, I keep to my kitchen. All I know is Sir Redvers
 turned up yesterday without a word of warning, and I had to stretch the
 dinner for him."
@@ -253,6 +253,10 @@ so me and Norah mucked in with Mr. B. in his pantry."
 +arthur +(sleep/stay/stayed/staying)
 "In the east guest room, dear - the blue one."
 
++(arthur/millicent/sarah/redvers) +(bed/retire/retired)
+"Couldn't tell you, dear. We were tucked up in the pantry not long after half
+past ten."
+
 +dressing +gown | +dressinggown
 "Mr. Coniston, dear? Yes - he turned up at the pantry in his dressing
 gown and slippers when he came to wake Mr. B. That's all I saw of him."
@@ -285,7 +289,7 @@ too much to see to in the kitchen this morning."
 - and Mr. B.'s pantry once we went to bed. I don't set foot in the grand
 rooms."
 
-+you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
++you +(outside/outdoors) -(see/hear/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
 "Not a step, dear - it was far too cold. I was in my kitchen all
 evening and then asleep in Mr. B.'s pantry."
 
@@ -317,7 +321,7 @@ and woke up Mr. B., but I couldn't hear what it was about."
 turned up without a word of warning in the afternoon, and I had to
 stretch the dinner for him."
 
-+(bang/bangs/shot/shots) (time/what/when) (hear/heard)
++(bang/bangs/shot) (time/what/when) hear
 "There was a loud bang about half past ten, dear, gave me quite a turn. Then
 I was woken by another one at twenty past eleven by the clock - I
 remember looking straight at it. Didn't think much of either at the
