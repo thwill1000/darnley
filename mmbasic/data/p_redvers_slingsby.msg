@@ -67,7 +67,7 @@ ago. Couldn't tell you about any others."
 
 chopin | +music -room | +music +morning
 "Music? I'm no judge of it, old man, and I heard none last night.
-I was asleep by 11:00."
+I was asleep by eleven o'clock."
 
 +womens shoes
 "Don't ask me, old man. I couldn't tell one woman's shoe from another
@@ -98,19 +98,19 @@ he said it to my face - we were friends twenty years."
 
 study +(tantalus/brandy/port/drinks) glass colonel
 "Darnley poured himself a drink while we talked - I'd had my fill of port in
-the billiard room. I left him to it at 10:30. What he did after that I couldn't
+the billiard room. I left him to it at half past ten. What he did after that I couldn't
 tell you."
 
 billiards bookcase port (glass/glasses)
 "A game of billiards and some port. Darnley, young Coniston and myself,
-until 9:30 or so. Tidying up after is the servants' business."
+until half past nine or so. Tidying up after is the servants' business."
 
 +(ashtray/ashtrays) (cigar/cheroot)
 "I smoke my pipe and the occasional Havana. Don't ask me who else uses
 the ashtrays."
 
 key
-"Never saw a key. I left by the hall door at 10:30 and
+"Never saw a key. I left by the hall door at half past ten and
 slammed it behind me - I didn't lock it, and I'd no cause to."
 
 handkerchief
@@ -142,7 +142,7 @@ was."
 in to look."
 
 +last +(see/speak) +(colonel/him) -(night/evening/yesterday)
-"10:30, when I left the study. Alive and well, I'll swear to it - that's the
+"half past ten, when I left the study. Alive and well, I'll swear to it - that's the
 last I saw of him."
 
 +colonel +arthur +opinion
@@ -287,7 +287,7 @@ than nobody at all, I suppose."
 
 +were +you +(in/on/at) -with +(room/study/lounge/hall/kitchen/pantry/terrace/pond/garden/grounds/outside/lawn/cottage)
 "Rooms? The billiard room for a game and some port, the lounge for half an
-hour, then Darnley's study from 10:00 to 10:30. After that the servants'
+hour, then Darnley's study from ten o'clock to half past ten. After that the servants'
 quarters, where I went straight to bed. What the devil is this in aid of?"
 
 +you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
@@ -300,20 +300,20 @@ Afterwards port and a game of billiards, then the ladies in the lounge
 for half an hour."
 
 (suspicious/suspiciously/unusual/strange/peculiar/ordinary/odd)
-"Nothing. I left Darnley at 10:30, went to bed and slept like
+"Nothing. I left Darnley at half past ten, went to bed and slept like
 a log. If anything went on after that, I was in no position to see
 it."
 
 -dinner events yesterday murder last happened happened statement
 "I arrived yesterday afternoon, without warning, to see Darnley on
 business. He asked me to stay, so I had dinner with the family and
-young Coniston. Afterwards - at about 9:00 - we gentlemen had a game
+young Coniston. Afterwards - at about nine o'clock - we gentlemen had a game
 and some port in the billiard room, then we joined the ladies in the
 lounge for half an hour.@
 @
-Darnley and I left the others at 10:00 and chatted about our
+Darnley and I left the others at ten o'clock and chatted about our
 business for a while. The discussion was very friendly and I left
-Darnley alive at 10:30.@
+Darnley alive at half past ten.@
 @
 I was sleeping in the servants' quarters and went to bed straight
 away. Having had a bit to drink I slept very soundly and heard
@@ -332,16 +332,16 @@ suffice it to say Darnley and I had matters to discuss."
 
 +(bang/bangs/shot/shots) (time/what/when) (hear/heard)
 "There was only the one bang so far as I heard, and I'll tell you
-what caused it - I left Darnley's study at 10:30 and the door slammed behind me.
+what caused it - I left Darnley's study at half past ten and the door slammed behind me.
 Heavy door, stiff spring. If someone heard a second noise later, it's news to
-me. I was asleep by 11:00."
+me. I was asleep by eleven o'clock."
 
 +door +(slam/slammed/slamming/slams)
-"The one at 10:30? That was the study door slamming behind me when I left.
+"The one at half past ten? That was the study door slamming behind me when I left.
 Heavy door, stiff spring."
 
 -you +(when/time) +(die/murder)
-"No idea. I left Darnley alive at 10:30 and was asleep by 11:00.
+"No idea. I left Darnley alive at half past ten and was asleep by eleven o'clock.
 Billingsgate woke me at midnight with the news."
 
 +arthur +(confirm/corroborate/vouch/alibi/with) you | +arthur +where +was
@@ -353,7 +353,7 @@ no notice of the young pup's comings and goings."
 movements."
 
 +sarah -affair +(confirm/corroborate/vouch/alibi/with) you | +sarah -affair +where +was
-"Haven't the foggiest. I was asleep myself by 11:00, or near enough."
+"Haven't the foggiest. I was asleep myself by eleven o'clock, or near enough."
 
 +redvers +(confirm/corroborate/vouch/alibi/with) you | +redvers +where +was
 "Vouch for myself? Damned if I know how you expect that to work, man.
@@ -372,9 +372,9 @@ cottage is, come to that."
 hard. That's all there is to it."
 
 -thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +(bed/retire/retired/sleep) +you
-"I left Darnley alive at 10:30 and it's damn nonsense to suggest I
+"I left Darnley alive at half past ten and it's damn nonsense to suggest I
 shot him with all the house awake and then waited to see what would
-happen. At 11:30 I was asleep like a good Christian, and the Devil
+happen. At half past eleven I was asleep like a good Christian, and the Devil
 take you if a fellow needs an alibi!"
 
 -thanks alone (confirm/confirmed) corroborate witness anyone time
@@ -428,11 +428,11 @@ of his, watchful sort of fellow. But that's guesswork, mind."
 Not my concern where it ended up."
 
 +arthur +study (ask/asked/open/door/window/key/knock/knocked/broken/find/found/go/went/when)
-"Couldn't tell you, man. I was asleep by 11:00 and heard nothing until
+"Couldn't tell you, man. I was asleep by eleven o'clock and heard nothing until
 Billingsgate woke me at midnight. Ask the young pup yourself."
 
 +study -drinks (locked/sealed) anyone door
-"I left by the hall door at 10:30 and heard it slam behind me -
+"I left by the hall door at half past ten and heard it slam behind me -
 I certainly didn't lock it. If it was locked afterwards, someone
 did that after I'd gone, and I couldn't tell you who or how."
 

@@ -106,12 +106,12 @@ letter
 study +(tantalus/brandy/port/drinks) glass colonel
 "The Colonel took a glass of port of an evening,
 and more when he was out of sorts, though I never knew it to affect him. It is
-not my place to say more than that. I withdrew a little after 9:00 and did not
+not my place to say more than that. I withdrew a little after nine o'clock and did not
 attend the study again, so I could not say what was taken from it last night."
 
 billiards bookcase port (glass/glasses)
 "I served port to the gentlemen in the billiard room - the Colonel, Sir
-Redvers and Mr. Coniston - and withdrew a little after 9:00. I have not been
+Redvers and Mr. Coniston - and withdrew a little after nine o'clock. I have not been
 in there since."
 
 +(ashtray/ashtrays) (cigar/cheroot)
@@ -147,7 +147,7 @@ rug, and I could not tell you from where the shot was fired."
 
 +last +(see/speak) +(colonel/him) -(night/evening/yesterday)
 "After dinner, sir, when I served port in the billiard room and withdrew, a
-little after 9:00. The next I saw of him was when Mr. Coniston and I found him
+little after nine o'clock. The next I saw of him was when Mr. Coniston and I found him
 in the study."
 
 +colonel +arthur +opinion
@@ -279,7 +279,7 @@ room and shared my pantry."
 
 +dressing +gown | +dressinggown
 "Mr. Coniston was in his dressing gown and slippers when he woke me at
-11:40, sir. I thought nothing of it at the time, given the hour."
+twenty to midnight, sir. I thought nothing of it at the time, given the hour."
 
 +servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
 "Mrs. Goodbody and young Norah have the servants' quarters upstairs as a rule,
@@ -307,9 +307,9 @@ examine it closely - my attention has been rather taken up with other
 matters."
 
 +were +you +(in/on/at) -with +(room/study/lounge/hall/kitchen/pantry/terrace/pond/garden/grounds/outside/lawn/cottage)
-"The dining room and the billiard room, sir, until a little after 9:00.
+"The dining room and the billiard room, sir, until a little after nine o'clock.
 Then the kitchen for my own supper and the boots, and my pantry from
-shortly after 10:30 until Mr. Coniston woke me at 11:40."
+shortly after half past ten until Mr. Coniston woke me at twenty to midnight."
 
 +you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
 "Only when Mr. Coniston and I went round to the french window, sir.
@@ -318,22 +318,22 @@ Otherwise I was indoors all evening."
 (dinner/supper/coffee)
 "I waited on the family, Sir Redvers and Mr. Coniston, sir - soup,
 roast pheasant and an apple charlotte. I served port in the billiard
-room and withdrew a little after 9:00."
+room and withdrew a little after nine o'clock."
 
 (suspicious/suspiciously/unusual/strange/peculiar/ordinary/odd)
 "Nothing, sir, until Mr. Coniston woke me. I was cleaning boots in the
-kitchen until the bang at 10:30, and saw no-one in that time."
+kitchen until the bang at half past ten, and saw no-one in that time."
 
 -dinner events yesterday murder last happened happened statement
 "Last night I waited on the family at dinner, sir - the family, Mr.
 Coniston and Sir Redvers - and withdrew after serving port in the
-billiard room, a little after 9:00. I took my own supper with Mrs.
-Goodbody and young Norah at 9:30 and cleaned boots in the kitchen
-until a loud bang at 10:30 - a door slamming, I assumed, given the
+billiard room, a little after nine o'clock. I took my own supper with Mrs.
+Goodbody and young Norah at half past nine and cleaned boots in the kitchen
+until a loud bang at half past ten - a door slamming, I assumed, given the
 tempers that evening. Shortly afterwards I retired to my pantry and
 heard nothing further.@
 @
-Mr. Coniston woke me at 11:40. He had found the study door locked
+Mr. Coniston woke me at twenty to midnight. He had found the study door locked
 and the Colonel not answering, with a key blocking the keyhole on
 the inside. We went out by the front door and round to the french
 window. Mr. Coniston ran on ahead and was there a couple of seconds
@@ -348,22 +348,22 @@ arrangement with the Colonel. Sir Redvers arrived later in the
 afternoon, by cab from the station, quite unannounced."
 
 +(bang/bangs/shot/shots) (time/what/when) (hear/heard)
-"I was disturbed by a bang at about 10:30, sir - a door slamming, I
+"I was disturbed by a bang at about half past ten, sir - a door slamming, I
 assumed, given the tempers on display that evening - and thought no
 more of it. I heard nothing further myself; I was woken directly by
-Mr. Coniston at 11:40 with word of the locked study. If there was a
+Mr. Coniston at twenty to midnight with word of the locked study. If there was a
 second sound before then, I'm afraid I slept through it."
 
 +door +(slam/slammed/slamming/slams)
-"I took the bang at about 10:30 for a door slamming, sir, given the tempers
+"I took the bang at about half past ten for a door slamming, sir, given the tempers
 that evening. I did not see which door."
 
 -you +(when/time) +(die/murder)
-"I couldn't say, sir. Mr. Coniston woke me at 11:40 and we found the
-Colonel then. I heard a bang at about 10:30, but I took it for a door."
+"I couldn't say, sir. Mr. Coniston woke me at twenty to midnight and we found the
+Colonel then. I heard a bang at about half past ten, but I took it for a door."
 
 +arthur +(confirm/corroborate/vouch/alibi/with) you | +arthur +where +was
-"I did not see Mr. Coniston again until he woke me at 11:40, sir.
+"I did not see Mr. Coniston again until he woke me at twenty to midnight, sir.
 I cannot vouch for his whereabouts in between."
 
 +millicent +(confirm/corroborate/vouch/alibi/with) you | +millicent +where +was
@@ -380,8 +380,8 @@ quarters to himself that night - Mrs. Goodbody, Norah and I were all
 down in my pantry, a floor below and out of earshot."
 
 +servant +(confirm/corroborate/vouch/alibi/with) you | +servant +where +was
-"Mrs. Goodbody and young Norah were with me from 9:30 - in the kitchen
-until a little after 10:30, and then in my pantry. I couldn't swear to
+"Mrs. Goodbody and young Norah were with me from half past nine - in the kitchen
+until a little after half past ten, and then in my pantry. I couldn't swear to
 their whereabouts after we all retired, though - I was asleep myself
 until Mr. Coniston woke me."
 
@@ -394,11 +394,11 @@ does not come up to the house after dark unless sent for."
 - a fever. It was a sad time for the house."
 
 -thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +(bed/retire/retired/sleep) +you
-"I was with Mrs. Goodbody and young Norah, in the kitchen from 9:30 until the
-bang at 10:30, and in my pantry shortly after."
+"I was with Mrs. Goodbody and young Norah, in the kitchen from half past nine until the
+bang at half past ten, and in my pantry shortly after."
 
 -thanks alone (confirm/confirmed) corroborate witness anyone time
-"We three were together from 9:30, sir - in the kitchen, and then in my
+"We three were together from half past nine, sir - in the kitchen, and then in my
 pantry - and I could vouch for that much. Once we had all fallen
 asleep, however, I could not swear to anyone's whereabouts - my own
 included."
@@ -454,7 +454,7 @@ afterwards to try the catch. Beyond that I couldn't tell you anything - I never
 saw where it came from, nor where it landed."
 
 +arthur +study (ask/asked/open/door/window/key/knock/knocked/broken/find/found/go/went/when)
-"Mr. Coniston woke me at about 11:40, sir. He said he had come down for a smoke,
+"Mr. Coniston woke me at about twenty to midnight, sir. He said he had come down for a smoke,
 seen a light under the study door and could get no answer. I offered to try my
 own keys, but he said the keyhole was blocked by the Colonel's key on the
 inside, so they would have been of no use. We went round to the french window
@@ -481,7 +481,7 @@ Mellors informs me he was seen off the grounds."
 +(front/main/entrance) +(door/doors)
 "The front door is left on the latch until the Colonel retires, sir - he
 preferred to see to it himself, and he did not go up last night. I turned in at
-10:30 and did not look at it again. Mr. Coniston and I went out by it when we
+half past ten and did not look at it again. Mr. Coniston and I went out by it when we
 went round to the french window, and it opened without any difficulty."
 
 +(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
@@ -489,7 +489,7 @@ went round to the french window, and it opened without any difficulty."
 The bolt is rusted. We have to go the long way around."
 
 +(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)
-"Unlocked, sir, by long custom. I was cleaning boots in that kitchen until 10:30
+"Unlocked, sir, by long custom. I was cleaning boots in that kitchen until half past ten
 and it was not locked then."
 
 +pantry +(through/past/pass/passed/passing/walk/walked/cross/crossed/anyone)
@@ -560,7 +560,7 @@ family, sir. I have nothing further to say on the matter."
 +(money/mining/business/much) ask troubles redvers colonel
 "I could not say what passed between the Colonel and Sir Redvers,
 sir. I understand from the family that they were closeted in the
-study together for some while after 10:00, but it is not my place to
+study together for some while after ten o'clock, but it is not my place to
 listen at doors. I will say Sir Redvers arrived rather suddenly
 yesterday, without prior arrangement, which struck me as unusual for
 a gentleman of his standing."
@@ -571,8 +571,8 @@ household will give you whatever assistance it can - you have my
 word on that, at least."
 
 +(cold/snow/snowing/snowed/snowfall/weather) yesterday (evening/last/night)
-"Bitter, sir, quite bitter. It began to snow a little after 3:00 pm yesterday
-afternoon and fell heavily until shortly after 7:00 pm, and has not fallen
+"Bitter, sir, quite bitter. It began to snow a little after three o'clock yesterday
+afternoon and fell heavily until shortly after seven o'clock, and has not fallen
 since. It has been a trial for the outdoor staff, though I dare say it has been
 of some use to you in tracking footprints."
 

@@ -50,7 +50,7 @@ thing I find the statue in the pond. Told Mr. B. Seems plain enough."
 thing about the big house, let alone how to get at the Colonel."
 
 poacher
-"Not this weather. Snow shows every track, and I saw none on my rounds at 8:00.
+"Not this weather. Snow shows every track, and I saw none on my rounds at eight o'clock.
 Ask what you like, I've not been bothered by anybody."
 
 +(statue/statues) +(missing/sunken/fourth/gone)
@@ -112,7 +112,7 @@ him and his guests is nothing to do with me."
 "Shot. That's what I was told. I wasn't there."
 
 +last +(see/speak) +(colonel/him) -(night/evening/yesterday)
-"Not yesterday evening, that's certain - I was at my cottage from 8:00."
+"Not yesterday evening, that's certain - I was at my cottage from eight o'clock."
 
 +colonel +arthur +opinion
 "Never saw the two of them together. Not my business."
@@ -226,11 +226,11 @@ inch thick on that tarpaulin, if you care to look."
 poking about other people's motors."
 
 +were +you +(in/on/at) -with +(room/study/lounge/hall/kitchen/pantry/terrace/pond/garden/grounds/outside/lawn/cottage)
-"Not the house. I was in my cottage from 8:00 and in bed by 10:00. Never
+"Not the house. I was in my cottage from eight o'clock and in bed by ten o'clock. Never
 go past the kitchen door up there."
 
 +you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
-"On my rounds at 8:00, same as every night, out in the coverts. After that I was
+"On my rounds at eight o'clock, same as every night, out in the coverts. After that I was
 in my cottage until morning."
 
 (dinner/supper/coffee)
@@ -238,12 +238,12 @@ in my cottage until morning."
 
 (suspicious/suspiciously/unusual/strange/peculiar/ordinary/odd)
 "Saw nothing, and I'd have seen it. Snow shows every track and there
-wasn't one on my rounds at 8:00. After that I was in my cottage."
+wasn't one on my rounds at eight o'clock. After that I was in my cottage."
 
 -dinner events yesterday murder last happened happened statement
-"Last night I did my last rounds at 8:00, out through the coverts behind my
+"Last night I did my last rounds at eight o'clock, out through the coverts behind my
 cottage. I saw nothing suspicious and no tracks in the new snow. I spent the
-rest of the evening at home and went to bed at 10:00. I didn't hear any strange
+rest of the evening at home and went to bed at ten o'clock. I didn't hear any strange
 noises. It wasn't the weather for poachers."
 
 +arrive +arrive
@@ -251,8 +251,8 @@ noises. It wasn't the weather for poachers."
 up in the afternoon, in a black temper, in the snow."
 
 +(bang/bangs/shot/shots) (time/what/when) (hear/heard)
-"I heard nothing of the sort. I was in my cottage alone from 8:00
-and in bed by 10:00. Whatever bangs or shots you're on about,
+"I heard nothing of the sort. I was in my cottage alone from eight o'clock
+and in bed by ten o'clock. Whatever bangs or shots you're on about,
 they didn't reach me out there - or if they did, I slept through
 the lot."
 
@@ -260,7 +260,7 @@ the lot."
 "Slamming doors is house business. I heard nothing at my cottage."
 
 -you +(when/time) +(die/murder)
-"No idea. I was in bed by 10:00 and slept through whatever it was."
+"No idea. I was in bed by ten o'clock and slept through whatever it was."
 
 +arthur +(confirm/corroborate/vouch/alibi/with) you | +arthur +where +was
 "Don't know the man's business. I was in my cottage."
@@ -294,7 +294,7 @@ alone, same as always."
 with me."
 
 -thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +(bed/retire/retired/sleep) +you
-"I was in my cottage alone all evening, and in bed by 10:00, and I
+"I was in my cottage alone all evening, and in bed by ten o'clock, and I
 don't give a tinker's
 curse if you believe me or not. If you look for my tracks to the big
 house, you won't find them."
@@ -356,7 +356,7 @@ get an answer from me."
 do with me - I was in my cottage the whole time."
 
 intruder | +anyone +(outside/outdoors)
-"Nobody. Snow shows every track and I saw none on my rounds at 8:00.
+"Nobody. Snow shows every track and I saw none on my rounds at eight o'clock.
 Only the tramp two days back, and I ran him off."
 
 +(front/main/entrance) +(door/doors)
@@ -419,7 +419,7 @@ what you're asking. But get on with your job. I've nothing to hide
 from you or anyone else."
 
 +(cold/snow/snowing/snowed/snowfall/weather) yesterday (evening/last/night)
-"Cold. Came on about three yesterday and kept on heavy till a bit after 7:00 pm,
+"Cold. Came on about three yesterday and kept on heavy till a bit after seven o'clock in the evening,
 then cleared. Bad for the game, snow like this - drives 'em to ground. Nothing
 else to say about it."
 

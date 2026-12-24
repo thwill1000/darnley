@@ -21,7 +21,7 @@ outside doors are left open all hours - we live in the country."
 
 knife | rm | +r +m | hare
 "That's Mr. Mellors' knife, for the game - he brought it round with a hare
-around 5:00 pm and left it on the board. He's not the only one who's used it,
+around five o'clock in the afternoon and left it on the board. He's not the only one who's used it,
 mind. I skinned the hare with it myself."
 
 (cigarette/cigar/cheroot/smoke/humidor)
@@ -62,7 +62,7 @@ lane myself. How'd he get at the master's gun in a locked study?"
 go creeping about shooting gentlemen."
 
 poacher
-"I thought the shot at 11:20 was poachers, dear, and paid it no mind, though
+"I thought the shot at twenty past eleven was poachers, dear, and paid it no mind, though
 I lay awake a good while after. If you want to know who's prowling, have a word
 with Mr. Mellors."
 
@@ -293,21 +293,21 @@ evening and then asleep in Mr. B.'s pantry."
 "I cooked, dear, and Norah and I washed up. It was clear soup, roast
 pheasant and an apple charlotte to follow, and I had to stretch it
 for Sir Redvers turning up without warning. We servants had our own
-supper at 9:30."
+supper at half past nine."
 
 (suspicious/suspiciously/unusual/strange/peculiar/ordinary/odd)
-"Nothing, dear. I was asleep till a shot woke me at 11:20 by my clock,
+"Nothing, dear. I was asleep till a shot woke me at twenty past eleven by my clock,
 and I took it for poachers. Mr. Coniston turned up a while later
 in his dressing gown and slippers to wake Mr. B."
 
 -dinner events yesterday murder last happened happened statement
-"Last night I cooked and washed up with Norah. At about 10:30 I heard a
+"Last night I cooked and washed up with Norah. At about half past ten I heard a
 loud bang, which gave me quite a shock. Not long after we went to bed; me and
 Norah on the camp beds by the door and Mr. B. in his own bed behind the curtain.
 We had to muck in with
 Mr. B. because Sir Redvers had turned up unexpectedly and taken our room.@
 @
-I was woken up by a shot at 11:20 (according to my clock); the others
+I was woken up by a shot at twenty past eleven (according to my clock); the others
 were still asleep. I didn't bother 'cos I thought it was poachers.
 A while later Mr. Coniston turned up in his dressing gown and slippers
 and woke up Mr. B., but I couldn't hear what it was about."
@@ -318,19 +318,19 @@ turned up without a word of warning in the afternoon, and I had to
 stretch the dinner for him."
 
 +(bang/bangs/shot/shots) (time/what/when) (hear/heard)
-"There was a loud bang about 10:30, dear, gave me quite a turn. Then
-I was woken by another one at 11:20 by the clock - I
+"There was a loud bang about half past ten, dear, gave me quite a turn. Then
+I was woken by another one at twenty past eleven by the clock - I
 remember looking straight at it. Didn't think much of either at the
 time, what with the hour and the season - you do get all sorts of
 bangs and pops on a cold night like that."
 
 +door +(slam/slammed/slamming/slams)
-"I heard a bang at about 10:30 that gave me quite a turn, dear. I took
+"I heard a bang at about half past ten that gave me quite a turn, dear. I took
 it for a door slamming, and so did Mr. B., but I couldn't tell you
 which door."
 
 -you +(when/time) +(die/murder)
-"I couldn't tell you, dear. A shot woke me at 11:20 by my clock and I
+"I couldn't tell you, dear. A shot woke me at twenty past eleven by my clock and I
 thought it was poachers. Mr. Coniston turned up a while later."
 
 +arthur +(confirm/corroborate/vouch/alibi/with) you | +arthur +where +was
@@ -352,8 +352,8 @@ that night, nowhere near him."
 
 +servant +(confirm/corroborate/vouch/alibi/with) you | +servant +where +was
 "We was all three together, dear - me, Norah and Mr. B., in the kitchen
-and then in his pantry, from 9:30. Course, we was asleep not long after
-10:30, so I couldn't swear to any of us till the shot woke me at 11:20."
+and then in his pantry, from half past nine. Course, we was asleep not long after
+half past ten, so I couldn't swear to any of us till the shot woke me at twenty past eleven."
 
 +(mellors/gamekeeper) +(confirm/corroborate/vouch/alibi/with) you | +(mellors/gamekeeper) +where +was
 "Nothing to do with me, dear. Mr. Mellors keeps to his cottage of an
@@ -364,9 +364,9 @@ evening, same as always. I couldn't vouch for him one way or another."
 told. Poor mite."
 
 -thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +(bed/retire/retired/sleep) +you
-"We was all three together - me, Norah and Mr. B. - in the kitchen from 9:30
-until the bang at 10:30, then in Mr. B.'s pantry soon after. We was asleep by
-10:45, but the shot at 11:20 woke me, and I lay awake after - neither of them
+"We was all three together - me, Norah and Mr. B. - in the kitchen from half past nine
+until the bang at half past ten, then in Mr. B.'s pantry soon after. We was asleep by
+quarter to eleven, but the shot at twenty past eleven woke me, and I lay awake after - neither of them
 stirred till Mr. Coniston came."
 
 -thanks alone (confirm/confirmed) corroborate witness anyone time
@@ -423,7 +423,7 @@ what you will."
 study window. I wasn't there, mind. I was with young Norah in the pantry."
 
 +arthur +study (ask/asked/open/door/window/key/knock/knocked/broken/find/found/go/went/when)
-"I couldn't tell you, dear. A bang woke me at 11:20 by my clock, and a
+"I couldn't tell you, dear. A bang woke me at twenty past eleven by my clock, and a
 while later Mr. Coniston came to wake Mr. B. in his dressing gown and
 slippers. I couldn't hear what it was about."
 
@@ -454,7 +454,7 @@ Everyone has to go around the front."
 otherwise. We live in the country."
 
 +pantry +(through/past/pass/passed/passing/walk/walked/cross/crossed/anyone)
-"Nobody, dear. The shot woke me at 11:20 by my clock and I lay listening a good
+"Nobody, dear. The shot woke me at twenty past eleven by my clock and I lay listening a good
 while after. With three of us sleeping in that room I'd have heard anyone
 crossing it. The only one who came in was Mr. Coniston, later on, to wake Mr. B."
 

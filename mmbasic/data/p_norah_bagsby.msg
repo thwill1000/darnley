@@ -302,7 +302,7 @@ servants' quarters for him."
 
 +(bang/bangs/shot/shots) (time/what/when) (hear/heard)
 "Just before we went to bed there was a bang - about
-10:30, I think. Mrs. G. said it was a door. I didn't hear anything
+half past ten, I think. Mrs. G. said it was a door. I didn't hear anything
 after that, sir, I was asleep."
 
 +door +(slam/slammed/slamming/slams)
@@ -331,7 +331,7 @@ up so sudden - Mrs. G. and me and Mr. B. were all down in the
 butler's pantry that night, nowhere near him."
 
 +servant +(confirm/corroborate/vouch/alibi/with) you | +servant +where +was
-"We was all together from 9:30, sir - in the kitchen first, then Mr.
+"We was all together from half past nine, sir - in the kitchen first, then Mr.
 B.'s pantry - me, Mrs. G. and Mr. B. I couldn't say for certain what
 anyone got up to after we all dropped off, though."
 

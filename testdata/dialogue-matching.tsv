@@ -55,7 +55,7 @@ weather-arthur	arthur	<no flags>	When did it snow?	prefix	Beastly cold, isn't it
 weather-sarah	sarah	<no flags>	When did it snow?	prefix	Dreadfully cold. It snowed heavily from about the middle of the afternoon
 weather-millicent	millicent	<no flags>	When did it snow?	prefix	Isn't it awful? It began snowing soon after Arthur and I came in
 weather-redvers	redvers	<no flags>	When did it snow?	prefix	Damnable. It was coming down when I arrived
-weather-billingsgate	billingsgate	<no flags>	When did it snow?	prefix	Bitter, sir, quite bitter. It began to snow a little after 3:00 pm
+weather-billingsgate	billingsgate	<no flags>	When did it snow?	prefix	Bitter, sir, quite bitter. It began to snow a little after three o'clock
 weather-goodbody	goodbody	<no flags>	When did it snow?	prefix	Cold enough to freeze the milk, dear. It came down thick
 weather-bagsby	bagsby	<no flags>	When did it snow?	prefix	Ever so cold, sir. It snowed ever so hard
 weather-mellors	mellors	<no flags>	When did it snow?	prefix	Cold. Came on about three yesterday
@@ -643,7 +643,7 @@ records-template-records	template	<no flags>	records	exact	gramophone response
 records-template-question	template	<no flags>	Who played records in the morning room?	exact	gramophone response
 records-sarah	sarah	<no flags>	records	prefix	The gramophone?
 records-millicent	millicent	<no flags>	records	prefix	We have a gramophone in the morning room.
-records-arthur	arthur	<no flags>	records	prefix	When I went to bed at 11:00
+records-arthur	arthur	<no flags>	records	prefix	When I went to bed at eleven o'clock
 records-redvers	redvers	<no flags>	records	prefix	Couldn't say, old man.
 
 Who had drinks in the study?
@@ -986,7 +986,7 @@ time-death-found	template	<no flags>	When was he found dead?	exact	time of death
 time-death-last-night	template	<no flags>	What time did he die last night?	exact	time of death response
 time-death-billingsgate	billingsgate	<no flags>	When did the colonel die?	prefix	I couldn't say, sir. Mr. Coniston woke me
 time-death-arthur	arthur	<no flags>	When did the colonel die?	prefix	Couldn't say exactly, old boy
-time-death-goodbody	goodbody	<no flags>	When did the colonel die?	prefix	I couldn't tell you, dear. A shot woke me at 11:20
+time-death-goodbody	goodbody	<no flags>	When did the colonel die?	prefix	I couldn't tell you, dear. A shot woke me at twenty past eleven
 
 Tell me about the master bedroom
 master-bedroom-tell	template	<no flags>	Tell me about the master bedroom	exact	master bedroom response
@@ -1051,7 +1051,7 @@ When did you last see/speak with the Colonel?
 last-see-spoke	template	<no flags>	When was the last time you spoke to the deceased?	exact	last saw colonel response
 last-see-colonel	template	<no flags>	When did you last see the Colonel?	exact	last saw colonel response
 last-see-sarah	sarah	<no flags>	When did you last see your husband?	prefix	I last saw Sebastian when he went into the study
-last-see-redvers	redvers	<no flags>	When did you last see Darnley?	prefix	10:30, when I left the study.
+last-see-redvers	redvers	<no flags>	When did you last see Darnley?	prefix	half past ten, when I left the study.
 
 'shoes' with wear or size selects the footwear entry
 shoes-wear	template	<no flags>	Do you always wear those shoes?	exact	shoes wear response
@@ -1068,7 +1068,7 @@ Did you slam the door?
 door-slam	template	<no flags>	Did you slam the door?	exact	door slam response
 door-slam-time	template	<no flags>	Did you slam the door at 10:30?	exact	door slam response
 door-slam-hear	template	<no flags>	Did you hear a door slam?	exact	door slam response
-door-slam-redvers	redvers	<no flags>	Did you slam the door at 10:30?	prefix	The one at 10:30?
+door-slam-redvers	redvers	<no flags>	Did you slam the door at 10:30?	prefix	The one at half past ten?
 
 Who is Millicent's mother?
 millicent-mother-question	template	<no flags>	Who is Millicent's mother?	exact	millicent's mother response
@@ -1138,7 +1138,7 @@ were-you-outside-redvers	redvers	<no flags>	Were you outside?	prefix	Outside? On
 were-you-outside-billingsgate	billingsgate	<no flags>	Were you outside?	prefix	Only when Mr. Coniston and I went round to the french window
 were-you-outside-goodbody	goodbody	<no flags>	Were you outside?	prefix	Not a step, dear - it was far too cold.
 were-you-outside-bagsby	bagsby	<no flags>	Were you outside?	prefix	No, sir. I never went further than the kitchen
-were-you-outside-mellors	mellors	<no flags>	Were you outside?	prefix	On my rounds at 8:00, same as every night
+were-you-outside-mellors	mellors	<no flags>	Were you outside?	prefix	On my rounds at eight o'clock, same as every night
 were-you-outside-constable	constable	<no flags>	Were you outside?	prefix	I've been out here on the drive since I came on this morning
 
 Did you see anything suspicious?
@@ -1153,7 +1153,7 @@ suspicious-boots	template	<no flags>	is there anything odd about the boots	exact
 suspicious-sarah	sarah	<no flags>	did you see anything suspicious	prefix	Nothing, Inspector. The only things out of the ordinary
 suspicious-millicent	millicent	<no flags>	did you see anything suspicious	prefix	Nothing I'd call suspicious.
 suspicious-arthur	arthur	<no flags>	did you see anything suspicious	prefix	Nothing at the time, old boy.
-suspicious-redvers	redvers	<no flags>	did you see anything suspicious	prefix	Nothing. I left Darnley at 10:30
+suspicious-redvers	redvers	<no flags>	did you see anything suspicious	prefix	Nothing. I left Darnley at half past ten
 suspicious-billingsgate	billingsgate	<no flags>	did you see anything suspicious	prefix	Nothing, sir, until Mr. Coniston woke me.
 suspicious-goodbody	goodbody	<no flags>	did you see anything suspicious	prefix	Nothing, dear. I was asleep till a shot
 suspicious-bagsby	bagsby	<no flags>	did you see anything suspicious	prefix	Nothing, sir, honest.
@@ -1214,8 +1214,8 @@ where-billingsgate-constable	billingsgate	<no flags>	where is the constable	exac
 Did Arthur ask you to open the study door?
 arthur-study-door	template	<no flags>	Did Arthur ask you to open the study door?	exact	arthur study response
 arthur-study-time	template	<no flags>	What time did Arthur go to the study?	exact	arthur study response
-arthur-study-billingsgate	billingsgate	<no flags>	Did Arthur ask you to open the study door?	prefix	Mr. Coniston woke me at about 11:40, sir.
-arthur-study-arthur	arthur	<no flags>	What time did you go to the study?	prefix	About 11:35, old boy
+arthur-study-billingsgate	billingsgate	<no flags>	Did Arthur ask you to open the study door?	prefix	Mr. Coniston woke me at about twenty to midnight, sir.
+arthur-study-arthur	arthur	<no flags>	What time did you go to the study?	prefix	About twenty-five to twelve, old boy
 
 Tell me about the orchard gate
 orchard-gate-door	template	<no flags>	tell me about the orchard door	exact	orchard gate response
@@ -1261,9 +1261,9 @@ bedtime-what-time	template	<no flags>	What time did you go to bed?	exact	alibi r
 bedtime-when	template	<no flags>	When did you go to bed?	exact	alibi response
 bedtime-early	template	<no flags>	Did you go to bed early?	exact	alibi response
 bedtime-retire	template	<no flags>	What time did you retire?	exact	alibi response
-bedtime-arthur	arthur	<no flags>	What time did you go to bed?	prefix	Millicent and I were together in the music room at 10:30, and I turned in
-bedtime-sarah	sarah	<no flags>	What time did you go to bed?	prefix	At 10:30 I was reading
-bedtime-mellors	mellors	<no flags>	What time did you go to bed?	prefix	I was in my cottage alone all evening, and in bed by 10:00
+bedtime-arthur	arthur	<no flags>	What time did you go to bed?	prefix	Millicent and I were together in the music room at half past ten, and I turned in
+bedtime-sarah	sarah	<no flags>	What time did you go to bed?	prefix	At half past ten I was reading
+bedtime-mellors	mellors	<no flags>	What time did you go to bed?	prefix	I was in my cottage alone all evening, and in bed by ten o'clock
 
 Did anyone come through the pantry?
 pantry-passage-question	template	<no flags>	Did anyone come through the pantry?	exact	pantry passage response
@@ -1272,7 +1272,7 @@ pantry-passage-walk	template	<no flags>	Did anybody walk through the pantry?	exa
 pantry-passage-cross	template	<no flags>	Could someone have crossed the pantry?	exact	pantry passage response
 pantry-place-butler	template	<no flags>	where is the butler's pantry	exact	arnold response
 pantry-place-tell	template	<no flags>	Tell me about the pantry	exact	wildcard response
-pantry-passage-goodbody	goodbody	<no flags>	Did anyone come through the pantry?	prefix	Nobody, dear. The shot woke me at 11:20
+pantry-passage-goodbody	goodbody	<no flags>	Did anyone come through the pantry?	prefix	Nobody, dear. The shot woke me at twenty past eleven
 pantry-passage-bagsby	bagsby	<no flags>	Did anyone come through the pantry?	prefix	I was asleep, sir, so I couldn't say.
 pantry-passage-billingsgate	billingsgate	<no flags>	Did anyone come through the pantry?	prefix	I was asleep until Mr. Coniston woke me, sir.
 pantry-passage-arthur	arthur	<no flags>	Did anyone come through the pantry?	prefix	I went in to wake Billingsgate

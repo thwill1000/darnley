@@ -65,7 +65,7 @@ gramophone | (record/records)
 piano | duets | chopin | +music -room | +music +morning
 "Which piano? Arthur and I played duets on the music room piano for a
 while after dinner. I remember that later, Sarah said she intended
-to play the morning room piano. I woke up at about 11:15 and heard
+to play the morning room piano. I woke up at about quarter past eleven and heard
 Sarah still playing a Chopin nocturne. She was having difficulty and
 repeated the same piece again and again."
 
@@ -281,7 +281,7 @@ even last night."
 
 +were +you +(in/on/at) -with +(room/study/lounge/hall/kitchen/pantry/terrace/pond/garden/grounds/outside/lawn/cottage)
 "Which room do you mean? After dinner I was in the lounge with Sarah, and
-then in the music room with Arthur, playing duets, until about 10:30. After
+then in the music room with Arthur, playing duets, until about half past ten. After
 that I went up to my bedroom and stayed there."
 
 +you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
@@ -303,14 +303,14 @@ over and over, but that's all."
 in the lounge. The men joined us for half an hour, and then Arthur
 and I went into the music room and played duets.@
 @
-At about 10:30 there was a loud noise - probably a poacher - and I
+At about half past ten there was a loud noise - probably a poacher - and I
 looked at my watch and decided to go to bed. Arthur stayed in the
 music room and I went upstairs, where I saw Sir Redvers going into
 the servants' quarters. Sarah was on the landing and said she was
 going to play the piano in the morning room and hoped it wouldn't
 disturb me. I went to my room and stayed there.@
 @
-I woke at about 11:15 by the bedside clock and heard Sarah still
+I woke at about quarter past eleven by the bedside clock and heard Sarah still
 playing a Chopin nocturne, the same part repeated over and over. I
 went back to sleep for a few minutes until there was a bang - a door
 slamming, I thought.@
@@ -326,22 +326,22 @@ arrived in the afternoon, quite unannounced - he hasn't stayed here
 in years, so it was a surprise to us all."
 
 +(bang/bangs/shot/shots) (time/what/when) (hear/heard)
-"There was a noise at about 10:30 - I assumed a poacher, and rather
-hoped Mellors would catch him. Then I woke again around 11:15 and
+"There was a noise at about half past ten - I assumed a poacher, and rather
+hoped Mellors would catch him. Then I woke again around quarter past eleven and
 heard Sarah still at the piano, and a few minutes after that there was another
 bang. I really can't say what either one was, only that there were the two of
 them, the best part of an hour apart."
 
 +door +(slam/slammed/slamming/slams)
-"I took the bang at 10:30 for a poacher, and the later one for a door slamming.
+"I took the bang at half past ten for a poacher, and the later one for a door slamming.
 I couldn't tell you which door."
 
 -you +(when/time) +(die/murder)
-"I really couldn't say. I woke at about 11:15 and heard Sarah playing the piano,
+"I really couldn't say. I woke at about quarter past eleven and heard Sarah playing the piano,
 and shortly afterwards there was a bang, but I took it for a door."
 
 +arthur +(confirm/corroborate/vouch/alibi/with) you | +arthur +where +was
-"Until 10:30, certainly - we were playing duets the whole
+"Until half past ten, certainly - we were playing duets the whole
 time. After that I went up to bed, so I couldn't tell you what he
 got up to on his own."
 
@@ -372,8 +372,8 @@ that. If you mean Sarah, she's my stepmother; Daddy married her two years
 ago. I scarcely remember my mother, to be honest."
 
 -thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +(bed/retire/retired/sleep) +you
-"I was with Arthur in the music room at 10:30 and, naturally, I was
-alone in bed at 11:30."
+"I was with Arthur in the music room at half past ten and, naturally, I was
+alone in bed at half past eleven."
 
 -thanks alone (confirm/confirmed) corroborate witness anyone time
 "No, I don't imagine anyone can vouch for me lying alone in my own
@@ -447,7 +447,7 @@ find - well. I wasn't there to see it."
 
 intruder | +anyone +(outside/outdoors)
 "I never saw anyone who didn't belong here, Inspector. But I was in
-bed from 10:30 - how would I know who was about?"
+bed from half past ten - how would I know who was about?"
 
 +(front/main/entrance) +(door/doors)
 "Daddy always bolted it himself when he went up - he never trusted anyone else

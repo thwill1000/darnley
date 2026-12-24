@@ -56,10 +56,10 @@ banging, and thought no more of it."
 "I don't know what you're talking about."
 
 gramophone | (chopin/record/records) | +music -room | +music +morning
-"When I went to bed at 11:00, the gramophone was playing a Chopin
+"When I went to bed at eleven o'clock, the gramophone was playing a Chopin
 nocturne. The morning room was otherwise empty. Later the record
 appeared to be stuck. It was still playing when I went downstairs
-shortly after 11:30."
+shortly after half past eleven."
 
 piano | duets
 "After dinner Millicent and I played duets on the piano in the music
@@ -134,7 +134,7 @@ picked a fight with the man on the happiest day of my life."
 wound in the front of his shirt. Beyond that I'm no doctor."
 
 +last +(see/speak) +(colonel/him) -(night/evening/yesterday)
-"When Slingsby asked him into the study at 10:00. Millicent and I went off to
+"When Slingsby asked him into the study at ten o'clock. Millicent and I went off to
 the music room, and I didn't see him again until Billingsgate and I found him
 on the rug."
 
@@ -281,9 +281,9 @@ though, given the circumstances."
 +were +you +(in/on/at) -with +(room/study/lounge/hall/kitchen/pantry/terrace/pond/garden/grounds/outside/lawn/cottage)
 "Which room, old boy? After dinner it was the billiard room for a frame or
 two, then the lounge with the ladies, then the music room with Millicent
-from about 10:00. She went up at 10:30 and I stayed on there with a cigar
-until 11:00. After that my own room, until I came down to the lounge at
-about 11:35."
+from about ten o'clock. She went up at half past ten and I stayed on there with a cigar
+until eleven o'clock. After that my own room, until I came down to the lounge at
+about twenty-five to twelve."
 
 +you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
 "Only when Billingsgate and I went round to the french window, old
@@ -305,17 +305,17 @@ round to the kitchen door."
 "I was down for the weekend to ask Colonel Darnley for permission to
 marry Millicent. I popped the question to the old boy in the
 afternoon and he agreed. After dinner we fellows had a little
-billiards, then joined the ladies for coffee. At about 10:00 Sir
+billiards, then joined the ladies for coffee. At about ten o'clock Sir
 Redvers, who'd turned up out of the blue after lunch, broke up the
 party by asking Darnley into the study, and Millicent and I went to
 the music room and played duets.@
 @
-There was a bang at about 10:30 - Millicent thought a poacher, I
+There was a bang at about half past ten - Millicent thought a poacher, I
 thought a door - and she decided to go to bed. I stayed on with a
-cigar and went up at 11:00, through the morning room, where the
+cigar and went up at eleven o'clock, through the morning room, where the
 gramophone was playing a Chopin nocturne to an empty room.@
 @
-I couldn't sleep. At about 11:30 there was another bang, a door I
+I couldn't sleep. At about half past eleven there was another bang, a door I
 thought, so I came down for a cigar in the lounge and noticed a
 light under the study door. It was locked and nobody answered, and
 the keyhole was blocked by a key on the other side. So I got
@@ -338,18 +338,18 @@ actually. Worked up my nerve all afternoon before I finally asked him
 - and he said yes, would you believe it."
 
 +(bang/bangs/shot/shots) (time/what/when) (hear/heard)
-"Let me think. There was a bang at about 10:30, while
+"Let me think. There was a bang at about half past ten, while
 Millicent and I were in the music room - door slamming, I assumed - and then
-another, later, around 11:30, when I was lying awake in my room. Can't say I
+another, later, around half past eleven, when I was lying awake in my room. Can't say I
 thought much of it at the time. Two bangs, one house full of nerves - hardly
 conclusive, is it?"
 
 +door +(slam/slammed/slamming/slams)
-"I took the first bang, at about 10:30, for a door slamming, old boy.
+"I took the first bang, at about half past ten, for a door slamming, old boy.
 I was in the music room with Millicent at the time."
 
 -you +(when/time) +(die/murder)
-"Couldn't say exactly, old boy. I heard a noise at about 11:30 - a door,
+"Couldn't say exactly, old boy. I heard a noise at about half past eleven - a door,
 I thought - and Billingsgate and I found him not long afterwards."
 
 +arthur +(confirm/corroborate/vouch/alibi/with) you | +arthur +where +was
@@ -357,7 +357,7 @@ I thought - and Billingsgate and I found him not long afterwards."
 old boy. You'll have to take my word for it."
 
 +millicent +(confirm/corroborate/vouch/alibi/with) you | +millicent +where +was
-"Absolutely - we were together in the music room from 10:00 until 10:30,
+"Absolutely - we were together in the music room from ten o'clock until half past ten,
 playing duets. I'd stake my life on that much."
 
 +sarah -affair +(confirm/corroborate/vouch/alibi/with) you | +sarah -affair +where +was
@@ -381,9 +381,9 @@ you a thing about his evening."
 ancient history, old boy."
 
 -thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +(bed/retire/retired/sleep) +you
-"Millicent and I were together in the music room at 10:30, and I
-turned in at about 11:00. I don't
-know how anyone can be expected to have an alibi for 11:30.
+"Millicent and I were together in the music room at half past ten, and I
+turned in at about eleven o'clock. I don't
+know how anyone can be expected to have an alibi for half past eleven.
 Certainly a single gentleman could never admit to one, if you follow
 my meaning."
 
@@ -451,7 +451,7 @@ last night. But don't quote me, old boy."
 Not that big, but it did the job. Can't think it matters where it ended up."
 
 +(arthur/you) +study (ask/asked/open/door/window/key/knock/knocked/broken/find/found/go/went/when)
-"About 11:35, old boy - I came down for a cigar and noticed a light
+"About twenty-five to twelve, old boy - I came down for a cigar and noticed a light
 under the study door. Knocked, no answer, and the keyhole was blocked
 with the key on the inside. Billingsgate offered his own keys, but
 there was no point, so we went round to the french window."

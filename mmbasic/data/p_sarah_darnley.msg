@@ -57,7 +57,7 @@ done it out of spite."
 vagrant from the lane managing that."
 
 poacher
-"When I heard the noise at 11:30 I took it for poachers. I can't tell you now
+"When I heard the noise at half past eleven I took it for poachers. I can't tell you now
 why I was so sure."
 
 +(statue/statues) +(missing/sunken/fourth/gone)
@@ -73,13 +73,13 @@ schubert
 are asking about Schubert."
 
 gramophone | (record/records)
-"The gramophone? I was in the morning room from about 10:40 until
-11:30 playing Chopin nocturnes on the piano. It's possible I played a record,
+"The gramophone? I was in the morning room from about twenty to eleven until
+half past eleven playing Chopin nocturnes on the piano. It's possible I played a record,
 but I don't remember doing so."
 
 piano | chopin | +music -room | +music +morning
 "If you mean the morning room piano, I was playing Chopin nocturnes on it from
-about 10:40 until I heard the bang at 11:30. I was on my own throughout
+about twenty to eleven until I heard the bang at half past eleven. I was on my own throughout
 and no-one else came into the room."
 
 +womens shoes
@@ -159,7 +159,7 @@ I could."
 
 +last +(see/speak) +(colonel/husband/him) -(night/evening/yesterday)
 "I last saw Sebastian when he went into the study with Sir Redvers, a little
-after 10:00. I heard them quarrelling afterwards, but I never saw him again."
+after ten o'clock. I heard them quarrelling afterwards, but I never saw him again."
 
 +(colonel/husband) +arthur +opinion
 "I couldn't tell you what Sebastian thought of him, Inspector. I'm told he gave
@@ -309,9 +309,9 @@ but I wish it hadn't."
 
 +were +you +(in/on/at) -with +(room/study/lounge/hall/kitchen/pantry/terrace/pond/garden/grounds/outside/lawn/cottage)
 "After dinner I was in the lounge, with Millicent and then the gentlemen.
-I stayed there a few minutes after the noise at 10:30, then went upstairs
+I stayed there a few minutes after the noise at half past ten, then went upstairs
 to the morning room, where I played the piano on my own until about
-11:30."
+half past eleven."
 
 +you +(outside/outdoors) -(see/hear/heard/anyone) | +you +(go/went/step/stepped/leave/left) +(out/house)
 "No, Inspector. I was in the lounge and then the morning room all
@@ -325,8 +325,8 @@ announce."
 
 (suspicious/suspiciously/unusual/strange/peculiar/ordinary/odd)
 "Nothing, Inspector. The only things out of the ordinary were the
-noises - a bang at about 10:30, which I took for Sir Redvers leaving
-the study, and something like a shot around 11:30, which I took for
+noises - a bang at about half past ten, which I took for Sir Redvers leaving
+the study, and something like a shot around half past eleven, which I took for
 poachers."
 
 -dinner events yesterday murder last happened happened statement
@@ -341,7 +341,7 @@ the hall and banging it.@
 I stayed in the lounge a few minutes and then went upstairs, where I
 met Millicent on the landing. She said she had left Arthur in the
 music room and was going to bed. I went into the morning room and
-played Chopin nocturnes on the piano until about 11:30, when I heard
+played Chopin nocturnes on the piano until about half past eleven, when I heard
 a noise like a shot which I took for poachers. Then I decided it
 was time for bed.@
 @
@@ -356,19 +356,19 @@ afternoon, in the middle of the snow, and Sebastian asked him to
 stay."
 
 +(bang/bangs/shot/shots) (time/what/when) (hear/heard)
-"There was a loud noise while I was still downstairs - about 10:30,
+"There was a loud noise while I was still downstairs - about half past ten,
 I should think - which I took for Sir Redvers leaving the study none
-too gently. Then later, around 11:30, I heard something else while I
+too gently. Then later, around half past eleven, I heard something else while I
 was in the morning room - more like a shot, if I'm honest, though at
 the time I told myself it was poachers. The two were quite distinct, Inspector."
 
 +door +(slam/slammed/slamming/slams)
-"Do you mean the noise at about 10:30? I took it for Sir Redvers leaving
+"Do you mean the noise at about half past ten? I took it for Sir Redvers leaving
 the study and banging the door behind him. I didn't see it done."
 
 -you +(when/time) +(die/murder)
 "I couldn't tell you, Inspector. I heard a noise like a shot at about
-11:30 and thought it was poachers. I only learned the truth afterwards."
+half past eleven and thought it was poachers. I only learned the truth afterwards."
 
 +arthur +(confirm/corroborate/vouch/alibi/with) you | +arthur +where +was
 "I really couldn't say what Arthur got up to. I went upstairs soon
@@ -381,7 +381,7 @@ was waking Sir Redvers."
 
 +sarah -affair +(confirm/corroborate/vouch/alibi/with) you | +sarah -affair +where +was
 "Vouch for myself? Apart from a word with Millicent on the landing, I was quite 
-alone after 10:00, Inspector, so I'm afraid there's no-one but me to ask."
+alone after ten o'clock, Inspector, so I'm afraid there's no-one but me to ask."
 
 +redvers +(confirm/corroborate/vouch/alibi/with) you | +redvers +where +was
 "I've no idea what Sir Redvers did after he left the study. I didn't
@@ -400,8 +400,8 @@ I'm sure I couldn't tell you."
 girl, long before I knew the family. I never met her."
 
 -thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +(bed/retire/retired/sleep) +you
-"At 10:30 I was reading and drinking coffee in the lounge - on my
-own, I'm afraid. At 11:30 I was playing the piano in the morning
+"At half past ten I was reading and drinking coffee in the lounge - on my
+own, I'm afraid. At half past eleven I was playing the piano in the morning
 room - also alone, alas! Soon after that I started getting ready for
 bed. I don't suppose it looks too good?"
 
