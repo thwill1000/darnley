@@ -7,3 +7,4 @@
 - Add option to show location illustration on each entry
 - Obfuscate walkthrough
 - Support more than one wildcard response
+- Add a CLUES verb to remind the player what clues they have found
