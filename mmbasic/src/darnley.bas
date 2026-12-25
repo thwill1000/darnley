@@ -21,7 +21,7 @@ If Mm.Device$ = "MMB4L" And get_option$("nogfx") = "0" And get_option$("script")
   Option Simulate PicoMiteVGA
 EndIf
 
-Const VERSION = 100001 ' v1.0-alpha.1
+Const VERSION = 100300 ' v1.0.0
 Const NUM_ACCUSE_REPLIES = count_data%("accuse_reply_data")
 
 Const advent.file$ = "darnley" ' Required by 'script.inc'
