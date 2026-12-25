@@ -250,6 +250,10 @@ cottage. I saw nothing suspicious and no tracks in the new snow. I spent the
 rest of the evening at home and went to bed at ten o'clock. I didn't hear any strange
 noises. It wasn't the weather for poachers."
 
++(afternoon/lunch) +(afternoon/lunch) +(yesterday/after) -(snow/cold/weather/arrive/engagement/marriage) you (do/did/doing/go/went/happened)
+"Out on the grounds, same as any day. Took a hare up to the kitchen late
+in the afternoon."
+
 +arrive +arrive
 "The young gentleman came for luncheon yesterday. The tall one turned
 up in the afternoon, in a black temper, in the snow."
@@ -422,7 +426,7 @@ afternoon."
 what you're asking. But get on with your job. I've nothing to hide
 from you or anyone else."
 
-+(cold/snow/snowing/snowed/snowfall/weather) yesterday (evening/last/night)
++(cold/snow/weather) yesterday (evening/last/night)
 "Cold. Came on about three yesterday and kept on heavy till a bit after seven o'clock in the evening,
 then cleared. Bad for the game, snow like this - drives 'em to ground. Nothing
 else to say about it."

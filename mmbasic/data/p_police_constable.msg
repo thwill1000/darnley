@@ -16,6 +16,9 @@ the household and yourself."
 poacher
 "Nothing of the sort to report at the gate, sir. I only came on this morning."
 
++(shoes/boots) +(you/your) (wear/wearing/wore/size)
+"Tens, sir. Police issue, and nowhere near warm enough for standing about in."
+
 study +(tantalus/brandy/port/drinks) glass colonel
 "Couldn't say, sir. I only came on duty this morning, so whatever was drunk last
 night, I wasn't here to see it."
@@ -173,7 +176,7 @@ I wasn't here at the time."
 "Glad to have you here, sir. I'll keep the drive clear and pass
 along anyone who needs to come through."
 
-+(cold/snow/snowing/snowed/snowfall/weather) yesterday (evening/last/night)
++(cold/snow/weather) yesterday (evening/last/night)
 "Bitter, sir. It was lying thick when I came on, though nothing coming down - I
 couldn't tell you when it stopped. I can't feel my feet, if I'm honest."
 

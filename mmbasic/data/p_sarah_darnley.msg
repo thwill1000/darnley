@@ -107,9 +107,9 @@ Peruvian shares."
 letter
 "My husband said something to me about having to write a letter. I
 understood it was for Arthur - or was it Sir Redvers? Afterwards
-Arthur and Millicent both told me that Sebastian agreed to the marriage, and
-Redvers said that he and Sebastian had sorted out their business; so
-I'm at a loss about the letter."
+Arthur and Millicent both told me that Sebastian agreed to the marriage,
+and this morning Sir Redvers told me that he and Sebastian had sorted out
+their business; so I'm at a loss about the letter."
 
 study +(tantalus/brandy/port/drinks) glass colonel
 "Sebastian liked a glass of port when he was out of sorts. After a quarrel he
@@ -361,6 +361,11 @@ I was getting changed when I heard Billingsgate rush upstairs to
 wake Sir Redvers, and Millicent came into my room from hers. And the
 rest you know."
 
++(afternoon/lunch) +(afternoon/lunch) +(yesterday/after) -(snow/cold/weather/arrive/engagement/marriage) you (do/did/doing/go/went/happened)
+"Arthur and Millicent walked the grounds after luncheon, Sir Redvers arrived
+unannounced in the snow, and by dinner Millicent was telling me that
+Sebastian had agreed to the match."
+
 +arrive +arrive
 "Arthur came down yesterday for luncheon, by arrangement - he had
 something to ask Sebastian. Sir Redvers arrived unannounced in the
@@ -566,7 +571,7 @@ realise it was quite so serious until now."
 perhaps. Ask whatever you must. I only hope it's over soon, for all
 our sakes."
 
-+(cold/snow/snowing/snowed/snowfall/weather) yesterday (evening/last/night)
++(cold/snow/weather) yesterday (evening/last/night)
 "Dreadfully cold. It snowed heavily from about the middle of the afternoon until
 shortly before dinner, and I confess the weather is the last thing on my mind
 just now, Inspector."

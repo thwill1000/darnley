@@ -317,8 +317,8 @@ out the [[green:sunken statue]] and, lying beside it, a [[green:revolver]].
 OBJ202_SUNKEN_STATUE
 !requires x_pond
 !provides x_statue
-The statue that is beneath the ice is the same as those on the
-pedestals. Stuck in a crevice of the statue is a soaked [[green:cheroot butt]].
+The statue beneath the ice is one of the same set as those on the
+pedestals. Stuck in one of its crevices is a soaked [[green:cheroot butt]].
 
 OBJ203_REVOLVER
 !requires x_pond
@@ -360,8 +360,8 @@ All these boots are polished clean except for a large mud-stained pair.
 
 OBJ212_FOOTPRINTS_KG
 !provides x_footprints_kg new_clue
-Flat-footed bootprints and slipper prints can be seen going to and from the
-kitchen and the outhouses.
+Flat-footed bootprints and slipper prints can be seen going in both directions
+between the kitchen and the outhouses.
 
 OBJ213_BED_MASTER
 The bed is large and ornate, with heavy mahogany posts. The sheets and quilted
@@ -482,9 +482,9 @@ broken pane.
 
 OBJ233_SHATTERED_GLASS
 !provides x_shattered_glass
-This is the glass from the broken french window pane. The shards are sharp, some
-almost as large as a man's hand, others fine as sand. Some of the pieces lie on
-top of others and half-hidden amongst them sits a [[green:small stone]].
+This is the glass from the broken french window pane. The shards are sharp,
+some almost as large as a man's hand, others fine as sand. Some of the pieces
+overlap, and half-hidden amongst them sits a [[green:small stone]].
 
 OBJ234_GRAMOPHONE
 !provides x_gramophone new_clue
@@ -529,8 +529,8 @@ OBJ243_FOOTPRINTS_DRIVE
 Flat-footed bootprints go east and west along the gravel path in front of the
 house. Slipper prints come from the house and head east and west along the path.
 Men's shoeprints come from the house and go west. Lady's shoeprints go to and
-from the front door and the tennis court. At the gate end of the drive hobnailed
-bootprints go between the west lawn and the stables.
+from the front door and the tennis court. At the gate end of the drive,
+hobnailed bootprints go between the west lawn and the stables.
 
 OBJ244_FOOTPRINTS_EW
 Flat-footed bootprints and slipper prints are visible in the snow heading around
@@ -565,7 +565,7 @@ Hobnailed bootprints can be seen in the snow going to and from the drive and the
 east lawn.
 
 OBJ249_FOOTPRINTS_EL
-Deep and purposeful, hobnailed bootprints can be seen in the snow going to and
+Deep, purposeful hobnailed bootprints can be seen in the snow going to and
 from the stables and the cottage.
 
 OBJ250_CIGARETTE_ENDS_GC

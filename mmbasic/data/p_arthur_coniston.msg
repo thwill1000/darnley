@@ -159,7 +159,7 @@ gathered? An ordinary sort of fellow, lucky enough to win
 Millicent's affection and, eventually, her father's blessing too."
 
 +redvers opinion
-"I scarcely know him but he seemed very angry with Darnley about
+"I scarcely know him, but he seemed very angry with Darnley about
 something. A dangerous fellow I should think."
 
 +(billingsgate/butler) opinion
@@ -338,6 +338,10 @@ was right. We found Darnley on the floor, shot, and the Colonel's
 keys in the locks of both the other doors. I'd noticed bootprints
 outside, so I went out and followed them round to the kitchen door,
 in my slippers."
+
++(afternoon/lunch) +(afternoon/lunch) +(yesterday/after) -(snow/cold/weather/arrive/engagement/marriage) you (do/did/doing/go/went/happened)
+"After luncheon Millicent showed me round the grounds until the snow came
+on, old boy. Later I went to see the Colonel in his study about marrying her."
 
 +arrive +arrive
 "I came down yesterday, in time for luncheon, old boy - by
@@ -554,7 +558,7 @@ lately. Best not read too much into that, though."
 +redvers +(money/mining/business/much) ask troubles colonel
 !requires x_newspaper
 "Ah - so you've found that, have you. Darnley mentioned yesterday that he'd
-put old Slingsby on to some Peruvian shares shares. Seemed rather keen to keep it quiet,
+put old Slingsby on to some Peruvian shares. Seemed rather keen to keep it quiet,
 if I'm honest, which I suppose is understandable."
 
 +(money/mining/business/much) ask troubles redvers colonel
@@ -566,7 +570,7 @@ a fellow discusses over billiards."
 honest. This house needs answers, and quickly, before everyone's
 nerves give out entirely."
 
-+(cold/snow/snowing/snowed/snowfall/weather) yesterday (evening/last/night)
++(cold/snow/weather) yesterday (evening/last/night)
 "Beastly cold, isn't it. It started coming down just after Millicent and I got
 in from our turn round the grounds, and it had stopped again by dinner. Not that
 anyone's thinking much about the weather today, present company excepted."

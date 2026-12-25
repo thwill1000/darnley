@@ -25,6 +25,10 @@ myself with, sir."
 (cigarette/cigar/cheroot/smoke/humidor)
 "I don't smoke. Colonel Darnley smoked cheroots - Burmah ones, sir."
 
++(revolver/gun) +last (see/there) when
+"Both revolvers were in their places when I saw to the study yesterday
+morning, sir. I had no occasion to look at the rack after that."
+
 revolver
 !requires x_revolver x_gunrack
 "Yes, sir - that will be the one missing from the Colonel's rack, unless I'm
@@ -37,8 +41,8 @@ master, kept in the study."
 
 revolver
 !requires x_gunrack
-"I had noticed one of the pair was missing from the rack, sir, though I
-couldn't say when it went, or by whose hand."
+"One of the pair is missing from the rack, sir, as you say. I couldn't
+tell you when it went, or by whose hand."
 
 (revolver/gun) | shoot shooting
 "The master kept a rack of sporting guns in the study, sir - revolvers
@@ -345,6 +349,10 @@ and found the catch fastened. Inside we found the Colonel on the
 rug, shot through the chest, and his keys in the locks of both
 doors."
 
++(afternoon/lunch) +(afternoon/lunch) +(yesterday/after) -(snow/cold/weather/arrive/engagement/marriage) you (do/did/doing/go/went/happened)
+"I served luncheon, sir. Miss Millicent and Mr. Coniston walked the grounds
+afterwards, and Sir Redvers arrived by cab while it was snowing."
+
 +arrive +arrive
 "Mr. Coniston arrived yesterday in time for luncheon, sir, by
 arrangement with the Colonel. Sir Redvers arrived later in the
@@ -572,7 +580,7 @@ a gentleman of his standing."
 household will give you whatever assistance it can - you have my
 word on that, at least."
 
-+(cold/snow/snowing/snowed/snowfall/weather) yesterday (evening/last/night)
++(cold/snow/weather) yesterday (evening/last/night)
 "Bitter, sir, quite bitter. It began to snow a little after three o'clock yesterday
 afternoon and fell heavily until shortly after seven o'clock, and has not fallen
 since. It has been a trial for the outdoor staff, though I dare say it has been

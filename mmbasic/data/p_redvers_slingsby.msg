@@ -326,6 +326,10 @@ away. Having had a bit to drink I slept very soundly and heard
 nothing until Billingsgate woke me at midnight to tell me about
 this terrible business."
 
++(afternoon/lunch) +(afternoon/lunch) +(yesterday/after) -(snow/cold/weather/arrive/engagement/marriage) you (do/did/doing/go/went/happened)
+"On a train and then in a cab for most of it, man. Got here in the thick
+of the snow, and Darnley asked me to stay."
+
 +arrive +arrive
 "Yesterday afternoon, by cab from the station - and in the middle of
 a snowstorm, damn it. No warning, I'll grant you, but it was business
@@ -519,7 +523,7 @@ you can show otherwise."
 affairs picked over, but I'd rather have it done properly than not
 at all. Get on with it, man."
 
-+(cold/snow/snowing/snowed/snowfall/weather) yesterday (evening/last/night)
++(cold/snow/weather) yesterday (evening/last/night)
 "Damnable. It was coming down when I arrived and the roads from the station were
 a nightmare. It had stopped by dinner, but the cold's only got worse since. Not
 that it's foremost in my mind at present."

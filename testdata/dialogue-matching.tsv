@@ -100,7 +100,7 @@ alibi-last-night	template	<no flags>	Where were you last night?	exact	alibi resp
 alibi-yesterday-evening-where	template	<no flags>	Where were you yesterday evening?	exact	alibi response
 alibi-bedtime	template	<no flags>	When did you go to bed?	exact	alibi response
 alibi-billingsgate	billingsgate	<no flags>	Where were you at 10:30?	prefix	I was with Mrs. Goodbody and young Norah, in the kitchen
-alibi-goodbody	goodbody	<no flags>	Where were you at the time of the murder?	prefix	We was all three together
+alibi-goodbody	goodbody	<no flags>	Where were you at the time of the murder?	prefix	We were all three together
 alibi-goodbody-awake	goodbody	<no flags>	alibi	contains	lay awake after
 
 Can anyone confirm your alibi?
@@ -195,6 +195,7 @@ What do you know about the missing revolver?
 gunrack-revolver	template	x_gunrack	revolver	exact	revolver response given gun rack
 gunrack-missing	template	x_gunrack	What do you know about the missing revolver?	exact	revolver response given gun rack
 gunrack-guns	template	x_gunrack	What guns are there in the house?	exact	guns in the house response
+revolver-last-seen	template	<no flags>	When was the revolver last seen?	exact	revolver last seen response
 
 What do you know about the revolver? (after revolver and gun rack examined)
 both-revolver	template	x_revolver,x_gunrack	revolver	exact	revolver response given pond revolver and gun rack
@@ -1066,6 +1067,7 @@ shoes-wear-arthur	arthur	<no flags>	Do you always wear those shoes?	prefix	Eight
 shoes-size-billingsgate	billingsgate	<no flags>	What size shoes do you wear?	prefix	Nines, sir, in plain black shoes kept polished as the position requires.
 shoes-muddy	template	<no flags>	muddy shoes	exact	ladys shoes response
 shoes-damp	template	<no flags>	Whose damp shoes are these?	exact	ladys shoes response
+shoes-size-constable	constable	<no flags>	What size shoes do you wear?	prefix	Tens, sir.
 
 Did you slam the door?
 door-slam	template	<no flags>	Did you slam the door?	exact	door slam response
@@ -1424,6 +1426,11 @@ dressing-gown-template	template	<no flags>	Was Arthur wearing a dressing gown?	e
 dressing-gown-goodbody	goodbody	<no flags>	Was Arthur wearing a dressing gown?	prefix	Mr. Coniston, dear?
 dressing-gown-billingsgate	billingsgate	<no flags>	Was Arthur wearing a dressing gown?	prefix	Mr. Coniston was in his dressing gown
 dressing-gown-arthur	arthur	<no flags>	Were you wearing a dressing gown?	prefix	My dressing gown?
+
+What did you do yesterday afternoon?
+afternoon-do	template	<no flags>	What did you do yesterday afternoon?	exact	afternoon response
+afternoon-happened	template	<no flags>	What happened yesterday afternoon?	exact	afternoon response
+afternoon-lunch	template	<no flags>	What did you do after lunch?	exact	afternoon response
 
 I accuse you! (but don't have all the clues)
 accuse-premature-short	template	<no flags>	accuse	exact	premature accusation response

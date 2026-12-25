@@ -35,6 +35,9 @@ knife | rm | +r +m
 (cigarette/cigar/cheroot/smoke/humidor)
 "smoking response"
 
++(revolver/gun) +last (see/there) when
+"revolver last seen response"
+
 revolver
 !requires x_revolver x_gunrack
 "revolver response given pond revolver and gun rack"
@@ -272,6 +275,9 @@ daimler car motor saloon garage
 -dinner events yesterday murder last happened happened statement
 "events response"
 
++(afternoon/lunch) +(afternoon/lunch) +(yesterday/after) -(snow/cold/weather/arrive/engagement/marriage) you (do/did/doing/go/went/happened)
+"afternoon response"
+
 +arrive +arrive
 "arrival response"
 
@@ -445,7 +451,7 @@ clues evidence found discovered proof
 -policeman +(police/scotland/yard/inspector/detective) investigation opinion here
 "investigation response"
 
-+(cold/snow/snowing/snowed/snowfall/weather) yesterday (evening/last/night)
++(cold/snow/weather) yesterday (evening/last/night)
 "weather response"
 
 +meet +(arthur/millicent/they/them/fiance/fiancee) (how/where/when)

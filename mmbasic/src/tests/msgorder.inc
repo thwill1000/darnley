@@ -100,7 +100,7 @@ End Function
 '                   "arthur coniston | yourself").
 ' @return           The canonical alternative-set string.
 Function msgorder.build_alt_set$(keyword$)
-  Local alts$(MAX_WORDS) Length 128, n%, i%, a$, idx% = 1
+  Local alts$(MAX_WORDS) Length 255, n%, i%, a$, idx% = 1
   Do
     a$ = str.trim$(Field$(keyword$, idx%, "|"))
     If a$ = "" Then Exit Do

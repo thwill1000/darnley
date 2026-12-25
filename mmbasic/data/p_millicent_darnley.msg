@@ -106,8 +106,8 @@ more than that."
 
 handkerchief
 "I'm always losing handkerchiefs so I suppose it could be mine. I
-don't remember when I lose them. I certainly wasn't in the summer
-house yesterday. Is it important?"
+don't remember when I lose them, and I've no idea where you picked
+that one up. Is it important?"
 
 perfume
 !requires x_handkerchief x_perfume
@@ -332,6 +332,10 @@ into Sarah's room and found her undressing there, and we went out
 onto the landing and found Billingsgate knocking up Sir Redvers at
 the door of the servants' quarters."
 
++(afternoon/lunch) +(afternoon/lunch) +(yesterday/after) -(snow/cold/weather/arrive/engagement/marriage) you (do/did/doing/go/went/happened)
+"After luncheon I showed Arthur round the grounds, and we came in as the
+snow began. He saw Daddy later on, and came to find me before dinner."
+
 +arrive +arrive
 "Arthur came for luncheon yesterday, by arrangement. Sir Redvers
 arrived in the afternoon, quite unannounced - he hasn't stayed here
@@ -535,7 +539,7 @@ not the sort of thing anyone discusses with me."
 horrid feeling, being looked at that way in one's own home. But I
 want whoever did this caught, so ask what you must."
 
-+(cold/snow/snowing/snowed/snowfall/weather) yesterday (evening/last/night)
++(cold/snow/weather) yesterday (evening/last/night)
 "Isn't it awful? It began snowing soon after Arthur and I came in from the
 garden, and stopped before dinner. Every footstep shows, I suppose - small
 mercies, given everything else."

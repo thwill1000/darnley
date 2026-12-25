@@ -316,6 +316,10 @@ were still asleep. I didn't bother 'cos I thought it was poachers.
 A while later Mr. Coniston turned up in his dressing gown and slippers
 and woke up Mr. B., but I couldn't hear what it was about."
 
++(afternoon/lunch) +(afternoon/lunch) +(yesterday/after) -(snow/cold/weather/arrive/engagement/marriage) you (do/did/doing/go/went/happened)
+"Luncheon to clear, dear, then dinner to get on with - and to stretch for
+Sir Redvers. Mr. Mellors brought me a hare around five."
+
 +arrive +arrive
 "Mr. Coniston came down for luncheon yesterday, dear. Sir Redvers
 turned up without a word of warning in the afternoon, and I had to
@@ -355,9 +359,10 @@ up so sudden - me and Norah and Mr. B. were all down in his pantry
 that night, nowhere near him."
 
 +servant +(confirm/corroborate/vouch/alibi/with) you | +servant +where +was
-"We was all three together, dear - me, Norah and Mr. B., in the kitchen
-and then in his pantry, from half past nine. Course, we was asleep not long after
-half past ten, so I couldn't swear to any of us till the shot woke me at twenty past eleven."
+"We were all three together, dear - me, Norah and Mr. B., in the kitchen
+and then in his pantry, from half past nine. Course, we were asleep not long
+after half past ten, so I couldn't swear to any of us till the shot woke me at
+twenty past eleven."
 
 +(mellors/gamekeeper) +(confirm/corroborate/vouch/alibi/with) you | +(mellors/gamekeeper) +where +was
 "Nothing to do with me, dear. Mr. Mellors keeps to his cottage of an
@@ -368,10 +373,10 @@ evening, same as always. I couldn't vouch for him one way or another."
 told. Poor mite."
 
 -thanks alibi | -thanks +murder +(time/when) | +yesterday you evening | +where +were +you | +(bed/retire/retired/sleep) +you
-"We was all three together - me, Norah and Mr. B. - in the kitchen from half past nine
-until the bang at half past ten, then in Mr. B.'s pantry soon after. We was asleep by
-quarter to eleven, but the shot at twenty past eleven woke me, and I lay awake after - neither of them
-stirred till Mr. Coniston came."
+"We were all three together - me, Norah and Mr. B. - in the kitchen from half
+past nine until the bang at half past ten, then in Mr. B.'s pantry soon after.
+We were asleep by quarter to eleven, but the shot at twenty past eleven woke me,
+and I lay awake after - neither of them stirred till Mr. Coniston came."
 
 -thanks alone (confirm/confirmed) corroborate witness anyone time
 "Well, there was the three of us together that evening, dear - the
@@ -521,7 +526,7 @@ talking business."
 you need to, dear, I've nothing to hide. Can't say the same for
 everyone in this house, mind."
 
-+(cold/snow/snowing/snowed/snowfall/weather) yesterday (evening/last/night)
++(cold/snow//weather) yesterday (evening/last/night)
 "Cold enough to freeze the milk, dear. It came down thick from the middle of the
 afternoon till just before dinner, and not a flake since. Still, keeps the
 larder fresh at least. Silver linings, as they say."

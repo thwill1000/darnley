@@ -9,10 +9,10 @@ with everything that's happened."
 "You're the Inspector, sir. I wasn't told your name - honest."
 
 slippers
-"I don't know whose slippers these are."
+"I don't know whose slippers those are, sir."
 
 boots
-"Mr. B. cleaned boots after dinner."
+"Mr. B. was cleaning boots after dinner, sir."
 
 knife | rm | +r +m
 "I never go near the knives, sir, that's not my part of the kitchen.
@@ -51,7 +51,7 @@ poacher
 poachers. I don't know anything about them, honest I don't."
 
 +(statue/statues) +(missing/sunken/fourth/gone)
-"I wasn't aware it was missing."
+"Missing, sir? I never knew, honest."
 
 (statue/statues)
 "I don't go near them, sir - they give me the shivers."
@@ -68,7 +68,7 @@ chopin | +music -room | +music +morning
 pantry and I was asleep before long."
 
 +womens shoes
-"These are Mrs. Sarah's shoes. I don't know when they were last worn."
+"Those are Mrs. Sarah's shoes, sir. I don't know when she last wore them."
 
 +boots +(size/sized) -(you/your/wear/wearing/wore)
 "Ever so big, sir, but I couldn't say what size. I don't look at men's boots."
@@ -195,8 +195,8 @@ which ones you mean."
 
 (pond/ice/frozen)
 "The pond, sir? I don't go down there if I can help it. It's ever
-so cold, and I don't much care for the ice - not since I slipped on
-it as a girl."
+so cold, and I don't much care for ice - not since I had a nasty fall
+on it as a girl."
 
 pipe
 "That's not mine, sir - I wouldn't know what to do with a pipe. I
@@ -297,6 +297,10 @@ room.@
 @
 Last thing was I woke when Mr. Coniston woke Mr. B., but I stayed
 where I was."
+
++(afternoon/lunch) +(afternoon/lunch) +(yesterday/after) -(snow/cold/weather/arrive/engagement/marriage) you (do/did/doing/go/went/happened)
+"Helping Mrs. G. and seeing to the fires, sir. Then I had to move my things
+out of the servants' quarters for Sir Redvers."
 
 +arrive +arrive
 "Mr. Coniston came yesterday, sir, and Sir Redvers after him - ever
@@ -487,7 +491,7 @@ know more than that."
 house. I haven't done anything wrong, sir, honest I haven't - I just
 get nervous with all the questions."
 
-+(cold/snow/snowing/snowed/snowfall/weather) yesterday (evening/last/night)
++(cold/snow/weather) yesterday (evening/last/night)
 "Ever so cold, sir. It snowed ever so hard from the middle of the afternoon and
 stopped before dinner. My hands are chapped something dreadful from all the
 extra fires we've had to lay."
