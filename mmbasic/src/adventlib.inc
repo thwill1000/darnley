@@ -75,30 +75,30 @@ Function count_data%(label$)
   Loop
 End Function
 
-Sub show_splash()
+Sub show_screen(fname$)
   If Not advent.has_gfx% Then Exit Sub
-  con.clear()
-  Local y% = Int((Mm.VRes - 240) / 2)
-  Const mode% = Choice(InStr(Mm.Device$, "PicoMiteVGA"), 4, -1)
-  Load Jpg adv.game_root$ + "/images/SPLASH_SCREEN.jpg", 0, y%, mode%
-  Const v$ = "v" + sys.format_version$(VERSION)
-  y% = Mm.VRes - Mm.Info(FontHeight) - y%
-  Text Mm.HRes - Len(v$) * Mm.Info(FontWidth),y%, v$
-  Local key$ = con.wait_for_key$(1000)
-  If key$ = "" Then
-    Text Mm.HRes / 2, y%, " PRESS A KEY ", C
-    key$ = con.wait_for_key$()
-  EndIf
-  con.clear()
-End Sub
 
-Sub show_end_screen()
-  If Not advent.has_gfx% Then Exit Sub
   con.clear()
-  Local y% = Int((Mm.VRes - 240) / 2)
+  Const fh% = Mm.Info(FontHeight)
   Const mode% = Choice(InStr(Mm.Device$, "PicoMiteVGA"), 4, -1)
-  Load Jpg adv.game_root$ + "/images/END_SCREEN.jpg", 0, y%, mode%
-  Local tmp$ = con.wait_for_key$()
+  Load Jpg adv.game_root$ + "/images/" + fname$, 0, 0, mode%
+
+  Local msg$(4) Length 32
+  msg$(1) = "(c) 1987-2026 Tom & Jim Williams"
+  msg$(2) = "   www.sockpuppetstudios.com    "
+  msg$(3) = "          v" + sys.format_version$(VERSION) + "          "
+  msg$(4) = "          PRESS A KEY           "
+  Local col%(4) = (Rgb(White), Rgb(Cyan), Rgb(Green), Rgb(Yellow))
+
+  Local i% = Bound(msg$(), 0), key$
+  Do While key$ = "" And Not sys.break_flag%
+    Colour col%(i%)
+    Text Mm.HRes / 2, Mm.VRes - fh% - 8, msg$(i%), C
+    Inc i%
+    If i% = Bound(msg$(), 1) + 1 Then i% = Bound(msg$(), 0)
+    key$ = con.wait_for_key$(2000)
+  Loop
+
   con.clear()
 End Sub
 
@@ -113,8 +113,7 @@ End Sub
 
 Sub show_intro(new_screen%)
   If new_screen% Then con.clear()
-  Const v$ = "v" + sys.format_version$(VERSION)
-  con.println("[[green:" + advent.title$ + " (" + v$ + ")]]")
+  con.println("[[green:" + advent.title$ + "]]")
   con.println()
   print_message_or_fail(Choice(con.WIDTH <= 40, "INTRO_40", "INTRO"))
   If new_screen% Then

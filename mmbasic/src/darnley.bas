@@ -41,7 +41,7 @@ state.reset()
 r = find_loc%("LOC017_DRIVE")
 r_old% = r
 
-show_splash()
+show_screen("SPLASH_SCREEN.jpg")
 show_intro(1)
 show_help(1)
 
@@ -262,7 +262,7 @@ Sub handle_new_accusation()
     con.println()
     con.show_more_prompt()
     con.clear()
-    show_end_screen()
+    show_screen("END_SCREEN.jpg")
     End
   EndIf
 
