@@ -40,10 +40,8 @@ jobs:
           export const APP_VERSION = "$VERSION-build.$BUILD_NUMBER";
           EOF
 
-      - name: Replace symlink with real directory content
-        run: |
-          rm -rf web/data
-          cp -r mmbasic/data web/data
+      - name: Copy shared game data into web app
+        run: node web/scripts/copy-shared-data.js
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

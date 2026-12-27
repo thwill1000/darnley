@@ -56,7 +56,7 @@ End Sub
 advdata.set_root(Mm.Info(Path) + "../../")
 advdata.init()
 
-Const DATA_FILE$ = adv.game_root$ + "data/advent.dat"
+Const DATA_FILE$ = adv.data_root$ + "advent.dat"
 Const NUM_Q% = count_advent_section%(DATA_FILE$, "!questions")
 Dim questions$(Max(NUM_Q%, 2))
 If read_advent_section%(DATA_FILE$, "!questions", questions$()) <> NUM_Q% Then Error "Question data mismatch"

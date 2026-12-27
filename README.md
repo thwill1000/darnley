@@ -71,7 +71,6 @@ September 2026 was joined by a (largely AI implemented) JavaScript SPA version.
   The MMBasic implementation.
 
   - `src/` contains the game entry point and implementation modules.
-  - `data/` contains the adventure and dialogue data.
   - `images/` contains the generated location and screen images.
   - `saves/` and `scripts/` contain saved games and walkthrough scripts.
   - `build.sh` creates the distributable package in `dist/`.
@@ -79,6 +78,7 @@ September 2026 was joined by a (largely AI implemented) JavaScript SPA version.
 ### shared/
   Resources shared by both editions.
 
+  - `data/` contains the canonical adventure and dialogue data.
   - `graphics/images/` contains source images used to generate edition-specific formats.
   - `graphics/prompts/` contains prompts used to generate the source images.
   - `graphics/convert-images.sh` generates JPEGs for MMBasic and WebP images for the web edition.
@@ -88,7 +88,7 @@ September 2026 was joined by a (largely AI implemented) JavaScript SPA version.
   The JavaScript SPA implementation.
 
   - `src/` contains the JavaScript application source.
-  - `data/` is a symlink to `mmbasic/data/`, shared by both editions.
+  - `data/` is generated from `../shared/data/` by the web lifecycle scripts and deploy workflow.
   - `images/` contains the web-optimised location and screen images.
   - `tests/` contains the Vitest test suite.
   - `scripts/` contains web build and generation utilities.

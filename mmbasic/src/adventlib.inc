@@ -337,7 +337,7 @@ Function verb_say()
   ' If it doesn't exist then use a fixed response from 'messages.dat'.
   Const target$ = obj_id$(obj_idx%)
   Const filename$ = LCase$(target$) + ".msg"
-  If Not Mm.Info(Exists File adv.game_root$ + "data/" + filename$) Then
+  If Not Mm.Info(Exists File adv.data_root$ + filename$) Then
     print_message_or_fail(UCase$(target$) + "_SAY_RESPONSE", 0, 1)
     Exit Function
   EndIf
@@ -437,7 +437,7 @@ End Function
 ' ineligible entry's body unread and must NOT decode - that content is
 ' never used.
 Function find_response%(filename$, topic_words$())
-  Open adv.game_root$ + "data/" + filename$ For Input As #1
+  Open adv.data_root$ + filename$ For Input As #1
 
   Local best_num_matches%, line_num%, num_matches%, s$
   Local requires$(MAX_WORDS) Length MAX_WORD_LENGTH
@@ -507,7 +507,7 @@ Sub print_response(filename$, line%)
     Exit Sub
   EndIf
 
-  Open adv.game_root$ + "data/" + filename$ For Input As #1
+  Open adv.data_root$ + filename$ For Input As #1
   Local i%, s$
   Do
     Line Input #1, s$
@@ -939,7 +939,7 @@ Function find_message%(tag$, requires$(), provides$(), first_line$, any%)
   Const fnbr% = 1
   Local s$, lines_consumed%
 
-  Open adv.game_root$ + "data/messages.dat" For Input As #1
+  Open adv.data_root$ + "messages.dat" For Input As #1
   Do While Not Eof(fnbr%)
     Line Input #fnbr%, s$
     If s$ = tag$ Then

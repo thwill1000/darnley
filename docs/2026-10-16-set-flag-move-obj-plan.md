@@ -281,7 +281,8 @@ is reviewed before the next starts.
   appear in EXAMINE's listing from the start. Decide afterwards whether to hide
   them and reveal them with `!move_obj`.
 - **Web port**, once the MMBasic change works:
-  - `web/data` is a symlink to `mmbasic/data` and `.github/workflows/deploy.yml`
+  - `web/data` is generated from `shared/data` by the pretest/prestart scripts
+    and `.github/workflows/deploy.yml`
     publishes on every push to master, so the MMBasic branch must not merge
     until the web change is ready (or both land together).
   - `parseMessages` and `parseMsgFile` in `data.js` only recognise

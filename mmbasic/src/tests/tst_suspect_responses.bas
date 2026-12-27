@@ -1,7 +1,7 @@
 ' Copyright (c) 2026 Thomas Hugo Williams
 ' License MIT <https://opensource.org/licenses/MIT>
 '
-' Validates that every suspect's real .msg file (under mmbasic/assets/)
+' Validates that every suspect's real .msg file (under shared/data/)
 ' presents its entries in the same relative order as template_suspect.msg.
 ' This check used to run at game startup via msgorder.validate_all(); it
 ' now runs here instead, once per test run, rather than on every launch.
@@ -53,7 +53,7 @@ End Sub
 advdata.set_root(Mm.Info(Path) + "../../")
 advdata.init()
 
-Const DATA_DIR$ = adv.game_root$ + "data/"
+Const DATA_DIR$ = adv.data_root$
 
 ' Template is read once, at file scope, rather than per-test.
 Dim t_keys$(msgorder.MAX_ENTRIES%) Length 192, t_n%

@@ -10,7 +10,7 @@ game playable from a link.
 Two findings make this port far cheaper than it first appears:
 
 1. **All game content is already externalised** into plain text files in
-   `mmbasic/data/` (~190 KB): `advent.dat` (30 locations, 8 additional exits,
+   `shared/data/` (~190 KB): `advent.dat` (30 locations, 8 additional exits,
    68 objects incl. 11 people, 38 synonyms, 13 questions, 8 clues),
    `messages.dat` (~124 tagged entries) and 11 `p_*.msg` dialogue files. There
    are no `DATA` statements to transcribe — the browser can `fetch()` and parse
@@ -53,7 +53,7 @@ web/
     words.js      # tokenise, synonyms, padding-word removal, match input
     state.js      # flags Set, room, visited, counters, save/restore
     data.js       # fetch + parse advent.dat / messages.dat / *.msg
-  data/           # symlink (or copied) from mmbasic/data/
+  data/           # generated copy from shared/data/
   images/         # web-sized WebP, generated from shared/graphics/images/
   tests/          # Vitest specs ported from mmbasic/src/tests/
 tools/

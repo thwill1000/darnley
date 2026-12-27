@@ -1,5 +1,6 @@
 node_modules/
-mmbasic/dist/
-mmbasic/saves/
-mmbasic/scripts/
-web/src/version.js
+/mmbasic/dist/
+/mmbasic/saves/
+/mmbasic/scripts/
+/web/src/version.js
+/web/data/

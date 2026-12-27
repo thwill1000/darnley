@@ -90,7 +90,7 @@ Sub init_darnley()
   Const nocolour% = get_option$("nocolour") = "1"
   Const script$ = get_option$("script")
   If script$ <> "" Then nogfx% = 1
-  Const data_file$ = adv.game_root$ + "data/advent.dat"
+  Const data_file$ = adv.data_root$ + "advent.dat"
 
   If script$ = "" And Not nogfx% Then
     Option Console Both
