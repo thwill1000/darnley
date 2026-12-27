@@ -16,7 +16,7 @@ Two findings make this port far cheaper than it first appears:
    are no `DATA` statements to transcribe — the browser can `fetch()` and parse
    these same files, so the `.msg` files stay the single source of truth for both
    implementations.
-2. **The artwork already exists.** `mmbasic/src-graphics/images/` holds 31
+2. **The artwork already exists.** `shared/graphics/images/` holds 31
    high-resolution PNGs (30 locations + END_SCREEN). The MMBasic build can only
    show dithered JPGs on PicoMiteVGA; a browser can show them properly. This is
    the biggest thing a web version adds over the terminal original.
@@ -54,7 +54,7 @@ web/
     state.js      # flags Set, room, visited, counters, save/restore
     data.js       # fetch + parse advent.dat / messages.dat / *.msg
   data/           # symlink (or copied) from mmbasic/data/
-  images/         # web-sized WebP, generated from src-graphics/images/
+  images/         # web-sized WebP, generated from shared/graphics/images/
   tests/          # Vitest specs ported from mmbasic/src/tests/
 tools/
   build-web-images.sh

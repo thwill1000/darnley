@@ -48,9 +48,14 @@ mmbasic/
     messages.dat            # Room descriptions, object descriptions, fixed messages, keyed by tag
     p_<suspect>.msg         # Per-suspect dialogue (keyword-matched), e.g. p_sarah_darnley.msg
     p_template_suspect.msg  # Canonical entry order reference, validated against by msgorder.inc/tst_suspect_responses.bas
-  src-graphics/
-    prompts/*.md            # Pixel-art image generation prompts, one per location
   build.sh                  # Builds dist/darnley/, obfuscates data files, transpiles, zips
+
+shared/
+  graphics/
+    convert-images.sh      # Generates MMBasic JPEG and web WebP images from source artwork
+    images/*.png            # Source artwork used to generate edition-specific images
+    prompts/*.md            # Pixel-art image generation prompts, one per location
+  testdata/                 # Shared fixtures used by both implementation test suites
 ```
 
 **Data flow:** `advdata.init()` (called from `init_advent()` in `adventlib.inc`) reads `data/advent.dat`'s `!locations`, `!additional_exits`, `!objects`, and `!synonyms` sections into `rooms$()`, `additional_exits$()`, `objects$()`, and `synonyms$()` via `read_advent_section%()`. `darnley.bas` separately reads `!questions` and `!clues` for the accusation flow. The main game loop calls `parse()` (defined in `darnley.bas` to handle game-specific synonyms, then falls through to `parse_common()` in `adventlib.inc`), dispatches on `verb$`, and then calls the relevant verb handler.

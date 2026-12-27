@@ -74,12 +74,14 @@ September 2026 was joined by a (largely AI implemented) JavaScript SPA version.
   - `data/` contains the adventure and dialogue data.
   - `images/` contains the generated location and screen images.
   - `saves/` and `scripts/` contain saved games and walkthrough scripts.
-  - `src-graphics/` contains the source prompts used to generate images.
   - `build.sh` creates the distributable package in `dist/`.
 
 ### shared/
   Resources shared by both editions.
 
+  - `graphics/images/` contains source images used to generate edition-specific formats.
+  - `graphics/prompts/` contains prompts used to generate the source images.
+  - `graphics/convert-images.sh` generates JPEGs for MMBasic and WebP images for the web edition.
   - `testdata/` contains fixtures used by both implementation test suites.
 
 ### web/
