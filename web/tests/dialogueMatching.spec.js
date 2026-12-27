@@ -8,7 +8,7 @@ import { verbSay } from '../src/engine.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = join(__dirname, '..', 'data');
-const FIXTURE_PATH = join(__dirname, '..', '..', 'testdata', 'dialogue-matching.tsv');
+const FIXTURE_PATH = join(__dirname, '..', '..', 'shared', 'testdata', 'dialogue-matching.tsv');
 const ROOM = 'LOC001_BATHROOM';
 
 const SUSPECTS = {

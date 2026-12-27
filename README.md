@@ -77,8 +77,10 @@ September 2026 was joined by a (largely AI implemented) JavaScript SPA version.
   - `src-graphics/` contains the source prompts used to generate images.
   - `build.sh` creates the distributable package in `dist/`.
 
-### testdata/
-  Shared test fixtures used by the implementation tests.
+### shared/
+  Resources shared by both editions.
+
+  - `testdata/` contains fixtures used by both implementation test suites.
 
 ### web/
   The JavaScript SPA implementation.

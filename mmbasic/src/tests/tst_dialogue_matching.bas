@@ -82,7 +82,7 @@ End Sub
 
 advdata.set_root(Mm.Info(Path) + "../../")
 advdata.init()
-fixture_path$ = Mm.Info(Path) + "../../../testdata/dialogue-matching.tsv"
+fixture_path$ = Mm.Info(Path) + "../../../shared/testdata/dialogue-matching.tsv"
 register_fixture_groups()
 run_tests()
 End
