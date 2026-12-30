@@ -99,9 +99,16 @@ Sub init_darnley()
         Mode 2
       ElseIf InStr(Mm.Device$, "HDMI") Then
         Mode 5
+      Else
+        Error "Unsupported device: " + Mm.Device$
       EndIf
+    ElseIf InStr(Mm.Device$, "Colour Maximite 2") Then
+      Mode 7, 16
+    ElseIf InStr(Mm.Device$, "MMBasic for Windows") Then
+      ' Though will currently report ERROR due to absence of LOAD JPG command.
+      Mode 7, 16
     Else
-      Mode 7
+      Error "Unsupported device: " + Mm.Device$
     EndIf
     Font 7
   EndIf

@@ -4,7 +4,7 @@
 
 ### Added
 
-- item 1
+- Display graphics in 16-bit colour on CMM2.
 
 ### Changed
 
