@@ -161,6 +161,10 @@ Sub handle_new_clue()
     con.println("* You have found " + Str$(count%) + " of " + Str$(num_clues%) + " clues! *")
     con.foreground("reset")
     state.counters%(1) = count%
+    If count% = num_clues% Then
+      con.println()
+      print_message_or_fail("MAKE_AN_ACCUSATION")
+    EndIf
   EndIf
 End Sub
 

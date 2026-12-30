@@ -1100,3 +1100,8 @@ window of which were all locked from the inside. The only keys were
 in the possession of the Colonel and his faithful butler.@
 @
 [[green:How could the sealed-room murder be committed?]]
+
+MAKE_AN_ACCUSATION
+You may now confront and accuse a suspect, e.g.@
+@
+  [[green:SAY cat, you are guilty!]]

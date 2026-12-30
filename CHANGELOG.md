@@ -5,6 +5,7 @@
 ### Added
 
 - Display graphics in 16-bit colour on CMM2.
+- Prompt the player to make an accusation once all clues found.
 
 ### Changed
 

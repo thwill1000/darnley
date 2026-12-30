@@ -8,6 +8,7 @@
 
 import { markupToHtml } from './console.js';
 import { clearFlag, setFlag, countSetFlags } from './state.js';
+import { messageHtml } from './verbs.js';
 
 /**
  * Handles the "new_clue" flag, mirroring handle_new_clue() in
@@ -17,13 +18,18 @@ import { clearFlag, setFlag, countSetFlags } from './state.js';
  *
  * @param {ReturnType<typeof import('./state.js').createState>} state
  * @param {string[]} clues  Clue flag tokens, from parseClues().
+ * @param {Map} messages  Message entries from parseMessages().
  * @returns {string|null}
  */
-export function handleNewClue(state, clues) {
+export function handleNewClue(state, clues, messages) {
   clearFlag(state, 'new_clue');
   const count = countSetFlags(state, clues);
   if (count === clues.length) setFlag(state, 'all_clues');
   if (count <= state.counters[1]) return null;
   state.counters[1] = count;
-  return markupToHtml(`\n[[green:* You have found ${count} of ${clues.length} clues! *]]`);
+  const announcement = markupToHtml(`\n[[green:* You have found ${count} of ${clues.length} clues! *]]`);
+  if (count === clues.length) {
+    return `${announcement}\n\n${messageHtml(messages, 'MAKE_AN_ACCUSATION', state)}`;
+  }
+  return announcement;
 }
