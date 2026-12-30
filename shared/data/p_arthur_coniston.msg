@@ -160,7 +160,7 @@ Millicent's affection and, eventually, her father's blessing too."
 
 +redvers opinion
 "I scarcely know him, but he seemed very angry with Darnley about
-something. A dangerous fellow I should think."
+something. A dangerous fellow, I should think."
 
 +(billingsgate/butler) opinion
 "Billingsgate? Steady as a rock when I got him up last night - dressed
@@ -268,6 +268,10 @@ room and the west one's all dust sheets."
 "My dressing gown? I'd turned in and couldn't sleep, old boy - hence
 the slippers too. I came down for a cigar and never expected to end up
 out in the snow."
+
++wake who (you/billingsgate/butler)
+"I woke Billingsgate, old boy, at about twenty to midnight. Nobody had
+to wake me - I hadn't managed to get to sleep."
 
 +servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
 "I gather they doubled up in Billingsgate's pantry to make room for Slingsby,
@@ -466,6 +470,10 @@ last night. But don't quote me, old boy."
 "That's the one I used, old boy - picked it up from the edge of the terrace.
 Not that big, but it did the job. Can't think it matters where it ended up."
 
++catch (window/study/french)
+"Fastened on the inside, old boy - so Billingsgate said when he put
+his hand through, and he was right."
+
 +(arthur/you) +study (ask/asked/open/door/window/key/knock/knocked/broken/find/found/go/went/when)
 "About twenty-five to twelve, old boy - I came down for a cigar and noticed a light
 under the study door. Knocked, no answer, and the keyhole was blocked
@@ -489,16 +497,16 @@ intruder | +anyone +(outside/outdoors)
 suggest somebody was about, don't they? I followed them round to
 the kitchen door myself."
 
-+(front/main/entrance) +(door/doors)
++door +(front/main/entrance)
 "On the latch, I should think, old boy. Billingsgate and I went straight out by
 it when we went round to the french window - no keys, no fuss. Who sees to it at
 night, I couldn't tell you."
 
-+(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
++gate | +door +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
 "The gate in the orchard wall? Millicent took me round the grounds after lunch and we tried it -
 rusted solid, she said it had been that way since the autumn."
 
-+(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)
++door +(kitchen/back/outside)
 "Open, old boy - the bootprints led right up to it and I followed them in, in my
 slippers, as I told you."
 

@@ -152,10 +152,10 @@ intruder | +anyone +(outside/outdoors)
 "Nobody's come through this gate but the household and yourself, sir,
 not since I came on this morning."
 
-+(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
++gate | +door +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
 "Not been round that side, sir. I've kept to the drive."
 
-+(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)
++door +(kitchen/back/outside)
 "Couldn't say, sir - I've kept to the drive."
 
 +(body/colonel) where

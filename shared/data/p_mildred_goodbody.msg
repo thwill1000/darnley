@@ -214,7 +214,7 @@ way they are."
 
 pipe
 "That's not mine, dear, nor Norah's neither - a lady doesn't keep a
-pipe. I'd hazard it belongs to Sir Redvers who's been put up in our room."
+pipe. I'd hazard it belongs to Sir Redvers, who's been put up in our room."
 
 (bookshelf/books)
 "Those'll be Mr. B.'s books, dear, not mine. He's always been one for
@@ -237,8 +237,8 @@ the redecorating besides - so he ended up in our room, poor man, with his good
 tweeds hung next to our aprons. We managed, though."
 
 stacked furniture
-"That'll be the west guest room, I should think, dear - I heard
-tell it was being done up. Not my department, mind."
+"That's out of the west guest room, dear - it's being done up, and
+it all had to go somewhere. Not my department, mind."
 
 +(guest/spare) west room
 "That's the one being done up, dear - new paper and I don't know
@@ -260,6 +260,10 @@ past ten."
 +dressing +gown | +dressinggown
 "Mr. Coniston, dear? Yes - he turned up at the pantry in his dressing
 gown and slippers when he came to wake Mr. B. That's all I saw of him."
+
++wake who (you/billingsgate/butler)
+"A shot woke me at twenty past eleven by my clock, dear. A while later
+Mr. Coniston came in to wake Mr. B."
 
 +servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
 "Me and Norah have the servants' quarters upstairs, dear, but Sir Redvers had it
@@ -306,7 +310,7 @@ in his dressing gown and slippers to wake Mr. B."
 
 -dinner events yesterday murder last happened happened statement
 "Last night I cooked and washed up with Norah. At about half past ten I heard a
-loud bang, which gave me quite a shock. Not long after we went to bed; me and
+loud bang, which gave me quite a shock. Not long after, we went to bed: me and
 Norah on the camp beds by the door and Mr. B. in his own bed behind the curtain.
 We had to muck in with
 Mr. B. because Sir Redvers had turned up unexpectedly and taken our room.@
@@ -450,15 +454,15 @@ intruder | +anyone +(outside/outdoors)
 "Only that tramp two days ago, dear, and I sent him packing. I never
 saw anyone else, but I was never out of my kitchen."
 
-+(front/main/entrance) +(door/doors)
++door +(front/main/entrance)
 "The master always bolted it himself when he went up, dear, and he never went up
 last night, so I suppose it was left as it was. Not my department."
 
-+(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
++gate | +door +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
 "That old gate, dear? Rusted to the frame - hasn't opened since the autumn.
 Everyone has to go around the front."
 
-+(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)
++door +(kitchen/back/outside)
 "Open, dear - the outside doors are left open all hours, I'll not have it said
 otherwise. We live in the country."
 
@@ -526,7 +530,7 @@ talking business."
 you need to, dear, I've nothing to hide. Can't say the same for
 everyone in this house, mind."
 
-+(cold/snow//weather) yesterday (evening/last/night)
++(cold/snow/weather) yesterday (evening/last/night)
 "Cold enough to freeze the milk, dear. It came down thick from the middle of the
 afternoon till just before dinner, and not a flake since. Still, keeps the
 larder fresh at least. Silver linings, as they say."

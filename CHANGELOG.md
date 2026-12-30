@@ -8,7 +8,7 @@
 
 ### Changed
 
-- item 1
+- Minor enhancements/fixes to messages and dialogue.
 
 ### Fixed
 

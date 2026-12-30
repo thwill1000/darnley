@@ -655,6 +655,7 @@ study-drinks-decanter	template	<no flags>	Tell me about the decanter	exact	study
 study-drinks-tantalus-tell	template	<no flags>	Tell me about the tantalus	exact	study drinks response
 study-drinks-decanters	template	<no flags>	What about the decanters?	exact	study drinks response
 study-drinks-port-glass	template	<no flags>	Whose is this port glass?	exact	study drinks response
+study-drinks-wine	template	<no flags>	Who had wine?	exact	study drinks response
 study-drinks-brandy	template	<no flags>	Who drank the brandy?	exact	study drinks response
 study-drinks-question	template	<no flags>	Who had drinks in the study?	exact	study drinks response
 study-drinks-had-been-drinking	template	<no flags>	Had the Colonel been drinking?	exact	study drinks response
@@ -669,6 +670,7 @@ billiards-short	template	<no flags>	billiards	exact	billiard room response
 billiards-question	template	<no flags>	Who played billiards after dinner?	exact	billiard room response
 billiards-conversation	template	<no flags>	What was the conversation in the billiard room?	exact	billiard room response
 billiards-port-glasses	template	<no flags>	Who left the port glasses on the bookcase?	exact	billiard room response
+billiards-wine-glasses	template	<no flags>	Who left the wine glasses?	exact	billiard room response
 billiards-billingsgate	billingsgate	<no flags>	Who played billiards after dinner?	prefix	I served port to the gentlemen in the billiard room
 billiards-millicent	millicent	<no flags>	Who played billiards after dinner?	prefix	The gentlemen went off to billiards after dinner
 billiards-sarah	sarah	<no flags>	Who played billiards after dinner?	prefix	The gentlemen went off to billiards over their port
@@ -1055,7 +1057,7 @@ When did you last see/speak with the Colonel?
 last-see-spoke	template	<no flags>	When was the last time you spoke to the deceased?	exact	last saw colonel response
 last-see-colonel	template	<no flags>	When did you last see the Colonel?	exact	last saw colonel response
 last-see-sarah	sarah	<no flags>	When did you last see your husband?	prefix	I last saw Sebastian when he went into the study
-last-see-redvers	redvers	<no flags>	When did you last see Darnley?	prefix	half past ten, when I left the study.
+last-see-redvers	redvers	<no flags>	When did you last see Darnley?	prefix	Half past ten, when I left the study.
 
 'shoes' with wear or size selects the footwear entry
 shoes-wear	template	<no flags>	Do you always wear those shoes?	exact	shoes wear response
@@ -1223,6 +1225,7 @@ arthur-study-billingsgate	billingsgate	<no flags>	Did Arthur ask you to open the
 arthur-study-arthur	arthur	<no flags>	What time did you go to the study?	prefix	About twenty-five to twelve, old boy
 
 Tell me about the orchard gate
+orchard-gate-alone	template	<no flags>	tell me about the gate	exact	orchard gate response
 orchard-gate-door	template	<no flags>	tell me about the orchard door	exact	orchard gate response
 orchard-gate-terrace	template	<no flags>	what about the terrace door	exact	orchard gate response
 orchard-gate-stuck	template	<no flags>	is the door in the wall stuck	exact	orchard gate response
@@ -1233,7 +1236,7 @@ orchard-gate-rusty	template	<no flags>	Tell me about the rusty door in the orcha
 orchard-gate-study-door	template	<no flags>	did arthur ask you to open the study door	exact	arthur study response
 orchard-gate-broken-window	template	<no flags>	who broke the glass in the door	exact	broken window response
 orchard-gate-kitchen-passage	template	<no flags>	kitchen passage door	exact	kitchen passage response
-orchard-gate-who-came	template	<no flags>	who came through the gate	exact	unhandled question response
+orchard-gate-who-came	template	<no flags>	who came through the gate	exact	orchard gate response
 orchard-gate-mellors	mellors	<no flags>	tell me about the orchard gate	prefix	That gate? Stuck solid since the first frost.
 orchard-gate-billingsgate	billingsgate	<no flags>	tell me about the orchard gate	prefix	The gate in the orchard wall, sir?
 orchard-gate-goodbody	goodbody	<no flags>	tell me about the orchard gate	prefix	That old gate, dear?
@@ -1251,6 +1254,8 @@ kitchen-door-doors	template	<no flags>	Were the kitchen doors left open?	exact	k
 kitchen-door-passage	template	<no flags>	Was the kitchen passage door blocked?	exact	kitchen passage response
 kitchen-door-study	template	<no flags>	Was the study door locked?	exact	locked study response
 kitchen-door-study-outside	template	<no flags>	Was the study door locked from the outside?	exact	locked study response
+kitchen-door-back-alone	template	<no flags>	tell me about the back door	exact	kitchen door response
+kitchen-door-outside-alone	template	<no flags>	tell me about the outside door	exact	kitchen door response
 kitchen-door-goodbody	goodbody	<no flags>	Was the kitchen door open or locked?	prefix	Open, dear - the outside doors are left open all hours
 kitchen-door-billingsgate	billingsgate	<no flags>	Was the kitchen door open or locked?	prefix	Unlocked, sir, by long custom.
 kitchen-door-bagsby	bagsby	<no flags>	Was the kitchen door open or locked?	prefix	It's never locked, sir
@@ -1287,7 +1292,10 @@ pantry-passage-goodbody	goodbody	<no flags>	Did anyone come through the pantry?	
 pantry-passage-bagsby	bagsby	<no flags>	Did anyone come through the pantry?	prefix	I was asleep, sir, so I couldn't say.
 pantry-passage-billingsgate	billingsgate	<no flags>	Did anyone come through the pantry?	prefix	I was asleep until Mr. Coniston woke me, sir.
 pantry-passage-arthur	arthur	<no flags>	Did anyone come through the pantry?	prefix	I went in to wake Billingsgate
-pantry-passage-sarah	sarah	<no flags>	Did anyone come through the pantry	prefix	No - I was quite alone in the morning room the entire time.
+pantry-passage-sarah	sarah	<no flags>	Did anyone come through the pantry	prefix	I really couldn't say, Inspector. I was nowhere near it.
+pantry-passage-millicent	millicent	<no flags>	Did anyone come through the pantry?	prefix	Through the pantry?
+pantry-passage-redvers	redvers	<no flags>	Did anyone come through the pantry?	prefix	How the devil should I know?
+pantry-passage-mellors	mellors	<no flags>	Did anyone come through the pantry?	prefix	Never been past the kitchen
 
 Who found the body?
 who-found-body	template	<no flags>	Who found the body?	exact	who found the body response
@@ -1431,6 +1439,15 @@ What did you do yesterday afternoon?
 afternoon-do	template	<no flags>	What did you do yesterday afternoon?	exact	afternoon response
 afternoon-happened	template	<no flags>	What happened yesterday afternoon?	exact	afternoon response
 afternoon-lunch	template	<no flags>	What did you do after lunch?	exact	afternoon response
+
+What do you know about the broken french window?
+catch-feel	template	<no flags>	Did you feel the catch?	exact	window catch response
+catch-window	template	<no flags>	Was the window catch locked?	exact	window catch response
+catch-latch	template	<no flags>	Was the latch fastened?	exact	window catch response
+
+Who woke you?
+waking-you	template	<no flags>	Who woke you?	exact	waking response
+waking-butler	template	<no flags>	Who woke Billingsgate?	exact	waking response
 
 I accuse you! (but don't have all the clues)
 accuse-premature-short	template	<no flags>	accuse	exact	premature accusation response

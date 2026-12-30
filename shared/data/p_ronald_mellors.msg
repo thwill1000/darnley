@@ -367,16 +367,19 @@ intruder | +anyone +(outside/outdoors)
 "Nobody. Snow shows every track and I saw none on my rounds at eight o'clock.
 Only the tramp two days back, and I ran him off."
 
-+(front/main/entrance) +(door/doors)
++door +(front/main/entrance)
 "Never use it. Kitchen door's the only one I use up at the house."
 
-+(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
++gate | +door +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
 "That gate? Stuck solid since the first frost. Nobody's had it open this
 winter - there's not a mark in the snow against it."
 
-+(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)
++door +(kitchen/back/outside)
 "Never locked, far as I've seen. I took a hare round late afternoon and walked
 straight in as always."
+
++pantry +(through/past/pass/passed/passing/walk/walked/cross/crossed/anyone)
+"Never been past the kitchen, have I? Ask them that slept there."
 
 +(body/colonel) where
 "In the study, so I was told. Nothing to do with me - I keep to the grounds."

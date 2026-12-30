@@ -142,7 +142,7 @@ was."
 in to look."
 
 +last +(see/speak) +(colonel/him) -(night/evening/yesterday)
-"half past ten, when I left the study. Alive and well, I'll swear to it - that's the
+"Half past ten, when I left the study. Alive and well, I'll swear to it - that's the
 last I saw of him."
 
 +colonel +arthur +opinion
@@ -257,8 +257,8 @@ fit for a guest, anyway, which is how I ended up bunking in the
 servants' quarters."
 
 +redvers +(sleep/stay/stayed/staying)
-"The servants' quarters, damn it. Turned up without warning, the other
-spare room's being redecorated and young Coniston had the east one. Not
+"The servants' quarters, damn it. I turned up without warning, the other
+spare room's being redecorated, and young Coniston had the east one. Not
 what I'm used to."
 
 +arthur +(sleep/stay/stayed/staying)
@@ -270,6 +270,9 @@ is why I ended up bunking with the servants."
 
 +(redvers/you) +(bed/retire/retired)
 "Straight after I left Darnley at half past ten. Asleep by eleven."
+
++wake who (you/billingsgate/butler)
+"Billingsgate, at midnight, with the news. I'd been sound asleep."
 
 +servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
 "Ask the butler. I gather the staff doubled up in his pantry to make room for me
@@ -455,16 +458,20 @@ intruder | +anyone +(outside/outdoors)
 "Damned if I know. I saw nobody but the household, and I wasn't
 looking for anyone else."
 
-+(front/main/entrance) +(door/doors)
++door +(front/main/entrance)
 "Front door? Damned if I know. The butler let me in yesterday and I never gave
 it a thought afterwards. I went upstairs after leaving Darnley; whether anyone
 bolted it behind me is the servants' affair."
 
-+(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
++gate | +door +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
 "A gate in a wall? Never noticed it. Ask the gamekeeper."
 
-+(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)
++door +(kitchen/back/outside)
 "No idea. I haven't set foot in the kitchen, and don't propose to."
+
++pantry +(through/past/pass/passed/passing/walk/walked/cross/crossed/anyone)
+"How the devil should I know? I was asleep upstairs. Ask the
+servants."
 
 +(body/colonel) where
 "In the study, so I'm told. I haven't been in to look, and I can't say
