@@ -80,8 +80,8 @@ Sub show_screen(fname$)
 
   con.clear()
   Const fh% = Mm.Info(FontHeight)
-  Const mode% = Choice(InStr(Mm.Device$, "PicoMiteVGA"), 4, -1)
-  Load Jpg adv.game_root$ + "/images/" + fname$, 0, 0, mode%
+  Const dither% = Choice(InStr(Mm.Device$, "PicoMiteVGA"), 4, -1)
+  Load Jpg adv.game_root$ + "/images/" + fname$, 0, 0, dither%
 
   Local msg$(4) Length 32
   msg$(1) = "(c) 1987-2026 Tom & Jim Williams"
@@ -141,8 +141,8 @@ Sub describe_loc()
 
   If show_gfx% Then
     Const y% = con.image_placeholder%(160 + Mm.Info(FontHeight))
-    Const mode% = Choice(InStr(Mm.Device$, "PicoMiteVGA"), 4, -1)
-    Load Jpg adv.game_root$ + "/images/" + loc_tag$ + ".jpg", 40, y% + Mm.Info(FontHeight) / 2, mode%
+    Const dither% = Choice(InStr(Mm.Device$, "PicoMiteVGA"), 4, -1)
+    Load Jpg adv.game_root$ + "/images/" + loc_tag$ + ".jpg", 40, y% + Mm.Info(FontHeight) / 2, dither%
     Mid$(visited$, r, 1) = "1"
   Else
     con.println()
