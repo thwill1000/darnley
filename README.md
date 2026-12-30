@@ -4,6 +4,9 @@ A murder mystery adventure game for MMBasic and the web.
 
 (c) 1987-2026 Tom & Jim Williams, All Rights Reserved
 
+- **IFID:** DFE61186-F020-4FC9-A432-262518D8A8E2
+- **IFDB entry:** https://ifdb.org/viewgame?id=w6974fqpqpjj0x3f
+
 Development is active on two versions of the game engine that share data and
 graphics resources:
 

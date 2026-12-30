@@ -1,5 +1,7 @@
 '_The Sealed Room Murder
 '_Copyright (c) 1987-2026 Tom & Jim Williams, All Rights Reserved
+'_IFID: DFE61186-F020-4FC9-A432-262518D8A8E2
+'_IFDB entry: https://ifdb.org/viewgame?id=w6974fqpqpjj0x3f
 
 Option Base 1
 Option Default Integer
