@@ -12,7 +12,7 @@
 
 ### Fixed
 
-- item 1
+- Use FONT 7 as the default on CMM2 to match the PicoMite versions.
 
 ## Version 1.0.0 - 2026-12-26
 

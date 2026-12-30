@@ -103,6 +103,7 @@ Sub init_darnley()
     Else
       Mode 7
     EndIf
+    Font 7
   EndIf
 
   init_advent(data_file$, nogfx%, nocolour%, script$)
