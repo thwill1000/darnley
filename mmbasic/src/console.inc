@@ -58,7 +58,11 @@ Sub con.init(width%, height%, no_colour%, spin_enabled%)
 End Sub
 
 Sub con.clear(no_cls%)
-  If Not (no_cls% Or con.batch%) Then Cls
+  If Not (no_cls% Or con.batch%) Then
+    Cls
+    If Mm.Info(Device X) = "MMB4L" And con.get_type%() <> con.SCREEN% Then Cls Console
+  EndIf
+
   con.buf$ = ""
   con.buf_runs$ = ""
   con.fg$ = "reset"
@@ -907,18 +911,20 @@ Sub con.set_font(font_nbr%)
   Font font_nbr%
   con.WIDTH = Mm.HRes \ Mm.Info(FontWidth)
   con.HEIGHT = Mm.VRes \ Mm.Info(FontHeight)
-  ' wb(&h20, con.HEIGHT) ' Needed for Z-MIM.
-  ' wb(&h21, con.WIDTH)
-  If Mm.Info(Device X) = "MMB4L" Then
-    On Error Skip ' In case the console is maximized, in which case it can't be resized.
-    Console Resize con.WIDTH, con.HEIGHT
-    On Error Clear
-  EndIf
+  con.sync_size()
 
   ' Snap the cursor to the new character grid (TODO: test with Z-MIM)
   Local x%, y%
   con.get_pos(x%, y%)
   con.set_pos(x%, y%)
+End Sub
+
+Sub con.sync_size()
+  If Mm.Info(Device X) <> "MMB4L" Then Exit Sub
+  If con.get_type%() <> (con.SCREEN% Or con.SERIAL%) Then Exit Sub
+  On Error Skip
+  Console Resize con.WIDTH, con.HEIGHT
+  On Error Clear
 End Sub
 
 ' Gets the current text cursor position, in 1-indexed character cells, for

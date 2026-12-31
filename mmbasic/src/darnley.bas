@@ -96,7 +96,7 @@ Sub init_darnley()
   Const data_file$ = adv.data_root$ + "advent.dat"
 
   If script$ = "" And Not nogfx% Then
-    Option Console Both
+    If get_option$("both") = "1" Then Option Console Both Else Option Console Screen
     If InStr(Mm.Device$, "PicoMite") Then
       If InStr(Mm.Device$, "VGA") Then
         Mode 2

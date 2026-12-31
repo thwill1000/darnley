@@ -1,5 +1,12 @@
 # Changelog
 
+## Version 1.1.1 - 2027-??-??
+
+### Fixed
+
+- Only write to the screen by default, not the serial console.
+    - Use command-line option `--both` to write to both.
+
 ## Version 1.1.0 - 2027-01-31
 
 ### Added

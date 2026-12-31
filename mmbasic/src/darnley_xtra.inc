@@ -40,6 +40,8 @@ Function get_option$(name$, cmdline$)
     Case "script"
       If count_words%(words$()) > 0 Then get_option$ = words$(count_words%(words$()))
       If Left$(get_option$, 2) = "--" Then get_option$ = ""
+    Case "both"
+      get_option$ = Str$(Not(words.find_first%(words$(), "--both") = -1))
     Case Else
       Error "Unknown option: " + name$
   End Select

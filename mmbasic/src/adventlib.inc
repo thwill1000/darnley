@@ -80,13 +80,10 @@ Sub init_console(no_colour%)
     h% = Mm.VRes \ Mm.Info(FontHeight)
   EndIf
   con.init(w%, h%, no_colour%, 0)
-  con.prompt_colour$ = "yellow"
-  If Mm.Info(Device X) = "MMB4L" And Not con.batch% Then
-    On Error Skip
-    Console Resize con.WIDTH, con.HEIGHT
-  EndIf
+  con.sync_size()
   con.clear()
   If InStr(Mm.Device$, "PicoMite") Then con.println("Loading, please wait...")
+  con.prompt_colour$ = "yellow"
 End Sub
 
 Function advent.set_font%(font_name$)
