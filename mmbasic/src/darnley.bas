@@ -27,7 +27,7 @@ If Mm.Device$ = "MMB4L" And get_option$("nogfx") = "0" And get_option$("script")
   Option Simulate CMM2
 EndIf
 
-Const VERSION = 101300 ' v1.1.0
+Const VERSION = 101301 ' v1.1.1
 Const NUM_ACCUSE_REPLIES = count_data%("accuse_reply_data")
 
 Dim accuse_replies$(Max(NUM_ACCUSE_REPLIES, 2)) Length 32
