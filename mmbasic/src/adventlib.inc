@@ -4,7 +4,7 @@
 '!if !defined(NO_INCLUDE_GUARDS)
 On Error Skip 1 : Dim sys.VERSION = -1
 If sys.VERSION = -1 Then Error "'system.inc' not included"
-sys.requires("advdata", "console", "script", "state", "string", "words")
+sys.requires("advdata", "console", "inifile", "script", "state", "string", "words")
 sys.provides("advent")
 If sys.err$ <> "" Then Error sys.err$
 '!endif
@@ -22,6 +22,7 @@ Dim advent.has_gfx%
 Dim DEBUG = 0
 Dim words$(MAX_WORDS) Length MAX_WORD_LENGTH
 Dim noun$, verb$
+Dim advent.options$(map.new%(10)) Length 32
 
 Function FAILED(i%) As Integer
   FAILED = i%
@@ -33,6 +34,7 @@ End Function
 
 Sub advent.init(f$, no_gfx%, no_colour%, script$)
   advent.has_gfx% = Not no_gfx%
+  map.init(advent.options$())
 
   If script$ <> "" Then
     If Not file.exists%(script$, "file") Then Error "Script file not found: " + f$
@@ -44,6 +46,11 @@ Sub advent.init(f$, no_gfx%, no_colour%, script$)
   init_console(no_colour%)
   advdata.init(f$)
   state.reset()
+
+  advent.read_inifile()
+  If FAILED(advent.set_font%(map.get$(advent.options$(), "font"))) Then
+    Error "Failed to set font: " + map.get$(advent.options$(), "font")
+  EndIf
 End Sub
 
 ' Initialises and clears console/terminal
@@ -64,6 +71,33 @@ Sub init_console(no_colour%)
   con.clear()
   If InStr(Mm.Device$, "PicoMite") Then con.println("Loading, please wait...")
 End Sub
+
+Function advent.set_font%(font_name$)
+  Local new_font$ = LCase$(font_name$)
+  If new_font$ = "" Then new_font$ = "default"
+  Select Case new_font$
+    Case "default"
+      con.set_font(Choice(advent.hires%, 1, 7))
+    Case "large"
+      con.set_font(2)
+    Case "medium"
+      con.set_font(1)
+    Case "serif"
+      con.set_font(10)
+    Case "small"
+      con.set_font(7)
+    Case "tiny"
+      con.set_font(8)
+    Case Else
+      advent.set_font% = 1
+      Exit Function
+  End Select
+
+  If new_font$ <> map.get$(advent.options$(), "font") Then
+    map.put(advent.options$(), "font", new_font$)
+    advent.write_inifile()
+  EndIf
+End Function
 
 ' Count the number of data entries
 Function count_data%(label$)
@@ -1098,30 +1132,11 @@ End Function
 '!dynamic_call verb_font
 Function verb_font()
   If count_words%(words$()) <> 2 Then words$(2) = ""
-
   verb_font = 1
-  Select Case words$(2)
-    Case "default"
-      con.set_font(Choice(advent.hires%, 1, 7))
-    Case "large"
-      con.set_font(2)
-    Case "medium"
-      con.set_font(1)
-    Case "serif"
-      con.set_font(10)
-    Case "small"
-      con.set_font(7)
-    Case "tiny"
-      con.set_font(8)
-    Case Else
-      verb_font = 0
-  End Select
-
-  If verb_font Then
+  If SUCCEEDED(advent.set_font%(words$(2))) Then
     con.println("OK.")
   Else
-    con.print_fail("Try `FONT DEFAULT`, `FONT SERIF`, or `FONT SMALL`.")
-    verb_font = 1
+    con.print_fail("Try `FONT DEFAULT`, `FONT TINY`, `FONT SMALL`, `FONT MEDIUM`, `FONT LARGE` or `FONT SERIF`.")
   EndIf
 End Function
 
@@ -1181,3 +1196,36 @@ Function verb_save()
   verb_save = 1
   Const dummy% = state.save%()
 End Function
+
+' Reads contents of advent.options$() map from .ini file.
+Sub advent.read_inifile()
+  map.clear(advent.options$())
+
+  Const inifile$ = adv.game_root$ + advent.file$ + ".ini"
+  If file.exists%(inifile$) Then
+    Open inifile$ For Input As #1
+    Local ok% = inifile.read%(1, advent.options$())
+    Close #1
+    If Not ok% Then Error "read_inifile: " + sys.err$
+  EndIf
+
+  Local s$ = map.get$(advent.options$(), "font")
+  If s$ = sys.NO_DATA$ Then map.put(advent.options$(), "font", "default")
+
+  s$ = map.get$(advent.options$(), "more")
+  Select Case s$
+    Case "0", "1" : ' the value is valid so do nothing.
+    Case Else     : map.put(advent.options$(), "more", "1")
+  End Select
+End Sub
+
+' Writes contents of advent.options$() map to .ini file.
+Sub advent.write_inifile()
+  map.put(advent.options$(), "more", Str$(con.more))
+
+  Const inifile$ = adv.game_root$ + advent.file$ + ".ini"
+  Open inifile$ For Output As #1
+  Local ok% = inifile.write%(1, advent.options$())
+  Close #1
+  If Not ok% Then Error "write_inifile: " + sys.err$
+End Sub

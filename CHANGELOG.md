@@ -7,6 +7,7 @@
 - "Hires" display: 640x480x16-bit colour for CMM2, MMB4L and MMB4W.
 - Prompt the player to make an accusation once all clues found.
 - More font choices: DEFAULT, TINY, SMALL, MEDIUM, LARGE
+- Persist font setting between sessions - in file 'darnley.ini'.
 
 ### Changed
 

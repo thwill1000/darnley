@@ -24,6 +24,7 @@ Const NO_FLAGS$ = "<no flags>"
 #Include "splib/math.inc"
 #Include "splib/set.inc"
 #Include "splib/vt100.inc"
+#Include "splib/inifile.inc"
 #Include "sptest/unittest.inc"
 
 sys.provides("console")

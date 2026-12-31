@@ -10,6 +10,9 @@ Option Explicit On
 #Include "splib/system.inc"
 #Include "splib/file.inc"
 #Include "splib/string.inc"
+#Include "splib/array.inc"
+#Include "splib/map.inc"
+#Include "splib/inifile.inc"
 #Include "console.inc"
 #Include "script.inc"
 #Include "words.inc"
@@ -120,8 +123,6 @@ Sub init_darnley()
   EndIf
 
   advent.init(data_file$, nogfx%, nocolour%, script$)
-  words$(1) = "font" : words$(2) = "default" : words$(3) = ""
-  Local tmp% = verb_font()
   read_questions(data_file$)
   read_clues(data_file$)
   read_accuse_replies()

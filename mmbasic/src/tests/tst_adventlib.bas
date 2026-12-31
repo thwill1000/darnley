@@ -17,6 +17,7 @@ Const ut.MAX_TESTS% = 150
 #Include "splib/math.inc"
 #Include "splib/set.inc"
 #Include "splib/vt100.inc"
+#Include "splib/inifile.inc"
 #Include "sptest/unittest.inc"
 
 sys.provides("console")
