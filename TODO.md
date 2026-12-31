@@ -9,3 +9,4 @@
 - Add a CLUES verb to remind the player what clues they have found
 - Add explicit support for making keywords count double, triple, etc. rather
   than requiring them to be repeated
+- Add a MAP verb to display a graphical map
