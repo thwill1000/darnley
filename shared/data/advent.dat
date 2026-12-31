@@ -1,3 +1,8 @@
+!metadata
+# key | value
+name|darnley
+title|The Sealed Room Murder
+
 !locations
 # id | name | pattern | num exits | exits...
 LOC001_BATHROOM|bathroom|bathroom|1|LOC025_LANDING

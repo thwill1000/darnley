@@ -24,7 +24,7 @@ advdata.init()
 
 Const DATA_DIR$ = adv.game_root$ + "data/"
 Const TMP_STATE_FILE$ = Mm.Info(Path) + "tmp_state_body.tmp"
-Const advent.file$ = "darnley-test"
+Const advent.name$ = "darnley-test"
 
 add_test("test_has_flag_gvn_absent")
 add_test("test_has_flag_gvn_present")

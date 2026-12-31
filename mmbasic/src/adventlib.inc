@@ -17,6 +17,8 @@ Const LIMBO = -3
 Const MAX_TAKEABLE_WEIGHT = 99
 Const WILDCARD_MATCH = 100
 
+Dim advent.name$ = "unset-name"
+Dim advent.title$ = "unset-title"
 Dim advent.hires% = 0
 Dim advent.has_gfx%
 Dim DEBUG = 0
@@ -44,13 +46,28 @@ Sub advent.init(f$, no_gfx%, no_colour%, script$)
   EndIf
 
   init_console(no_colour%)
+
   advdata.init(f$)
-  state.reset()
+  Local i%, key$, value$
+  For i% = Bound(metadata$(), 0) To Bound(metadata$(), 1)
+    key$ = Field$(metadata$(i%), 1, "|")
+    value$ = Field$(metadata$(i%), 2, "|")
+    Select Case key$
+      Case "name"
+        advent.name$ = value$
+      Case "title"
+        advent.title$ = value$
+      Case Else
+        Error "Unknown metadata: " + key$
+    End Select
+  Next
 
   advent.read_inifile()
   If FAILED(advent.set_font%(map.get$(advent.options$(), "font"))) Then
     Error "Failed to set font: " + map.get$(advent.options$(), "font")
   EndIf
+
+  state.reset()
 End Sub
 
 ' Initialises and clears console/terminal
@@ -1201,7 +1218,7 @@ End Function
 Sub advent.read_inifile()
   map.clear(advent.options$())
 
-  Const inifile$ = adv.game_root$ + advent.file$ + ".ini"
+  Const inifile$ = adv.game_root$ + advent.name$ + ".ini"
   If file.exists%(inifile$) Then
     Open inifile$ For Input As #1
     Local ok% = inifile.read%(1, advent.options$())
@@ -1223,7 +1240,7 @@ End Sub
 Sub advent.write_inifile()
   map.put(advent.options$(), "more", Str$(con.more))
 
-  Const inifile$ = adv.game_root$ + advent.file$ + ".ini"
+  Const inifile$ = adv.game_root$ + advent.name$ + ".ini"
   Open inifile$ For Output As #1
   Local ok% = inifile.write%(1, advent.options$())
   Close #1

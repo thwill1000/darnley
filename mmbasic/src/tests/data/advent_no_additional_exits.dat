@@ -1,3 +1,8 @@
+!metadata
+# key | value
+name|test-name
+title|test-title
+
 !locations
 LOC001|Room One|room one|2|LOC002|LOC003
 LOC002|Room Two|room two|2|LOC001|LOC003

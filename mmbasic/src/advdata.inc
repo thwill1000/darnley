@@ -29,10 +29,22 @@ End Sub
 
 Sub advdata.init(f$)
   Local f_$ = Choice(f$ = "", adv.data_root$ + "advent.dat", f$)
+  read_metadata(f_$)
   read_rooms(f_$)
   read_additional_exits(f_$)
   read_objects(f_$)
   read_replacements(f_$)
+End Sub
+
+Sub advdata.clear()
+  Erase metadata$(), rooms$(), additional_exits$(), objects$(), adv.replacements$()
+End Sub
+
+' Read the metadata
+Sub read_metadata(f$)
+  Const num_entries% = count_advent_section%(f$, "!metadata")
+  Dim metadata$(Max(num_entries%, 2)) Length 64
+  If read_advent_section%(f$, "!metadata", metadata$()) <> num_entries% Then Error "Metadata data mismatch"
 End Sub
 
 ' Read the room data

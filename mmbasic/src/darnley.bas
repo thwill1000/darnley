@@ -30,9 +30,6 @@ EndIf
 Const VERSION = 101300 ' v1.1.0
 Const NUM_ACCUSE_REPLIES = count_data%("accuse_reply_data")
 
-Const advent.file$ = "darnley" ' Required by 'script.inc'
-Const advent.title$ =  "The Sealed Room Murder" ' Required by 'adventlib.inc'
-
 Dim accuse_replies$(Max(NUM_ACCUSE_REPLIES, 2)) Length 32
 Dim cmd$
 Dim result%
