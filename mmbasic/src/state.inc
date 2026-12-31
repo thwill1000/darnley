@@ -262,7 +262,7 @@ Function state.read_body%(fnbr%, err$)
   err$ = ""
   Local s$, rr%, vv$
   Local ff%(Bound(flags%(), 1))
-  Local i%, cc%(Bound(state.counters%(), 1)), nc%
+  Local i%, counters%(Bound(state.counters%(), 1)), nc%
 
   Line Input #fnbr%, s$
   rr% = Val(s$)
@@ -288,10 +288,10 @@ Function state.read_body%(fnbr%, err$)
       If nc% <> Bound(state.counters%(), 1) Then
         err$ = "counters count mismatch."
       Else
-        For i% = Bound(cc%(), 0) To Bound(cc%(), 1)
+        For i% = Bound(counters%(), 0) To Bound(counters%(), 1)
           If Eof(#fnbr%) Then err$ = "missing counters data." : Exit For
           Line Input #fnbr%, s$
-          cc%(i%) = Val(s$)
+          counters%(i%) = Val(s$)
         Next
       EndIf
     EndIf
@@ -305,7 +305,7 @@ Function state.read_body%(fnbr%, err$)
     visited$ = vv$
     LongString Copy flags%(), ff%()
     For i% = Bound(state.counters%(), 0) To Bound(state.counters%(), 1)
-      state.counters%(i%) = cc%(i%)
+      state.counters%(i%) = counters%(i%)
     Next
   EndIf
 End Function
