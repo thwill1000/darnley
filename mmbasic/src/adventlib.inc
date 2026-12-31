@@ -31,7 +31,7 @@ Function SUCCEEDED(i%) As Integer
   SUCCEEDED = Not i%
 End Function
 
-Sub init_advent(f$, no_gfx%, no_colour%, script$)
+Sub advent.init(f$, no_gfx%, no_colour%, script$)
   advent.has_gfx% = Not no_gfx%
 
   If script$ <> "" Then

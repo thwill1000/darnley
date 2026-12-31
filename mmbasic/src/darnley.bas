@@ -119,7 +119,7 @@ Sub init_darnley()
     EndIf
   EndIf
 
-  init_advent(data_file$, nogfx%, nocolour%, script$)
+  advent.init(data_file$, nogfx%, nocolour%, script$)
   words$(1) = "font" : words$(2) = "default" : words$(3) = ""
   Local tmp% = verb_font()
   read_questions(data_file$)
