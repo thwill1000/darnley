@@ -42,6 +42,7 @@ cp -R ../shared/data "$PKG_DIR/data"
 rm "$PKG_DIR/data/p_template_suspect.msg"
 cp -R images "$PKG_DIR/"
 cp INSTRUCTIONS.md "$PKG_DIR/"
+cp ../CHANGELOG.md "$PKG_DIR/"
 
 # Obfuscate the copied data files in place. shared/data/ (the source
 # checked into git) is left completely untouched - only the copy inside
