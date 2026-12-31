@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+      - develop
   workflow_dispatch:
 
 # Grant permissions required for GitHub Pages deployment
@@ -24,31 +25,54 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
+      - name: Checkout main branch
         uses: actions/checkout@v4
+        with:
+          ref: main
+          path: branches/main
 
-      - name: Generate ephemeral version file
+      - name: Checkout develop branch
+        uses: actions/checkout@v4
+        with:
+          ref: develop
+          path: branches/develop
+
+      - name: Prepare both web editions
         run: |
-          # Pull base version from package.json
-          VERSION=$(node -p "require('./web/package.json').version")
-
-          # Use GitHub's sequential run number (rebase-safe!)
           BUILD_NUMBER="${{ github.run_number }}"
 
-          # Write it directly into web/version.js for this deployment only
-          cat << EOF > web/src/version.js
-          export const APP_VERSION = "$VERSION-build.$BUILD_NUMBER";
-          EOF
+          for branch in main develop; do
+            VERSION=$(node -p "require('./branches/$branch/web/package.json').version")
+            VERSION_SUFFIX=""
+            if [ "$branch" = "develop" ]; then
+              VERSION_SUFFIX="-develop"
+            fi
 
-      - name: Replace symlink with real directory content
-        run: |
-          rm -rf web/data
-          cp -r mmbasic/data web/data
+            printf 'export const APP_VERSION = "%s%s-build.%s";\n' \
+              "$VERSION" "$VERSION_SUFFIX" "$BUILD_NUMBER" \
+              > "branches/$branch/web/src/version.js"
+
+            DATA_DIR="branches/$branch/shared/data"
+            if [ ! -d "$DATA_DIR" ]; then
+              DATA_DIR="branches/$branch/mmbasic/data"
+            fi
+            if [ ! -d "$DATA_DIR" ]; then
+              echo "No game data directory found for $branch" >&2
+              exit 1
+            fi
+
+            rm -rf "branches/$branch/web/data"
+            cp -R "$DATA_DIR" "branches/$branch/web/data"
+          done
+
+          mkdir -p site/develop
+          cp -R branches/main/web/. site/
+          cp -R branches/develop/web/. site/develop/
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: web/
+          path: site/
 
       - name: Deploy to GitHub Pages
         id: deployment

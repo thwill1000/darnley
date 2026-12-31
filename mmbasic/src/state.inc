@@ -178,7 +178,7 @@ End Function
 ' @param  fnbr%  File number, already Open ... For Output.
 ' @param  name$  Free-text save name to record in the header.
 Sub state.write_body(fnbr%, name$)
-  Const hdr$ = UCase$(file.trim_extension$(file.get_name$(advent.file$)))
+  Const hdr$ = UCase$(file.trim_extension$(file.get_name$(advent.name$)))
   Print #fnbr%, hdr$ + " save file"
   Print #fnbr%, "1" ' file format version
   Print #fnbr%, Date$ + " " + Time$
@@ -200,12 +200,12 @@ End Sub
 Function state.save_file$(i)
   If i < 1 Or i > 10 Then Error "Invalid saved game number " + Str$(i)
   state.save_file$ = adv.game_root$ + "saves/"
-  Local parent_name$ = file.get_name$(file.get_parent$(advent.file$))
+  Local parent_name$ = file.get_name$(file.get_parent$(advent.name$))
   If Right$(parent_name$, 1) = ":" Then
     parent_name$ = Left$(parent_name$, Len(parent_name$) - 1) + "-drive"
   EndIf
   If parent_name$ <> "" Then Cat state.save_file$, parent_name$ + "/"
-  Const name$ = file.trim_extension$(file.get_name$(advent.file$)) + "_" + Str$(i) + ".sav"
+  Const name$ = file.trim_extension$(file.get_name$(advent.name$)) + "_" + Str$(i) + ".sav"
   Cat state.save_file$, name$
 End Function
 
@@ -262,7 +262,7 @@ Function state.read_body%(fnbr%, err$)
   err$ = ""
   Local s$, rr%, vv$
   Local ff%(Bound(flags%(), 1))
-  Local i%, cc%(Bound(state.counters%(), 1)), nc%
+  Local i%, counters%(Bound(state.counters%(), 1)), nc%
 
   Line Input #fnbr%, s$
   rr% = Val(s$)
@@ -288,10 +288,10 @@ Function state.read_body%(fnbr%, err$)
       If nc% <> Bound(state.counters%(), 1) Then
         err$ = "counters count mismatch."
       Else
-        For i% = Bound(cc%(), 0) To Bound(cc%(), 1)
+        For i% = Bound(counters%(), 0) To Bound(counters%(), 1)
           If Eof(#fnbr%) Then err$ = "missing counters data." : Exit For
           Line Input #fnbr%, s$
-          cc%(i%) = Val(s$)
+          counters%(i%) = Val(s$)
         Next
       EndIf
     EndIf
@@ -305,7 +305,7 @@ Function state.read_body%(fnbr%, err$)
     visited$ = vv$
     LongString Copy flags%(), ff%()
     For i% = Bound(state.counters%(), 0) To Bound(state.counters%(), 1)
-      state.counters%(i%) = cc%(i%)
+      state.counters%(i%) = counters%(i%)
     Next
   EndIf
 End Function

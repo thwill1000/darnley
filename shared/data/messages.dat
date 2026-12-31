@@ -42,7 +42,7 @@ the [[green:Colonel's study]], and south the [[green:tennis court]].
 
 LOC007_COLONELS_STUDY
 The body of [[green:Colonel Darnley]] lies upon an Afghan rug, a
-[[green:port glass]] lying on its side beside it. A [[green:tantalus]] of
+[[green:port glass]] lying beside him. A [[green:tantalus]] of
 decanters stands on the
 table, and a [[green:letter]] rests upon the writing desk. Mounted on the wall,
 there is a [[green:gun rack]] displaying sporting rifles and revolvers.
@@ -888,12 +888,12 @@ butler's pantry.
 ORCHARD_TO_TERRACE
 A weathered gate in the old stone wall leads through to the terrace, but it
 is shut fast. Rust and a skin of ice have seized the bolt, and the snow banked
-against it is smooth and unmarked. You will have to go another way round.
+against it is smooth and unmarked. You will have to find another way round.
 
 TERRACE_TO_ORCHARD
 A weathered gate in the orchard wall stands shut. Rust and a skin of ice
 have seized the bolt, and the snow drifted against it is smooth and unmarked.
-You will have to go another way round.
+You will have to find another way round.
 
 OBJ255_ROOK_SAY_RESPONSE
 The rook looks at you quizzically.@
@@ -948,7 +948,7 @@ The game accepts the following commands:@
     - talk to a suspect, e.g.@
       [[green:SAY what happened last night?]]@
       [[green:SAY you are guilty!]]@
-  [[green:FONT]] [[cyan:DEFAULT]]|[[cyan:SERIF]]|[[cyan:SMALL]]@
+  [[green:FONT]] [[cyan:DEFAULT]]|[[cyan:TINY]]|[[cyan:SMALL]]|[[cyan:MEDIUM]]|[[cyan:LARGE]]|[[cyan:SERIF]]@
     - change the font@
   [[green:HELP]]@
     - show this text@
@@ -975,7 +975,7 @@ The game accepts the following commands:@
     - talk to a suspect, e.g.@
       [[green:SAY what happened last night?]]@
       [[green:SAY you are guilty!]]@
-  [[green:FONT]] [[cyan:DEFAULT]]|[[cyan:SERIF]]|[[cyan:SMALL]]@
+  [[green:FONT]] [[cyan:DEFAULT]]|[[cyan:TINY]]|[[cyan:SMALL]]|[[cyan:MEDIUM]]|[[cyan:LARGE]]|[[cyan:SERIF]]@
     - change the font@
   [[green:HELP]]@
     - show this text@
@@ -1100,3 +1100,8 @@ window of which were all locked from the inside. The only keys were
 in the possession of the Colonel and his faithful butler.@
 @
 [[green:How could the sealed-room murder be committed?]]
+
+MAKE_AN_ACCUSATION
+You may now confront and accuse a suspect, e.g.@
+@
+  [[green:SAY cat, you are guilty!]]

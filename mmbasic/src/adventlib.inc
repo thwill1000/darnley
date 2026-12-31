@@ -4,7 +4,7 @@
 '!if !defined(NO_INCLUDE_GUARDS)
 On Error Skip 1 : Dim sys.VERSION = -1
 If sys.VERSION = -1 Then Error "'system.inc' not included"
-sys.requires("advdata", "console", "script", "state", "string", "words")
+sys.requires("advdata", "console", "inifile", "script", "state", "string", "words")
 sys.provides("advent")
 If sys.err$ <> "" Then Error sys.err$
 '!endif
@@ -17,10 +17,14 @@ Const LIMBO = -3
 Const MAX_TAKEABLE_WEIGHT = 99
 Const WILDCARD_MATCH = 100
 
+Dim advent.name$ = "unset-name"
+Dim advent.title$ = "unset-title"
+Dim advent.hires% = 0
 Dim advent.has_gfx%
 Dim DEBUG = 0
 Dim words$(MAX_WORDS) Length MAX_WORD_LENGTH
 Dim noun$, verb$
+Dim advent.options$(map.new%(10)) Length 32
 
 Function FAILED(i%) As Integer
   FAILED = i%
@@ -30,8 +34,9 @@ Function SUCCEEDED(i%) As Integer
   SUCCEEDED = Not i%
 End Function
 
-Sub init_advent(f$, no_gfx%, no_colour%, script$)
+Sub advent.init(f$, no_gfx%, no_colour%, script$)
   advent.has_gfx% = Not no_gfx%
+  map.init(advent.options$())
 
   If script$ <> "" Then
     If Not file.exists%(script$, "file") Then Error "Script file not found: " + f$
@@ -41,7 +46,27 @@ Sub init_advent(f$, no_gfx%, no_colour%, script$)
   EndIf
 
   init_console(no_colour%)
+
   advdata.init(f$)
+  Local i%, key$, value$
+  For i% = Bound(metadata$(), 0) To Bound(metadata$(), 1)
+    key$ = Field$(metadata$(i%), 1, "|")
+    value$ = Field$(metadata$(i%), 2, "|")
+    Select Case key$
+      Case "name"
+        advent.name$ = value$
+      Case "title"
+        advent.title$ = value$
+      Case Else
+        Error "Unknown metadata: " + key$
+    End Select
+  Next
+
+  advent.read_inifile()
+  If FAILED(advent.set_font%(map.get$(advent.options$(), "font"))) Then
+    Error "Failed to set font: " + map.get$(advent.options$(), "font")
+  EndIf
+
   state.reset()
 End Sub
 
@@ -64,6 +89,33 @@ Sub init_console(no_colour%)
   If InStr(Mm.Device$, "PicoMite") Then con.println("Loading, please wait...")
 End Sub
 
+Function advent.set_font%(font_name$)
+  Local new_font$ = LCase$(font_name$)
+  If new_font$ = "" Then new_font$ = "default"
+  Select Case new_font$
+    Case "default"
+      con.set_font(Choice(advent.hires%, 1, 7))
+    Case "large"
+      con.set_font(2)
+    Case "medium"
+      con.set_font(1)
+    Case "serif"
+      con.set_font(10)
+    Case "small"
+      con.set_font(7)
+    Case "tiny"
+      con.set_font(8)
+    Case Else
+      advent.set_font% = 1
+      Exit Function
+  End Select
+
+  If new_font$ <> map.get$(advent.options$(), "font") Then
+    map.put(advent.options$(), "font", new_font$)
+    advent.write_inifile()
+  EndIf
+End Function
+
 ' Count the number of data entries
 Function count_data%(label$)
   Local s$
@@ -80,8 +132,9 @@ Sub show_screen(fname$)
 
   con.clear()
   Const fh% = Mm.Info(FontHeight)
-  Const mode% = Choice(InStr(Mm.Device$, "PicoMiteVGA"), 4, -1)
-  Load Jpg adv.game_root$ + "/images/" + fname$, 0, 0, mode%
+  Const dither% = Choice(InStr(Mm.Device$, "PicoMiteVGA"), 4, -1)
+  Const scale% = 1 + (1 - advent.hires%)
+  Load Jpg adv.game_root$ + "/images/" + fname$, 0, 0, dither%, 0, 0, scale%
 
   Local msg$(4) Length 32
   msg$(1) = "(c) 1987-2026 Tom & Jim Williams"
@@ -90,10 +143,11 @@ Sub show_screen(fname$)
   msg$(4) = "          PRESS A KEY           "
   Local col%(4) = (Rgb(White), Rgb(Cyan), Rgb(Green), Rgb(Yellow))
 
+  Const y% = 227 * (1 + advent.hires%))
   Local i% = Bound(msg$(), 0), key$
   Do While key$ = "" And Not sys.break_flag%
     Colour col%(i%)
-    Text Mm.HRes / 2, Mm.VRes - fh% - 8, msg$(i%), C
+    Text Mm.HRes / 2, y%, msg$(i%), CM
     Inc i%
     If i% = Bound(msg$(), 1) + 1 Then i% = Bound(msg$(), 0)
     key$ = con.wait_for_key$(2000)
@@ -107,7 +161,7 @@ Sub show_help(new_screen%)
   print_message_or_fail(Choice(con.WIDTH <= 40, "HELP_TEXT_40", "HELP_TEXT"))
   If new_screen% Then
     con.println()
-    con.show_more_prompt(1)
+    con.show_more_prompt()
   EndIf
 End Sub
 
@@ -118,7 +172,7 @@ Sub show_intro(new_screen%)
   print_message_or_fail(Choice(con.WIDTH <= 40, "INTRO_40", "INTRO"))
   If new_screen% Then
     con.println()
-    con.show_more_prompt(1)
+    con.show_more_prompt()
   EndIf
 End Sub
 
@@ -140,9 +194,11 @@ Sub describe_loc()
   Const loc_tag$ = Field$(rooms$(r), 1, "|")
 
   If show_gfx% Then
-    Const y% = con.image_placeholder%(160 + Mm.Info(FontHeight))
-    Const mode% = Choice(InStr(Mm.Device$, "PicoMiteVGA"), 4, -1)
-    Load Jpg adv.game_root$ + "/images/" + loc_tag$ + ".jpg", 40, y% + Mm.Info(FontHeight) / 2, mode%
+    Const x% = 40 * (1 + advent.hires%)
+    Const y% = con.image_placeholder%(160 * (1 + advent.hires%) + Mm.Info(FontHeight)) + Int(Mm.Info(FontHeight) / 2)
+    Const dither% = Choice(InStr(Mm.Device$, "PicoMiteVGA"), 4, -1)
+    Const scale% = 1 + (1 - advent.hires%)
+    Load Jpg adv.game_root$ + "/images/" + loc_tag$ + ".jpg", x%, y%, dither%, 0, 0, scale%
     Mid$(visited$, r, 1) = "1"
   Else
     con.println()
@@ -337,7 +393,7 @@ Function verb_say()
   ' If it doesn't exist then use a fixed response from 'messages.dat'.
   Const target$ = obj_id$(obj_idx%)
   Const filename$ = LCase$(target$) + ".msg"
-  If Not Mm.Info(Exists File adv.game_root$ + "data/" + filename$) Then
+  If Not Mm.Info(Exists File adv.data_root$ + filename$) Then
     print_message_or_fail(UCase$(target$) + "_SAY_RESPONSE", 0, 1)
     Exit Function
   EndIf
@@ -437,7 +493,7 @@ End Function
 ' ineligible entry's body unread and must NOT decode - that content is
 ' never used.
 Function find_response%(filename$, topic_words$())
-  Open adv.game_root$ + "data/" + filename$ For Input As #1
+  Open adv.data_root$ + filename$ For Input As #1
 
   Local best_num_matches%, line_num%, num_matches%, s$
   Local requires$(MAX_WORDS) Length MAX_WORD_LENGTH
@@ -507,7 +563,7 @@ Sub print_response(filename$, line%)
     Exit Sub
   EndIf
 
-  Open adv.game_root$ + "data/" + filename$ For Input As #1
+  Open adv.data_root$ + filename$ For Input As #1
   Local i%, s$
   Do
     Line Input #1, s$
@@ -939,7 +995,7 @@ Function find_message%(tag$, requires$(), provides$(), first_line$, any%)
   Const fnbr% = 1
   Local s$, lines_consumed%
 
-  Open adv.game_root$ + "data/messages.dat" For Input As #1
+  Open adv.data_root$ + "messages.dat" For Input As #1
   Do While Not Eof(fnbr%)
     Line Input #fnbr%, s$
     If s$ = tag$ Then
@@ -1093,24 +1149,11 @@ End Function
 '!dynamic_call verb_font
 Function verb_font()
   If count_words%(words$()) <> 2 Then words$(2) = ""
-
-  Select Case words$(2)
-    Case "default"
-      con.set_font(7)
-      verb_font = 1
-    Case "serif"
-      con.set_font(10)
-      verb_font = 1
-    Case "small"
-      con.set_font(8)
-      verb_font = 1
-  End Select
-
-  If verb_font Then
+  verb_font = 1
+  If SUCCEEDED(advent.set_font%(words$(2))) Then
     con.println("OK.")
   Else
-    con.print_fail("Try `FONT DEFAULT`, `FONT SERIF`, or `FONT SMALL`.")
-    verb_font = 1
+    con.print_fail("Try `FONT DEFAULT`, `FONT TINY`, `FONT SMALL`, `FONT MEDIUM`, `FONT LARGE` or `FONT SERIF`.")
   EndIf
 End Function
 
@@ -1170,3 +1213,36 @@ Function verb_save()
   verb_save = 1
   Const dummy% = state.save%()
 End Function
+
+' Reads contents of advent.options$() map from .ini file.
+Sub advent.read_inifile()
+  map.clear(advent.options$())
+
+  Const inifile$ = adv.game_root$ + advent.name$ + ".ini"
+  If file.exists%(inifile$) Then
+    Open inifile$ For Input As #1
+    Local ok% = inifile.read%(1, advent.options$())
+    Close #1
+    If Not ok% Then Error "read_inifile: " + sys.err$
+  EndIf
+
+  Local s$ = map.get$(advent.options$(), "font")
+  If s$ = sys.NO_DATA$ Then map.put(advent.options$(), "font", "default")
+
+  s$ = map.get$(advent.options$(), "more")
+  Select Case s$
+    Case "0", "1" : ' the value is valid so do nothing.
+    Case Else     : map.put(advent.options$(), "more", "1")
+  End Select
+End Sub
+
+' Writes contents of advent.options$() map to .ini file.
+Sub advent.write_inifile()
+  map.put(advent.options$(), "more", Str$(con.more))
+
+  Const inifile$ = adv.game_root$ + advent.name$ + ".ini"
+  Open inifile$ For Output As #1
+  Local ok% = inifile.write%(1, advent.options$())
+  Close #1
+  If Not ok% Then Error "write_inifile: " + sys.err$
+End Sub

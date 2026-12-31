@@ -3,7 +3,7 @@ import { makeMatchInput } from '../src/match.js';
 import { applyReplacements } from '../src/words.js';
 
 // Mirrors the relevant lines of the real !replacements section in
-// mmbasic/data/advent.dat / mmbasic/src/tests/data/advent.dat.
+// shared/data/advent.dat / mmbasic/src/tests/data/advent.dat.
 const REPLACEMENTS = [
   { canonical: 'millicent', aliases: ['milicent', 'millicents', 'milicents'] },
   { canonical: 'gramophone', aliases: ['gramaphone', 'gramaphon'] },

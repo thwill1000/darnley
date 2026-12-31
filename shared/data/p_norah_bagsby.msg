@@ -161,7 +161,7 @@ work proper, though I know Mrs. G. thinks I'm lazy sometimes. I
 don't know what more you'd want me to say about myself."
 
 +(mellors/gamekeeper) opinion
-"A rough man. A womaniser by all accounts."
+"He's a rough one, sir. One for the ladies, so they say."
 
 +(cat/chester/ginger) opinion
 "Oh, that's Chester, sir. He's ever so sweet, though he does shed
@@ -243,6 +243,10 @@ Mr. B.'s pantry on account of it."
 
 +(arthur/millicent/sarah/redvers) +(bed/retire/retired)
 "I don't know, sir. I was on my camp bed by then."
+
++wake who (you/billingsgate/butler)
+"I woke when Mr. Coniston came to wake Mr. B., sir, and I stayed
+where I was."
 
 +servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
 "Me and Mrs. G. have the servants' quarters, sir, but Sir Redvers had it, so we
@@ -418,14 +422,14 @@ intruder | +anyone +(outside/outdoors)
 "Oh, sir, I hope not! I never saw nobody strange, honest I didn't. It
 frightens me even to think of it."
 
-+(front/main/entrance) +(door/doors)
++door +(front/main/entrance)
 "The master bolts it himself when he goes up, sir. I never saw it last night -
 I was in bed before then, honest."
 
-+(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
++gate | +door +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
 "Nobody goes through it, sir. It's rusted shut."
 
-+(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)
++door +(kitchen/back/outside)
 "It's never locked, sir - Mrs. G. says there's no sense, with Mr. Mellors and
 the tradesmen in and out."
 

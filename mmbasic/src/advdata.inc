@@ -9,25 +9,42 @@ If sys.err$ <> "" Then Error sys.err$
 '!endif
 
 Dim adv.game_root$
+Dim adv.data_root$
 
 advdata.set_root(Mm.Info(Path))
 
 Sub advdata.set_root(d$)
-  Local d_$ = d$
+  Local d_$ = d$, use_local_data%, use_shared_data%
   If Right$(d_$, 1) = "/" Or Right$(d_$, 1) = "\" Then d$ = Left$(d_$, Len(d_$) - 1)
-  Do While Not file.exists%(d_$ + "/data", "dir")
+  Do
+    use_local_data% = file.exists%(d_$ + "/data", "dir")
+    use_shared_data% = file.exists%(d_$ + "/images", "dir") And file.exists%(d_$ + "/../shared/data", "dir")
+    If use_local_data% Or use_shared_data% Then Exit Do
     d_$ = file.get_parent$(d_$)
     If d_$ = "" Then Error "Failed to set game root: " + d$
   Loop
   adv.game_root$ = d_$ + "/"
+  adv.data_root$ = d_$ + "/" + Choice(use_local_data%, "", "../shared/") + "data/"
 End Sub
 
 Sub advdata.init(f$)
-  Local f_$ = Choice(f$ = "", adv.game_root$ + "data/advent.dat", f$)
+  Local f_$ = Choice(f$ = "", adv.data_root$ + "advent.dat", f$)
+  read_metadata(f_$)
   read_rooms(f_$)
   read_additional_exits(f_$)
   read_objects(f_$)
   read_replacements(f_$)
+End Sub
+
+Sub advdata.clear()
+  Erase metadata$(), rooms$(), additional_exits$(), objects$(), adv.replacements$()
+End Sub
+
+' Read the metadata
+Sub read_metadata(f$)
+  Const num_entries% = count_advent_section%(f$, "!metadata")
+  Dim metadata$(Max(num_entries%, 2)) Length 64
+  If read_advent_section%(f$, "!metadata", metadata$()) <> num_entries% Then Error "Metadata data mismatch"
 End Sub
 
 ' Read the room data
@@ -236,7 +253,7 @@ End Function
 ' needed.
 Function message_exists%(tag$)
   Local s$
-  Open adv.game_root$ + "data/messages.dat" For Input As #1
+  Open adv.data_root$ + "messages.dat" For Input As #1
   Do While Not Eof(#1)
     Input #1, s$
     If Field$(s$, 1, "|") = tag$ Then

@@ -24,6 +24,7 @@ Const NO_FLAGS$ = "<no flags>"
 #Include "splib/math.inc"
 #Include "splib/set.inc"
 #Include "splib/vt100.inc"
+#Include "splib/inifile.inc"
 #Include "sptest/unittest.inc"
 
 sys.provides("console")
@@ -82,7 +83,7 @@ End Sub
 
 advdata.set_root(Mm.Info(Path) + "../../")
 advdata.init()
-fixture_path$ = Mm.Info(Path) + "../../../testdata/dialogue-matching.tsv"
+fixture_path$ = Mm.Info(Path) + "../../../shared/testdata/dialogue-matching.tsv"
 register_fixture_groups()
 run_tests()
 End

@@ -37,7 +37,7 @@ tell you if it's one of Sebastian's."
 
 revolver
 !requires x_gunrack
-"Sebastian kept a pair of revolvers in the study gun rack - I noticed one was
+"Sebastian kept a pair of revolvers in the study gun rack - I only knew one was
 missing when Billingsgate mentioned it. I don't know when it went, or who
 might have taken it."
 
@@ -295,6 +295,10 @@ else."
 +redvers +(bed/retire/retired)
 "I couldn't say. I only know Billingsgate had to wake him later."
 
++wake who (you/billingsgate/butler)
+"Nobody woke me, Inspector - I hadn't gone to bed. I was changing when
+I heard Billingsgate go up to wake Sir Redvers."
+
 +servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
 "Mrs. Goodbody and Norah gave up their room for Sir Redvers, and Billingsgate
 had camp beds put up in his pantry. I authorised it myself, Inspector - there
@@ -455,7 +459,7 @@ whatever anyone supposes."
 
 +(remarriage/remarry/remarrying/marriage) again
 "I can't imagine why you would ask me that today of all days. I haven't the
-smallest intention of discussing my future with my husband not yet in the
+smallest intention of discussing my future while my husband is not yet in the
 ground."
 
 +arthur +arthur +(money/income/rich/poor/wealthy/fortune/prospects/job/work/occupation/profession/living)
@@ -503,17 +507,21 @@ intruder | +anyone +(outside/outdoors)
 begging at the kitchen door two days ago, but I never laid eyes on
 him."
 
-+(front/main/entrance) +(door/doors)
++door +(front/main/entrance)
 "Sebastian always bolted it himself when he went up - a habit from his army
 days. He didn't go up last night, so I suppose it was left on the latch. I can't
 say I gave it a thought."
 
-+(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
++gate | +door +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
 "I believe it has been stuck since the autumn, Inspector. Nobody uses it in
 winter."
 
-+(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)
++door +(kitchen/back/outside)
 "I couldn't say, Inspector. I don't go into the kitchen."
+
++pantry +(through/past/pass/passed/passing/walk/walked/cross/crossed/anyone)
+"I really couldn't say, Inspector. I was nowhere near it. You would
+have to ask the servants."
 
 +(body/colonel/husband) where
 "In his study, I'm told - I haven't gone in there myself, and I don't

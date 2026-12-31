@@ -50,9 +50,12 @@ describe('VERB_HANDLERS.cheat', () => {
   it('feeds handleNewClue() so all_clues gets set and the count is announced', () => {
     const state = createState(1);
     VERB_HANDLERS.cheat(gameData, state);
-    const announcement = handleNewClue(state, clues);
+    const announcement = handleNewClue(state, clues, new Map([
+      ['MAKE_AN_ACCUSATION', [{ requires: [], provides: [], body: ['Make an accusation.'] }]],
+    ]));
     expect(state.flags.has('all_clues')).toBe(true);
     expect(announcement).toContain('* You have found 3 of 3 clues! *');
+    expect(announcement).toContain('Make an accusation.');
   });
 
   it('lets SAY reach a suspect who is not in the current room', () => {

@@ -262,7 +262,7 @@ async function runCommandLoop(ui, gameData, state, {
     if (result.errorMessage) ui.printFail(result.errorMessage);
 
     if (hasFlag(state, 'new_clue')) {
-      const announcement = handleNewClue(state, gameData.clues);
+      const announcement = handleNewClue(state, gameData.clues, gameData.messages);
       if (announcement) ui.printHtml(announcement);
     }
 

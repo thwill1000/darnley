@@ -21,8 +21,8 @@ The main weaknesses are:
   lifecycle bugs.
 - Saved-game deserialization validates only part of the state. Room IDs and
   visited values are not checked against loaded game data.
-- Deployment does not run tests and directly replaces symlinks and copies data
-  on GitHub Pages.
+- Deployment does not run tests and copies shared data into the GitHub Pages
+  artifact.
 - There is no lint, type-check, build, or browser-level smoke-test stage.
 - The data and test suite are substantial, but workflow documentation and a
   single deployable artifact are missing.

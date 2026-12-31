@@ -1,3 +1,8 @@
+!metadata
+# key | value
+name|darnley
+title|The Sealed Room Murder
+
 !locations
 # id | name | pattern | num exits | exits...
 LOC001_BATHROOM|bathroom|bathroom|1|LOC025_LANDING
@@ -148,6 +153,7 @@ boots|boot
 broken|broke|break|breaks|breaking|smashed|shattered
 business|shares|debt|debts|invest|invested|investment|investments|loan|lend|lent|borrow|borrowed|ruin
 butler servant|butler|butlers
+catch|catches|latch|latches
 chopin|chopins|nocturne|nocturnes
 cigar|cigars
 cigarette|cigarettes
@@ -159,6 +165,7 @@ darnley|darnleys
 daughter|daughters
 die|died|dying|death|dead
 dismissal|dismissed|fired|sacked|sack|given notice
+door|doors
 doormat|door mat
 drinks|drink|drank|drunk|drinking
 enemy|enemies|threat|threats|threaten|threatened|threatening|grudge|hate|hated
@@ -194,6 +201,7 @@ perfume|perfumes|scent|scents
 photographs|photos
 poacher|poachers|poaching|poached
 policeman|constable|bobby|pegg
+port|wine|wines
 prints|marks|tracks
 redvers|redverss|slingsby|slingsbys
 refuse|refused|refusing|refusal|reject|rejected
@@ -214,6 +222,7 @@ speak|spoke|spoken|talk|talked
 suit|countrysuit|country suit
 tantalus|decanter|decanters
 tramp|tramps|beggar|beggars|vagrant|vagrants|vagabond|hobo
+wake|wakes|woke|woken|waking
 what|whats
 where|wheres
 who|whos

@@ -29,21 +29,21 @@ mkdir -p "$PKG_DIR/saves"
 mkdir -p "$PKG_DIR/scripts"
 
 # Sanity check the expected source directories exist before copying.
-for d in data images; do
+for d in ../shared/data images; do
   if [ ! -d "$d" ]; then
     echo "ERROR: expected directory '$d' not found in $SCRIPT_DIR" >&2
     exit 1
   fi
 done
 
-echo "Copying from 'src/data/' to '$PKG_DIR/data/' ..."
+echo "Copying from '../shared/data/' to '$PKG_DIR/data/' ..."
 
-cp -R data "$PKG_DIR/"
+cp -R ../shared/data "$PKG_DIR/data"
 rm "$PKG_DIR/data/p_template_suspect.msg"
 cp -R images "$PKG_DIR/"
 cp INSTRUCTIONS.md "$PKG_DIR/"
 
-# Obfuscate the copied data files in place. mmbasic/data/ (the source
+# Obfuscate the copied data files in place. shared/data/ (the source
 # checked into git) is left completely untouched - only the copy inside
 # $PKG_DIR/data is modified. Any Error raised by the tool (including its
 # hard-fail safety check) propagates a non-zero exit under `set -euo

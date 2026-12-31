@@ -25,6 +25,7 @@ Dim con.fd_in    ' file descriptor to read input from
 Dim con.fd_out   ' file descriptor to echo input to
 Dim con.more = 1 ' show the [MORE] prompt if more than a page of output
                  ' (approx con.HEIGHT lines) is written without a prompt
+Dim con.more_shown%     ' Set 1 after the first [MORE] prompt has been shown
 Dim con.history%(255)   ' history buffer for user input.
 Dim con.no_colour%      ' 1 = colour text disabled.
 Dim con.spin_enabled    ' is the progress spinner enabled ?
@@ -406,7 +407,7 @@ End Sub
 
 ' Shows the "[MORE]" prompt and waits for a keypress,
 ' also clears the 'con.lines' page counter.
-Sub con.show_more_prompt(extra%)
+Sub con.show_more_prompt()
   con.lines = 0
   If Not con.more Then Exit Sub
 
@@ -414,7 +415,10 @@ Sub con.show_more_prompt(extra%)
   con.foreground(con.prompt_colour$, 1)
 
   Local msg$ = "[MORE] "
-  If extra% Then Cat msg$, "- press a key"
+  If Not con.more_shown% Then
+    Cat msg$, "- press a key"
+    con.more_shown% = 1
+  EndIf
   Print msg$;
   Local tmp$ = con.wait_for_key$()
 
@@ -896,11 +900,11 @@ Sub con.spin()
 End Sub
 
 ' Sets the font and updates the console width and height.
-Sub con.set_font(size%)
+Sub con.set_font(font_nbr%)
   If con.batch% Then Exit Sub
-  If size% = Mm.Info(Font) Then Exit Sub
+  If font_nbr% = Mm.Info(Font) Then Exit Sub
   con.endl()
-  Font size%
+  Font font_nbr%
   con.WIDTH = Mm.HRes \ Mm.Info(FontWidth)
   con.HEIGHT = Mm.VRes \ Mm.Info(FontHeight)
   ' wb(&h20, con.HEIGHT) ' Needed for Z-MIM.

@@ -18,6 +18,7 @@ Option Default Integer
 #Include "splib/math.inc"
 #Include "splib/set.inc"
 #Include "splib/vt100.inc"
+#Include "splib/inifile.inc"
 #Include "sptest/unittest.inc"
 
 sys.provides("console")
@@ -50,7 +51,7 @@ End Sub
 advdata.set_root(Mm.Info(Path) + "../../")
 advdata.init()
 
-Const DATA_FILE$ = adv.game_root$ + "data/advent.dat"
+Const DATA_FILE$ = adv.data_root$ + "advent.dat"
 Const NUM_CLUES% = count_advent_section%(DATA_FILE$, "!clues")
 Dim clues$(Max(NUM_CLUES%, 2)) Length MAX_WORD_LENGTH
 If read_advent_section%(DATA_FILE$, "!clues", clues$()) <> NUM_CLUES% Then Error "Clue data mismatch"

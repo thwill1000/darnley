@@ -165,8 +165,8 @@ describe('parseObjects()', () => {
 });
 
 describe('parseReplacements()', () => {
-  it('parses all 97 replacement lines from the game data', () => {
-    expect(parseReplacements(adventText)).toHaveLength(97);
+  it('parses all 101 replacement lines from the game data', () => {
+    expect(parseReplacements(adventText)).toHaveLength(101);
   });
 
   it('preserves file order and keeps repeated canonicals as separate entries', () => {
@@ -234,12 +234,12 @@ describe('parseClues()', () => {
 });
 
 describe('parseMessages()', () => {
-  it('parses 141 unique tags, 144 entries total (a few tags have more than one entry)', () => {
+  it('parses 142 unique tags, 145 entries total (a few tags have more than one entry)', () => {
     const messages = parseMessages(messagesText);
-    expect(messages.size).toBe(141);
+    expect(messages.size).toBe(142);
     let totalEntries = 0;
     for (const entries of messages.values()) totalEntries += entries.length;
-    expect(totalEntries).toBe(144);
+    expect(totalEntries).toBe(145);
   });
 
   it('parses INTRO as a single entry with no directives', () => {

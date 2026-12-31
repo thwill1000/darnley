@@ -53,7 +53,7 @@ him. I never heard whether he did."
 
 +(statue/statues) +(missing/sunken/fourth/gone)
 "Someone - I forget who - told me that a beggar had pushed it into
-the pond. Out of spite I suppose."
+the pond. Out of spite, I suppose."
 
 schubert
 "Schubert? No, it was Chopin I heard last night, the same phrase again and
@@ -264,6 +264,11 @@ up to bed."
 +redvers +(bed/retire/retired)
 "I saw him going into the servants' quarters as I came up, about half past ten."
 
++wake who (you/billingsgate/butler)
+"I woke at about quarter past eleven and heard Sarah playing. Later,
+at about midnight, there was such a racket that nobody could have
+slept."
+
 +servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
 "Mrs. G. and Norah usually have the servants' quarters upstairs, but Sir Redvers
 was put in there, so I suppose they must have doubled up with Billingsgate
@@ -465,18 +470,22 @@ intruder | +anyone +(outside/outdoors)
 "I never saw anyone who didn't belong here, Inspector. But I was in
 bed from half past ten - how would I know who was about?"
 
-+(front/main/entrance) +(door/doors)
++door +(front/main/entrance)
 "Daddy always bolted it himself when he went up - he never trusted anyone else
 to do it properly. I didn't hear him come up last night, so I suppose it was
 left as it was."
 
-+(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
++gate | +door +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
 "That old gate? It has been stuck for months. I showed Arthur round the grounds
 after lunch and we tried it, but it wouldn't budge."
 
-+(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)
++door +(kitchen/back/outside)
 "I've no idea - I never go through the kitchen. You would have to ask Mrs.
 Goodbody."
+
++pantry +(through/past/pass/passed/passing/walk/walked/cross/crossed/anyone)
+"Through the pantry? I couldn't say, Inspector. I was upstairs in my
+room."
 
 +(body/colonel/father) where
 "In the study, on that dreadful rug. I haven't seen it - I don't want

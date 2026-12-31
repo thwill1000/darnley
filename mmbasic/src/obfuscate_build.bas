@@ -7,7 +7,7 @@
 ' Obfuscates the data files in a built distribution's data/ directory in
 ' place, so casual inspection (cat, opening in a text editor) doesn't
 ' trivially spoil the mystery, while leaving the checked-in source in
-' mmbasic/data/ completely untouched.
+' shared/data/ completely untouched.
 '
 ' See 2026-09-16-data-obfuscation-plan.md for the full design. In brief:
 '   - advent.dat: every non-blank line is obfuscated EXCEPT section-header
@@ -29,7 +29,7 @@
 '   mmbasic obfuscate_build.bas <data-dir>
 '
 ' <data-dir> is obfuscated IN PLACE (intended to be a build output
-' directory such as dist/darnley/data/, already a copy of mmbasic/data/ -
+' directory such as dist/darnley/data/, already a copy of shared/data/ -
 ' see build.sh). A fixed seed is used so repeated builds from the same
 ' source produce byte-identical output.
 

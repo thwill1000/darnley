@@ -15,7 +15,7 @@ require an explicit confirmation, with buttons labelled **YES** and **NO**.
   confirmation. Former quit aliases (`Q`, `DIE`, `END`, and `EXIT`) no longer
   invoke restart or exit the game.
 - The command behavior change applies only to the web port. `web/data/messages.dat`
-  links to `mmbasic/data/messages.dat`, so changing the shared help text also
+  is copied from `shared/data/messages.dat`, so changing the shared help text also
   changes the MMBasic help text; this limited shared-data effect is accepted.
 
 ## Implementation

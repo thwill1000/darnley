@@ -85,12 +85,12 @@ End Function
 Function script.script_file$(i)
   If i < 1 Or i > 10 Then Error "Invalid script number: " + Str$(i)
   script.script_file$ = adv.game_root$ + "scripts/"
-  Local parent_name$ = file.get_name$(file.get_parent$(advent.file$))
+  Local parent_name$ = file.get_name$(file.get_parent$(advent.name$))
   If Right$(parent_name$, 1) = ":" Then
     parent_name$ = Left$(parent_name$, Len(parent_name$) - 1) + "-drive"
   EndIf
   If parent_name$ <> "" Then Cat script.script_file$, parent_name$ + "/"
-  Const name$ = file.trim_extension$(file.get_name$(advent.file$)) + "_" + Str$(i) + ".scr"
+  Const name$ = file.trim_extension$(file.get_name$(advent.name$)) + "_" + Str$(i) + ".scr"
   Cat script.script_file$, name$
 End Function
 
@@ -130,7 +130,7 @@ End Sub
 ' Replays the walkthrough file (.wlk) for the current adventure.
 Sub script.walkthrough()
 
-  Local f_in$ = file.trim_extension$(advent.file$) + ".wlk"
+  Local f_in$ = file.trim_extension$(advent.name$) + ".wlk"
   If Not file.exists%(f_in$) Then con.print_fail("No walkthrough available.") : Exit Sub
 
   If con.fd_out <> 0 Then con.print_fail("Cannot play walkthrough whilst recording script.") : Exit Sub

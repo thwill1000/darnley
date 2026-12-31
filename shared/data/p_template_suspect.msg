@@ -241,6 +241,9 @@ stacked furniture
 +dressing +gown | +dressinggown
 "dressing gown response"
 
++wake who (you/billingsgate/butler)
+"waking response"
+
 +servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
 "servants sleeping response"
 
@@ -361,6 +364,9 @@ inheritance will estate money (left/leave)
 +(stone/rock)
 "stone response"
 
++catch (window/study/french)
+"window catch response"
+
 +arthur +study (ask/asked/open/door/window/key/knock/knocked/broken/find/found/go/went/when)
 "arthur study response"
 
@@ -373,13 +379,13 @@ inheritance will estate money (left/leave)
 intruder | +anyone +(outside/outdoors)
 "intruder response"
 
-+(front/main/entrance) +(door/doors)
++door +(front/main/entrance)
 "front door response"
 
-+(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
++gate | +door +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
 "orchard gate response"
 
-+(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)
++door +(kitchen/back/outside)
 "kitchen door response"
 
 +pantry +(through/past/pass/passed/passing/walk/walked/cross/crossed/anyone)

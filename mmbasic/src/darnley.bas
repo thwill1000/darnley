@@ -1,5 +1,7 @@
 '_The Sealed Room Murder
 '_Copyright (c) 1987-2026 Tom & Jim Williams, All Rights Reserved
+'_IFID: DFE61186-F020-4FC9-A432-262518D8A8E2
+'_IFDB entry: https://ifdb.org/viewgame?id=w6974fqpqpjj0x3f
 
 Option Base 1
 Option Default Integer
@@ -8,6 +10,9 @@ Option Explicit On
 #Include "splib/system.inc"
 #Include "splib/file.inc"
 #Include "splib/string.inc"
+#Include "splib/array.inc"
+#Include "splib/map.inc"
+#Include "splib/inifile.inc"
 #Include "console.inc"
 #Include "script.inc"
 #Include "words.inc"
@@ -18,14 +23,12 @@ Option Explicit On
 #Include "darnley_xtra.inc"
 
 If Mm.Device$ = "MMB4L" And get_option$("nogfx") = "0" And get_option$("script") = "" Then
-  Option Simulate PicoMiteVGA
+  ' Option Simulate PicoMiteVGA
+  Option Simulate CMM2
 EndIf
 
-Const VERSION = 100300 ' v1.0.0
+Const VERSION = 101300 ' v1.1.0
 Const NUM_ACCUSE_REPLIES = count_data%("accuse_reply_data")
-
-Const advent.file$ = "darnley" ' Required by 'script.inc'
-Const advent.title$ =  "The Sealed Room Murder" ' Required by 'adventlib.inc'
 
 Dim accuse_replies$(Max(NUM_ACCUSE_REPLIES, 2)) Length 32
 Dim cmd$
@@ -90,7 +93,7 @@ Sub init_darnley()
   Const nocolour% = get_option$("nocolour") = "1"
   Const script$ = get_option$("script")
   If script$ <> "" Then nogfx% = 1
-  Const data_file$ = adv.game_root$ + "data/advent.dat"
+  Const data_file$ = adv.data_root$ + "advent.dat"
 
   If script$ = "" And Not nogfx% Then
     Option Console Both
@@ -99,13 +102,24 @@ Sub init_darnley()
         Mode 2
       ElseIf InStr(Mm.Device$, "HDMI") Then
         Mode 5
+      ElseIf Mm.Info$(Platform) = "PicoCalc" Then
+        ' No mode - PicoCalc
+      Else
+        Error "Unsupported device: " + Mm.Device$
       EndIf
+    ElseIf InStr(Mm.Device$, "Colour Maximite 2") Then
+      advent.hires% = 1
+      Mode 8, 16
+    ElseIf InStr(Mm.Device$, "MMBasic for Windows") Then
+      ' Though will currently report ERROR due to absence of LOAD JPG command.
+      advent.hires% = 1
+      Mode 8, 16
     Else
-      Mode 7
+      Error "Unsupported device: " + Mm.Device$
     EndIf
   EndIf
 
-  init_advent(data_file$, nogfx%, nocolour%, script$)
+  advent.init(data_file$, nogfx%, nocolour%, script$)
   read_questions(data_file$)
   read_clues(data_file$)
   read_accuse_replies()
@@ -151,6 +165,10 @@ Sub handle_new_clue()
     con.println("* You have found " + Str$(count%) + " of " + Str$(num_clues%) + " clues! *")
     con.foreground("reset")
     state.counters%(1) = count%
+    If count% = num_clues% Then
+      con.println()
+      print_message_or_fail("MAKE_AN_ACCUSATION")
+    EndIf
   EndIf
 End Sub
 

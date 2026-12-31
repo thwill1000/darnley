@@ -11,7 +11,7 @@ business. I was not given your name."
 
 slippers
 "I believe these are Mr. Coniston's slippers. He was wearing them
-when he woke me up to help the Colonel."
+when he woke me."
 
 boots
 "The boots belong to Sir Redvers. They are - shall we say - on the large side,
@@ -288,6 +288,10 @@ room and shared my pantry."
 "Mr. Coniston was in his dressing gown and slippers when he woke me at
 twenty to midnight, sir. I thought nothing of it at the time, given the hour."
 
++wake who (you/billingsgate/butler)
+"Mr. Coniston woke me at twenty to midnight, sir. He had found the
+study door locked and could get no answer."
+
 +servant +(sleep/stay/stayed/staying) | +(camp/curtain) (bed/beds) | +(bed/beds) +pantry
 "Mrs. Goodbody and young Norah have the servants' quarters upstairs as a rule,
 sir, but Sir Redvers was put in there yesterday. I had two camp beds set up for
@@ -464,6 +468,10 @@ are ever told, above stairs or below."
 afterwards to try the catch. Beyond that I couldn't tell you anything - I never
 saw where it came from, nor where it landed."
 
++catch (window/study/french)
+"It was fastened, sir. I put my hand through the broken pane and felt
+the catch myself before I turned it."
+
 +arthur +study (ask/asked/open/door/window/key/knock/knocked/broken/find/found/go/went/when)
 "Mr. Coniston woke me at about twenty to midnight, sir. He said he had come down for a smoke,
 seen a light under the study door and could get no answer. I offered to try my
@@ -488,17 +496,17 @@ the Colonel retires, and the kitchen door is never locked, so it is
 possible, but I saw no-one. A tramp was about two days ago, but Mr.
 Mellors informs me he was seen off the grounds."
 
-+(front/main/entrance) +(door/doors)
++door +(front/main/entrance)
 "The front door is left on the latch until the Colonel retires, sir - he
 preferred to see to it himself, and he did not go up last night. I turned in at
 half past ten and did not look at it again. Mr. Coniston and I went out by it when we
 went round to the french window, and it opened without any difficulty."
 
-+(door/gate) +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
++gate | +door +(orchard/terrace/wall/rusted/rust/bolt/stuck) -(study/window/glass/kitchen)
 "The gate in the orchard wall, sir? It has been shut fast since the autumn.
 The bolt is rusted. We have to go the long way around."
 
-+(kitchen/back) +(door/doors) +(open/opened/shut/closed/locked/unlocked/bolted)
++door +(kitchen/back/outside)
 "Unlocked, sir, by long custom. I was cleaning boots in that kitchen until half past ten
 and it was not locked then."
 
