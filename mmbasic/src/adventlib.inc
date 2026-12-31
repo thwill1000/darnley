@@ -161,7 +161,7 @@ Sub show_help(new_screen%)
   print_message_or_fail(Choice(con.WIDTH <= 40, "HELP_TEXT_40", "HELP_TEXT"))
   If new_screen% Then
     con.println()
-    con.show_more_prompt(1)
+    con.show_more_prompt()
   EndIf
 End Sub
 
@@ -172,7 +172,7 @@ Sub show_intro(new_screen%)
   print_message_or_fail(Choice(con.WIDTH <= 40, "INTRO_40", "INTRO"))
   If new_screen% Then
     con.println()
-    con.show_more_prompt(1)
+    con.show_more_prompt()
   EndIf
 End Sub
 
