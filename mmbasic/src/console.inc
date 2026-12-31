@@ -896,11 +896,11 @@ Sub con.spin()
 End Sub
 
 ' Sets the font and updates the console width and height.
-Sub con.set_font(size%)
+Sub con.set_font(font_nbr%)
   If con.batch% Then Exit Sub
-  If size% = Mm.Info(Font) Then Exit Sub
+  If font_nbr% = Mm.Info(Font) Then Exit Sub
   con.endl()
-  Font size%
+  Font font_nbr%
   con.WIDTH = Mm.HRes \ Mm.Info(FontWidth)
   con.HEIGHT = Mm.VRes \ Mm.Info(FontHeight)
   ' wb(&h20, con.HEIGHT) ' Needed for Z-MIM.

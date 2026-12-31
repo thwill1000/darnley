@@ -4,16 +4,18 @@
 
 ### Added
 
-- Display graphics in 16-bit colour on CMM2.
+- "Hires" display: 640x480x16-bit colour for CMM2, MMB4L and MMB4W.
 - Prompt the player to make an accusation once all clues found.
+- More font choices: DEFAULT, TINY, SMALL, MEDIUM, LARGE
 
 ### Changed
 
 - Minor enhancements/fixes to messages and dialogue.
+- Improved 4-bit graphics for PicoMiteVGA version.
 
 ### Fixed
 
-- Use FONT 7 as the default on CMM2 to match the PicoMite versions.
+- item 1
 
 ## Version 1.0.0 - 2026-12-26
 

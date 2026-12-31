@@ -29,10 +29,10 @@ for src_file in "$SRC_DIR"/*.png; do
 
     case "$filename" in
         "END_SCREEN"|"SPLASH_SCREEN")
-            MMBASIC_DIMENSIONS="320x320>"
+            MMBASIC_DIMENSIONS="640x640>"
             ;;
         *)
-            MMBASIC_DIMENSIONS="240x160!"
+            MMBASIC_DIMENSIONS="480x320!"
             ;;
     esac
 

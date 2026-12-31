@@ -20,7 +20,8 @@ Option Explicit On
 #Include "darnley_xtra.inc"
 
 If Mm.Device$ = "MMB4L" And get_option$("nogfx") = "0" And get_option$("script") = "" Then
-  Option Simulate PicoMiteVGA
+  ' Option Simulate PicoMiteVGA
+  Option Simulate CMM2
 EndIf
 
 Const VERSION = 101300 ' v1.1.0
@@ -101,21 +102,26 @@ Sub init_darnley()
         Mode 2
       ElseIf InStr(Mm.Device$, "HDMI") Then
         Mode 5
+      ElseIf Mm.Info$(Platform) = "PicoCalc" Then
+        ' No mode - PicoCalc
       Else
         Error "Unsupported device: " + Mm.Device$
       EndIf
     ElseIf InStr(Mm.Device$, "Colour Maximite 2") Then
-      Mode 7, 16
+      advent.hires% = 1
+      Mode 8, 16
     ElseIf InStr(Mm.Device$, "MMBasic for Windows") Then
       ' Though will currently report ERROR due to absence of LOAD JPG command.
-      Mode 7, 16
+      advent.hires% = 1
+      Mode 8, 16
     Else
       Error "Unsupported device: " + Mm.Device$
     EndIf
-    Font 7
   EndIf
 
   init_advent(data_file$, nogfx%, nocolour%, script$)
+  words$(1) = "font" : words$(2) = "default" : words$(3) = ""
+  Local tmp% = verb_font()
   read_questions(data_file$)
   read_clues(data_file$)
   read_accuse_replies()

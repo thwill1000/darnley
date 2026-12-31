@@ -17,6 +17,7 @@ Const LIMBO = -3
 Const MAX_TAKEABLE_WEIGHT = 99
 Const WILDCARD_MATCH = 100
 
+Dim advent.hires% = 0
 Dim advent.has_gfx%
 Dim DEBUG = 0
 Dim words$(MAX_WORDS) Length MAX_WORD_LENGTH
@@ -81,7 +82,8 @@ Sub show_screen(fname$)
   con.clear()
   Const fh% = Mm.Info(FontHeight)
   Const dither% = Choice(InStr(Mm.Device$, "PicoMiteVGA"), 4, -1)
-  Load Jpg adv.game_root$ + "/images/" + fname$, 0, 0, dither%
+  Const scale% = 1 + (1 - advent.hires%)
+  Load Jpg adv.game_root$ + "/images/" + fname$, 0, 0, dither%, 0, 0, scale%
 
   Local msg$(4) Length 32
   msg$(1) = "(c) 1987-2026 Tom & Jim Williams"
@@ -90,10 +92,11 @@ Sub show_screen(fname$)
   msg$(4) = "          PRESS A KEY           "
   Local col%(4) = (Rgb(White), Rgb(Cyan), Rgb(Green), Rgb(Yellow))
 
+  Const y% = 227 * (1 + advent.hires%))
   Local i% = Bound(msg$(), 0), key$
   Do While key$ = "" And Not sys.break_flag%
     Colour col%(i%)
-    Text Mm.HRes / 2, Mm.VRes - fh% - 8, msg$(i%), C
+    Text Mm.HRes / 2, y%, msg$(i%), CM
     Inc i%
     If i% = Bound(msg$(), 1) + 1 Then i% = Bound(msg$(), 0)
     key$ = con.wait_for_key$(2000)
@@ -140,9 +143,11 @@ Sub describe_loc()
   Const loc_tag$ = Field$(rooms$(r), 1, "|")
 
   If show_gfx% Then
-    Const y% = con.image_placeholder%(160 + Mm.Info(FontHeight))
+    Const x% = 40 * (1 + advent.hires%)
+    Const y% = con.image_placeholder%(160 * (1 + advent.hires%) + Mm.Info(FontHeight)) + Int(Mm.Info(FontHeight) / 2)
     Const dither% = Choice(InStr(Mm.Device$, "PicoMiteVGA"), 4, -1)
-    Load Jpg adv.game_root$ + "/images/" + loc_tag$ + ".jpg", 40, y% + Mm.Info(FontHeight) / 2, dither%
+    Const scale% = 1 + (1 - advent.hires%)
+    Load Jpg adv.game_root$ + "/images/" + loc_tag$ + ".jpg", x%, y%, dither%, 0, 0, scale%
     Mid$(visited$, r, 1) = "1"
   Else
     con.println()
@@ -1094,16 +1099,22 @@ End Function
 Function verb_font()
   If count_words%(words$()) <> 2 Then words$(2) = ""
 
+  verb_font = 1
   Select Case words$(2)
     Case "default"
-      con.set_font(7)
-      verb_font = 1
+      con.set_font(Choice(advent.hires%, 1, 7))
+    Case "large"
+      con.set_font(2)
+    Case "medium"
+      con.set_font(1)
     Case "serif"
       con.set_font(10)
-      verb_font = 1
     Case "small"
+      con.set_font(7)
+    Case "tiny"
       con.set_font(8)
-      verb_font = 1
+    Case Else
+      verb_font = 0
   End Select
 
   If verb_font Then

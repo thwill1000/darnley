@@ -948,7 +948,7 @@ The game accepts the following commands:@
     - talk to a suspect, e.g.@
       [[green:SAY what happened last night?]]@
       [[green:SAY you are guilty!]]@
-  [[green:FONT]] [[cyan:DEFAULT]]|[[cyan:SERIF]]|[[cyan:SMALL]]@
+  [[green:FONT]] [[cyan:DEFAULT]]|[[cyan:TINY]]|[[cyan:SMALL]]|[[cyan:MEDIUM]]|[[cyan:LARGE]]|[[cyan:SERIF]]@
     - change the font@
   [[green:HELP]]@
     - show this text@
@@ -975,7 +975,7 @@ The game accepts the following commands:@
     - talk to a suspect, e.g.@
       [[green:SAY what happened last night?]]@
       [[green:SAY you are guilty!]]@
-  [[green:FONT]] [[cyan:DEFAULT]]|[[cyan:SERIF]]|[[cyan:SMALL]]@
+  [[green:FONT]] [[cyan:DEFAULT]]|[[cyan:TINY]]|[[cyan:SMALL]]|[[cyan:MEDIUM]]|[[cyan:LARGE]]|[[cyan:SERIF]]@
     - change the font@
   [[green:HELP]]@
     - show this text@
