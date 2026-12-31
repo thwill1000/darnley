@@ -1,12 +1,12 @@
 # Changelog
 
-## Version 1.1.0 - 2027-01-??
+## Version 1.1.0 - 2027-01-31
 
 ### Added
 
-- "Hires" display: 640x480x16-bit colour for CMM2, MMB4L and MMB4W.
+- "Hi-Res" display: 640x480x16-bit colour for CMM2, MMB4L and MMB4W.
 - Prompt the player to make an accusation once all clues found.
-- More font choices: DEFAULT, TINY, SMALL, MEDIUM, LARGE
+- More font choices: DEFAULT, TINY, SMALL, MEDIUM, LARGE, SERIF.
 - Persist font setting between sessions - in file 'darnley.ini'.
 
 ### Changed
@@ -16,7 +16,7 @@
 
 ### Fixed
 
-- item 1
+- Only show [MORE] keypress hint once.
 
 ## Version 1.0.0 - 2026-12-26
 
