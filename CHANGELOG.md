@@ -4,8 +4,11 @@
 
 ### Fixed
 
-- Only write to the screen by default, not the serial console.
+- [MMBasic] Only write to the screen by default, not the serial console.
     - Use command-line option `--both` to write to both.
+- [Web] Improve web layout behavior when the on-screen keyboard opens on
+  supporting mobile browsers; retain a VisualViewport fallback for
+  compatibility.
 
 ## Version 1.1.0 - 2027-01-31
 

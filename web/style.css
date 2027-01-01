@@ -21,7 +21,7 @@ html, body {
   display: flex;
   flex-direction: column;
   height: 100%;
-  height: 100dvh; /* excludes the on-screen keyboard / browser chrome */
+  height: 100dvh; /* follows the dynamic viewport; soft-keyboard behavior varies by browser */
   --app-right-padding: max(1em, env(safe-area-inset-right));
   padding: 0.5em 1em;
   padding-left: max(1em, env(safe-area-inset-left));
